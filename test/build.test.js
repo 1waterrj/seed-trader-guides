@@ -7,7 +7,7 @@ import {compile} from '../scripts/build.js'
 function fixture(t){
  const root=fs.mkdtempSync(path.join(os.tmpdir(),'seed-'))
  t.after(()=>fs.rmSync(root,{recursive:true,force:true}))
- for(const dir of ['plants','steps'])fs.cpSync(dir,path.join(root,dir),{recursive:true})
+ for(const dir of ['plants','steps','media'])fs.cpSync(dir,path.join(root,dir),{recursive:true})
  return root
 }
 test('cultivar inherits and overrides individual fields',t=>{
@@ -18,13 +18,14 @@ test('cultivar inherits and overrides individual fields',t=>{
  assert.equal(child.parameters.method,'indoors')
  assert.equal(child.parameters.depth.unit,'mm')
  assert.equal(plants.find(x=>x.id==='tomato').parameters.depth.unit,'in')
- assert.deepEqual(child.steps.grow,['tomato-grow'])
+ assert.deepEqual(child.steps.grow,['tomato-harden','tomato-grow','tomato-water'])
 })
 for(const [key,file,from,to] of [
  ['cycle','black-krim','parent: tomato','parent: black-krim'],
  ['missing step','tomato','tomato-grow','unknown-step'],
  ['unit','tomato','unit: in','unit: degrees'],
  ['range','tomato','min: 5','min: 8'],
+ ['pH','tomato','min: 5.5','min: 8.5'],
  ['source','tomato','https:','http:']
 ])test('reject '+key,t=>{
  const root=fixture(t),p=root+'/plants/'+file+'.yaml'
@@ -32,8 +33,7 @@ for(const [key,file,from,to] of [
  fs.writeFileSync(p,raw.replace(from,to));assert.throws(()=>compile(root))
 })
 test('check media metadata against real pixels and reject duplicate IDs',t=>{
- const root=fixture(t),p=root+'/steps/tomato-grow.md'
- fs.mkdirSync(root+'/media')
+ const root=fixture(t),p=root+'/steps/basil-grow.md'
  fs.writeFileSync(root+'/media/test.png',Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII=','base64'))
  const raw=fs.readFileSync(p,'utf8').replace('---\n','---\nmedia:\n  - {id: tiny, file: media/test.png, width: 1, height: 1, alt: Pixel, caption: Test, creator: Test, license: CC0-1.0, source: https://example.org/test}\n')
  fs.writeFileSync(p,raw);compile(root)

@@ -29,3 +29,11 @@ The source of truth is [plant YAML](plants/) and [Markdown steps](steps/), check
 - guides/ remains the flat species-only compatibility export. Pin consumers to a reviewed Git commit. A new cultivar does not create a new legacy guide.
 
 Use stable IDs rather than file positions. Measurements carry explicit units. Missing fields mean unknown, not zero. References are evidence links, not a grant to reproduce their contents.
+
+### Illustrated reference guide
+
+Start with [tomato](plants/tomato.yaml) and [one illustrated step](steps/tomato-germinate.md). The four pictures are AI illustrations for orientation, unsuitable for diagnosis. Credit the creator and license alongside each image. Use a unique asset ID and a repository-relative file. Describe visible details in alt text and put the practical takeaway in the caption.
+
+Order steps within each stage. Put regional advice in sourced prose. Use germinationMixTemperature for the starting medium (°F), soilPH for the site, hardeningDuration for outdoor acclimation (weeks), and vineSpacing only for vining plants (feet). Count startBeforeTransplant back from a locally chosen transplant date. Omit unknowns. Black Krim inherits these species defaults. Override a stage by supplying its entire ordered list.
+
+Run npm ci, npm run build and npm test. Commit the source, media, catalog and generated guides together.

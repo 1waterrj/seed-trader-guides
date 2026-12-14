@@ -2,12 +2,13 @@
   "id": "tomato",
   "name": "Tomato",
   "scientific": "Solanum lycopersicum",
-  "germinate": "Start indoors 5–6 weeks before transplanting. Sow ¼ inch deep in damp seed mix. Keep warm and give emerging seedlings bright light.",
-  "grow": "Ease seedlings outdoors over a week. After frost, plant in full sun. Set a cage or stake while the roots are small and water at soil level.",
-  "collect": "Choose a fully ripe fruit from a healthy plant. Scoop the seeds and surrounding gel into a labeled cup and add a little water.",
-  "prepare": "Leave loosely covered at room temperature. Check daily. When the gel breaks down and seeds settle, usually within a few days, pour off pulp and rinse in a fine sieve. Spread in one layer to dry completely.",
+  "germinate": "Count back five to six weeks from your planned transplant date. Sow indoors a quarter inch deep in sterile soilless mix. Keep the mix moist and at 75–85°F until seedlings emerge. Measure the mix itself, especially on a heat mat.\n\nOnce shoots appear, give them bright light and bring the mix down to about 70°F. When the first true leaves appear, thin seedlings in flats to two inches apart or move them into individual pots.",
+  "grow": "Start with a couple of hours outdoors in a sheltered spot. Over one to two weeks, gradually increase sun and wind exposure. Bring seedlings inside if temperatures approach freezing.\n\nWait until frost danger has passed and the soil has warmed. Choose full sun and well-drained soil. Water seedlings first, then transplant on a cloudy afternoon if possible. Bury part of the stem and set the support now. Allow two to three feet in each direction for vining plants.\n\nWater at soil level and count rain toward the weekly total. Minnesota Extension suggests about an inch per week. In Georgia, UGA recommends one to two inches. Check moisture below the surface and adjust for heat and soil type. Consistent moisture helps prevent blossom-end rot.",
+  "collect": "Pick a fully ripe fruit from a healthy open-pollinated plant. Label a jar with the variety before cutting. Scoop the seeds and surrounding gel into it. Keep each variety separate. Seed from a hybrid may produce plants unlike the parent.",
+  "prepare": "Add a little water to the jar and swirl twice daily. Check for the gel to break down, usually within five days. Once it is gone, pour off the liquid and rinse the seeds in a fine strainer.\n\nSpread rinsed seeds in one layer and let them dry completely. Label a paper packet with variety and year. Keep the packet in a sealed container somewhere cool and dry.",
   "sources": [
     "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes",
-    "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds"
+    "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds",
+    "https://site.extension.uga.edu/gardener/2025/04/growing-good-tomatoes/"
   ]
 }

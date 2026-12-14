@@ -53,8 +53,8 @@ export function compile(root='.'){
   const v=plants.get(id);assert(v,'Unknown parent '+id);active.add(id)
   const base=v.parent?resolve(v.parent):{}
   const r={...base,...v,parameters:{...base.parameters,...v.parameters},steps:{...base.steps,...v.steps},sources:unique([...(base.sources||[]),...v.sources])}
-  const range=r.parameters.startBeforeTransplant
-  if(range)assert(range.min<=range.max,'Reversed range '+id)
+  for(const range of Object.values(r.parameters))
+  if(range.min!==undefined)assert(range.min<=range.max,'Reversed range '+id)
   for(const s of phases)assert(r.steps[s],id+' missing '+s)
   for(const ref of [...Object.values(r.steps).flat(),...(r.techniques||[])])assert(steps.has(ref),'Unknown step '+ref)
   r.sources=unique([...r.sources,...Object.values(r.steps).flat().flatMap(k=>steps.get(k).sources)])

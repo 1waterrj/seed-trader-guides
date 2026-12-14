@@ -15,14 +15,34 @@ parameters:
     max: 6
     unit: week
   method: indoors
+  germinationMixTemperature:
+    min: 75
+    max: 85
+    unit: °F
+  soilPH:
+    min: 5.5
+    max: 7
+    unit: pH
+  hardeningDuration:
+    min: 1
+    max: 2
+    unit: week
+  vineSpacing:
+    min: 2
+    max: 3
+    unit: ft
 steps:
   germinate:
     - tomato-germinate
+    - tomato-emergence
   grow:
+    - tomato-harden
     - tomato-grow
+    - tomato-water
   collect:
     - tomato-collect
   prepare:
+    - tomato-separate
     - tomato-prepare
 techniques:
   - dry-storage
