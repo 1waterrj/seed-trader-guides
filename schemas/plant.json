@@ -1,0 +1,184 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{0,63}$"
+    },
+    "name": {
+      "type": "string",
+      "pattern": "\\S",
+      "maxLength": 1200
+    },
+    "scientific": {
+      "type": "string",
+      "pattern": "\\S",
+      "maxLength": 1200
+    },
+    "family": {
+      "type": "string",
+      "pattern": "\\S",
+      "maxLength": 1200
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^https://[^\\s]+$",
+        "maxLength": 1200
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "parent": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{0,63}$"
+    },
+    "description": {
+      "type": "string",
+      "pattern": "\\S",
+      "maxLength": 1200
+    },
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "depth": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 10000
+            },
+            "unit": {
+              "enum": [
+                "in",
+                "mm",
+                "cm"
+              ]
+            }
+          },
+          "required": [
+            "value",
+            "unit"
+          ],
+          "additionalProperties": false
+        },
+        "startBeforeTransplant": {
+          "type": "object",
+          "properties": {
+            "min": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 10000
+            },
+            "max": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 10000
+            },
+            "unit": {
+              "enum": [
+                "day",
+                "week"
+              ]
+            }
+          },
+          "required": [
+            "min",
+            "max",
+            "unit"
+          ],
+          "additionalProperties": false
+        },
+        "method": {
+          "enum": [
+            "indoors",
+            "direct",
+            "either"
+          ]
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "steps": {
+      "type": "object",
+      "properties": {
+        "germinate": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]{0,63}$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "grow": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]{0,63}$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "collect": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]{0,63}$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "prepare": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]{0,63}$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "techniques": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9-]{0,63}$"
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    }
+  },
+  "required": [
+    "version",
+    "id",
+    "name",
+    "sources"
+  ],
+  "additionalProperties": false,
+  "anyOf": [
+    {
+      "required": [
+        "parent"
+      ]
+    },
+    {
+      "required": [
+        "scientific",
+        "family",
+        "parameters",
+        "steps"
+      ]
+    }
+  ]
+}

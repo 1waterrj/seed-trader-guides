@@ -1,0 +1,24 @@
+version: 1
+id: basil
+name: Sweet basil
+scientific: Ocimum basilicum
+family: Lamiaceae
+sources:
+  - https://extension.illinois.edu/herbs/basil
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/growing-basil
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/preparing-your-vegetable-garden-for-fall
+parameters:
+  depth:
+    value: 0.25
+    unit: in
+steps:
+  germinate:
+    - basil-germinate
+  grow:
+    - basil-grow
+  collect:
+    - basil-collect
+  prepare:
+    - basil-prepare
+techniques:
+  - dry-storage

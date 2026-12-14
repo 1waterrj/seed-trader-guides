@@ -1,0 +1,24 @@
+version: 1
+id: habanero
+name: Habanero pepper
+scientific: Capsicum chinense
+family: Solanaceae
+sources:
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers
+  - https://shop.seedsavers.org/site/pdf/grow-save-peppers.pdf
+parameters:
+  depth:
+    value: 0.25
+    unit: in
+  method: indoors
+steps:
+  germinate:
+    - habanero-germinate
+  grow:
+    - habanero-grow
+  collect:
+    - habanero-collect
+  prepare:
+    - habanero-prepare
+techniques:
+  - dry-storage

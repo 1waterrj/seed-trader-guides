@@ -1,0 +1,24 @@
+version: 1
+id: sunflower
+name: Annual sunflower
+scientific: Helianthus annuus
+family: Asteraceae
+sources:
+  - https://secure.caes.uga.edu/extension/publications/files/pdf/C%201121_2.PDF
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/preparing-your-vegetable-garden-for-fall
+parameters:
+  depth:
+    value: 1
+    unit: in
+  method: direct
+steps:
+  germinate:
+    - sunflower-germinate
+  grow:
+    - sunflower-grow
+  collect:
+    - sunflower-collect
+  prepare:
+    - sunflower-prepare
+techniques:
+  - dry-storage

@@ -1,0 +1,43 @@
+import {test} from 'node:test'
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
+import {compile} from '../scripts/build.js'
+function fixture(t){
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'seed-'))
+ t.after(()=>fs.rmSync(root,{recursive:true,force:true}))
+ for(const dir of ['plants','steps'])fs.cpSync(dir,path.join(root,dir),{recursive:true})
+ return root
+}
+test('cultivar inherits and overrides individual fields',t=>{
+ const root=fixture(t)
+ fs.appendFileSync(root+'/plants/black-krim.yaml','parameters:\n  depth: {value: 6, unit: mm}\n')
+ const plants=compile(root).catalog.plants
+ const child=plants.find(x=>x.id==='black-krim')
+ assert.equal(child.parameters.method,'indoors')
+ assert.equal(child.parameters.depth.unit,'mm')
+ assert.equal(plants.find(x=>x.id==='tomato').parameters.depth.unit,'in')
+ assert.deepEqual(child.steps.grow,['tomato-grow'])
+})
+for(const [key,file,from,to] of [
+ ['cycle','black-krim','parent: tomato','parent: black-krim'],
+ ['missing step','tomato','tomato-grow','unknown-step'],
+ ['unit','tomato','unit: in','unit: degrees'],
+ ['range','tomato','min: 5','min: 8'],
+ ['source','tomato','https:','http:']
+])test('reject '+key,t=>{
+ const root=fixture(t),p=root+'/plants/'+file+'.yaml'
+ const raw=fs.readFileSync(p,'utf8');assert(raw.includes(from))
+ fs.writeFileSync(p,raw.replace(from,to));assert.throws(()=>compile(root))
+})
+test('check media metadata against real pixels and reject duplicate IDs',t=>{
+ const root=fixture(t),p=root+'/steps/tomato-grow.md'
+ fs.mkdirSync(root+'/media')
+ fs.writeFileSync(root+'/media/test.png',Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII=','base64'))
+ const raw=fs.readFileSync(p,'utf8').replace('---\n','---\nmedia:\n  - {id: tiny, file: media/test.png, width: 1, height: 1, alt: Pixel, caption: Test, creator: Test, license: CC0-1.0, source: https://example.org/test}\n')
+ fs.writeFileSync(p,raw);compile(root)
+ for(const bad of [raw.replace('width: 1','width: 2'),raw.replace('tiny','tomato'),raw.replace('CC0-1.0','unknown'),raw.replace('media/test.png','../test.png')]){
+ fs.writeFileSync(p,bad);assert.throws(()=>compile(root))
+ }
+})

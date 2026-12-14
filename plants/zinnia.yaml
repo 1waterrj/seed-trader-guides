@@ -1,0 +1,24 @@
+version: 1
+id: zinnia
+name: Zinnia
+scientific: Zinnia elegans
+family: Asteraceae
+sources:
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/zinnia
+  - https://ucanr.edu/sites/default/files/2020-09/334921.pdf
+parameters:
+  depth:
+    value: 0.25
+    unit: in
+  method: direct
+steps:
+  germinate:
+    - zinnia-germinate
+  grow:
+    - zinnia-grow
+  collect:
+    - zinnia-collect
+  prepare:
+    - zinnia-prepare
+techniques:
+  - dry-storage

@@ -1,0 +1,7 @@
+version: 1
+id: black-krim
+name: Black Krim
+parent: tomato
+description: An heirloom tomato with deep brown-red fruit.
+sources:
+  - https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/heirloom-tomatoes/

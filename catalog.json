@@ -1,0 +1,468 @@
+{
+  "version": 1,
+  "plants": [
+    {
+      "version": 1,
+      "id": "basil",
+      "name": "Sweet basil",
+      "scientific": "Ocimum basilicum",
+      "family": "Lamiaceae",
+      "sources": [
+        "https://extension.illinois.edu/herbs/basil",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/growing-basil",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/preparing-your-vegetable-garden-for-fall"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        }
+      },
+      "steps": {
+        "germinate": [
+          "basil-germinate"
+        ],
+        "grow": [
+          "basil-grow"
+        ],
+        "collect": [
+          "basil-collect"
+        ],
+        "prepare": [
+          "basil-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "black-krim",
+      "name": "Black Krim",
+      "scientific": "Solanum lycopersicum",
+      "family": "Solanaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds",
+        "https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/heirloom-tomatoes/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "startBeforeTransplant": {
+          "min": 5,
+          "max": 6,
+          "unit": "week"
+        },
+        "method": "indoors"
+      },
+      "steps": {
+        "germinate": [
+          "tomato-germinate"
+        ],
+        "grow": [
+          "tomato-grow"
+        ],
+        "collect": [
+          "tomato-collect"
+        ],
+        "prepare": [
+          "tomato-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "tomato",
+      "description": "An heirloom tomato with deep brown-red fruit."
+    },
+    {
+      "version": 1,
+      "id": "habanero",
+      "name": "Habanero pepper",
+      "scientific": "Capsicum chinense",
+      "family": "Solanaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers",
+        "https://shop.seedsavers.org/site/pdf/grow-save-peppers.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "indoors"
+      },
+      "steps": {
+        "germinate": [
+          "habanero-germinate"
+        ],
+        "grow": [
+          "habanero-grow"
+        ],
+        "collect": [
+          "habanero-collect"
+        ],
+        "prepare": [
+          "habanero-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "snap-pea",
+      "name": "Sugar snap pea",
+      "scientific": "Pisum sativum",
+      "family": "Fabaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peas",
+        "https://shop.seedsavers.org/site/pdf/grow-save-peas.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 1,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "snap-pea-germinate"
+        ],
+        "grow": [
+          "snap-pea-grow"
+        ],
+        "collect": [
+          "snap-pea-collect"
+        ],
+        "prepare": [
+          "snap-pea-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "sunflower",
+      "name": "Annual sunflower",
+      "scientific": "Helianthus annuus",
+      "family": "Asteraceae",
+      "sources": [
+        "https://secure.caes.uga.edu/extension/publications/files/pdf/C%201121_2.PDF",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/preparing-your-vegetable-garden-for-fall"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 1,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "sunflower-germinate"
+        ],
+        "grow": [
+          "sunflower-grow"
+        ],
+        "collect": [
+          "sunflower-collect"
+        ],
+        "prepare": [
+          "sunflower-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "tomato",
+      "name": "Tomato",
+      "scientific": "Solanum lycopersicum",
+      "family": "Solanaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "startBeforeTransplant": {
+          "min": 5,
+          "max": 6,
+          "unit": "week"
+        },
+        "method": "indoors"
+      },
+      "steps": {
+        "germinate": [
+          "tomato-germinate"
+        ],
+        "grow": [
+          "tomato-grow"
+        ],
+        "collect": [
+          "tomato-collect"
+        ],
+        "prepare": [
+          "tomato-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "zinnia",
+      "name": "Zinnia",
+      "scientific": "Zinnia elegans",
+      "family": "Asteraceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/zinnia",
+        "https://ucanr.edu/sites/default/files/2020-09/334921.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "zinnia-germinate"
+        ],
+        "grow": [
+          "zinnia-grow"
+        ],
+        "collect": [
+          "zinnia-collect"
+        ],
+        "prepare": [
+          "zinnia-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "basil-collect",
+      "sources": [
+        "https://extension.illinois.edu/herbs/basil",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/growing-basil",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/preparing-your-vegetable-garden-for-fall"
+      ],
+      "body": "Let the flower spikes fade and turn brown. Clip into a paper bag before the tiny black seeds begin dropping."
+    },
+    {
+      "id": "basil-germinate",
+      "sources": [
+        "https://extension.illinois.edu/herbs/basil",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/growing-basil",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/preparing-your-vegetable-garden-for-fall"
+      ],
+      "body": "Wait for warm soil and frost-free nights. Sow shallowly, about ¼ inch deep. Mist gently to avoid washing the small seeds away."
+    },
+    {
+      "id": "basil-grow",
+      "sources": [
+        "https://extension.illinois.edu/herbs/basil",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/growing-basil",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/preparing-your-vegetable-garden-for-fall"
+      ],
+      "body": "Give basil sun and even moisture. Pinch just above a pair of leaves to encourage branching. Reserve a few stems for flowers if you want seed."
+    },
+    {
+      "id": "basil-prepare",
+      "sources": [
+        "https://extension.illinois.edu/herbs/basil",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/growing-basil",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/preparing-your-vegetable-garden-for-fall"
+      ],
+      "body": "Finish drying the spikes in the bag. Rub the dry flower cups over a light-colored dish. Separate black seeds from the flaky debris and dry thoroughly before storage."
+    },
+    {
+      "id": "dry-storage",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds"
+      ],
+      "body": "Label the variety and harvest date. Once seeds are fully dry, seal them and store somewhere cool, dark and dry."
+    },
+    {
+      "id": "habanero-collect",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers",
+        "https://shop.seedsavers.org/site/pdf/grow-save-peppers.pdf"
+      ],
+      "body": "Let the pepper reach its full ripe color. Wear gloves, keep hands away from your face and cut the fruit open away from children and pets."
+    },
+    {
+      "id": "habanero-germinate",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers",
+        "https://shop.seedsavers.org/site/pdf/grow-save-peppers.pdf"
+      ],
+      "body": "Start indoors at least eight weeks before transplanting. Sow ¼ inch deep and keep the mix warm and evenly damp. Hot peppers may emerge unevenly."
+    },
+    {
+      "id": "habanero-grow",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers",
+        "https://shop.seedsavers.org/site/pdf/grow-save-peppers.pdf"
+      ],
+      "body": "Gradually acclimate seedlings to outdoor light. Transplant into full sun when nights are reliably warm. Keep moisture steady as fruit sets."
+    },
+    {
+      "id": "habanero-prepare",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers",
+        "https://shop.seedsavers.org/site/pdf/grow-save-peppers.pdf"
+      ],
+      "body": "Scrape mature seeds onto a tray. Separate the flesh and spread seeds on a screen away from direct sun. Let them dry until brittle. Label the packet as hot pepper and wash hands and tools."
+    },
+    {
+      "id": "snap-pea-collect",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peas",
+        "https://shop.seedsavers.org/site/pdf/grow-save-peas.pdf"
+      ],
+      "body": "Skip the normal eating stage on a few healthy vines. Wait until pods feel brittle and the peas inside are hard. Gather before the pods split."
+    },
+    {
+      "id": "snap-pea-germinate",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peas",
+        "https://shop.seedsavers.org/site/pdf/grow-save-peas.pdf"
+      ],
+      "body": "Sow outdoors about 1 inch deep in cool, workable soil. Avoid soggy ground. Put up a trellis at sowing time for climbing varieties."
+    },
+    {
+      "id": "snap-pea-grow",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peas",
+        "https://shop.seedsavers.org/site/pdf/grow-save-peas.pdf"
+      ],
+      "body": "Guide tendrils onto the support. Keep moisture even during flowering and pod fill. Harvest edible pods while crisp, leaving marked pods for seed."
+    },
+    {
+      "id": "snap-pea-prepare",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peas",
+        "https://shop.seedsavers.org/site/pdf/grow-save-peas.pdf"
+      ],
+      "body": "Shell over a tray. Discard damaged or discolored peas and spread the rest in a single layer to finish drying. Store only once the peas are hard and dry."
+    },
+    {
+      "id": "sunflower-collect",
+      "sources": [
+        "https://secure.caes.uga.edu/extension/publications/files/pdf/C%201121_2.PDF",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/preparing-your-vegetable-garden-for-fall"
+      ],
+      "body": "Watch the back of the head. Once it turns yellow-brown and seeds fill out, cut with some stem attached. Hang under cover with good airflow and a paper bag to catch loose seeds."
+    },
+    {
+      "id": "sunflower-germinate",
+      "sources": [
+        "https://secure.caes.uga.edu/extension/publications/files/pdf/C%201121_2.PDF",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/preparing-your-vegetable-garden-for-fall"
+      ],
+      "body": "Sow directly after frost in a sunny, well-drained spot. Plant about an inch deep and keep moist until seedlings emerge."
+    },
+    {
+      "id": "sunflower-grow",
+      "sources": [
+        "https://secure.caes.uga.edu/extension/publications/files/pdf/C%201121_2.PDF",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/preparing-your-vegetable-garden-for-fall"
+      ],
+      "body": "Thin according to the mature width on your packet. Give tall varieties shelter from strong winds and water deeply during dry spells."
+    },
+    {
+      "id": "sunflower-prepare",
+      "sources": [
+        "https://secure.caes.uga.edu/extension/publications/files/pdf/C%201121_2.PDF",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/preparing-your-vegetable-garden-for-fall"
+      ],
+      "body": "Rub seeds free from the dry head over a tray. Keep plump, intact seeds in their hulls. Dry fully and store unroasted. Some ornamental hybrids produce few viable seeds."
+    },
+    {
+      "id": "tomato-collect",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds"
+      ],
+      "body": "Choose a fully ripe fruit from a healthy plant. Scoop the seeds and surrounding gel into a labeled cup and add a little water."
+    },
+    {
+      "id": "tomato-germinate",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds"
+      ],
+      "body": "Start indoors 5–6 weeks before transplanting. Sow ¼ inch deep in damp seed mix. Keep warm and give emerging seedlings bright light."
+    },
+    {
+      "id": "tomato-grow",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds"
+      ],
+      "body": "Ease seedlings outdoors over a week. After frost, plant in full sun. Set a cage or stake while the roots are small and water at soil level."
+    },
+    {
+      "id": "tomato-prepare",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds"
+      ],
+      "body": "Leave loosely covered at room temperature. Check daily. When the gel breaks down and seeds settle, usually within a few days, pour off pulp and rinse in a fine sieve. Spread in one layer to dry completely."
+    },
+    {
+      "id": "zinnia-collect",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/zinnia",
+        "https://ucanr.edu/sites/default/files/2020-09/334921.pdf"
+      ],
+      "body": "Leave a few early flowers on healthy plants. When the heads turn brown and papery, clip on a dry day into a paper bag."
+    },
+    {
+      "id": "zinnia-germinate",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/zinnia",
+        "https://ucanr.edu/sites/default/files/2020-09/334921.pdf"
+      ],
+      "body": "Sow directly in a sunny bed after frost once the soil warms. Cover with about ¼ inch of soil and keep the surface moist until emergence."
+    },
+    {
+      "id": "zinnia-grow",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/zinnia",
+        "https://ucanr.edu/sites/default/files/2020-09/334921.pdf"
+      ],
+      "body": "Thin to the spacing on your packet for airflow. Water near the roots and cut spent blooms to keep flowers coming."
+    },
+    {
+      "id": "zinnia-prepare",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/zinnia",
+        "https://ucanr.edu/sites/default/files/2020-09/334921.pdf"
+      ],
+      "body": "Pull the dry heads apart over a tray. Look for firm arrowhead-shaped seeds at the base of petals and among the central florets. Discard empty husks. Air-dry before packing. Mixed colors can surprise you next year."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+name: Check botanical data
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --ignore-scripts
+      - run: npm test
+      - name: Preserve existing identifiers
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git fetch --depth=1 origin "$BASE"
+          if git cat-file -e "$BASE:catalog.json"; then
+            git show "$BASE:catalog.json" > "$RUNNER_TEMP/previous.json"
+            node scripts/compat.js "$RUNNER_TEMP/previous.json"
+          fi

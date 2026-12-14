@@ -16,3 +16,16 @@ Choose healthy plants. Open-pollinated varieties are easier to reproduce. Nearby
 [Suggest a correction](../../issues/new) or [contribute a guide](CONTRIBUTING.md).
 
 Original writing © Seed Trader Guides contributors, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Seed Trader Guides contributors, link to this repository and the license, and indicate changes. Linked references remain their authors’ work.
+
+## Developer quick start
+
+Node.js 22+ · npm ci --ignore-scripts · npm run build · npm test
+
+The source of truth is [plant YAML](plants/) and [Markdown steps](steps/), checked against [JSON Schema](schemas/). See [contribution and image instructions](CONTRIBUTING.md).
+
+- [catalog.json](catalog.json) is the portable version 1 export. Find a plant by id, then resolve its ordered steps against the top-level steps array. Each step has its own citations and optional media. Additional techniques are separate from the four core sections.
+- [Black Krim](plants/black-krim.yaml) inherits tomato taxonomy, cultivation and procedures. Scalars override parent values. Parameters and phases override one key at a time. A supplied list replaces the inherited list. Source lists are combined. Parent cycles are invalid.
+- [Dry storage](steps/dry-storage.md) demonstrates one technique shared by six crops.
+- guides/ remains the flat species-only compatibility export. Pin consumers to a reviewed Git commit. A new cultivar does not create a new legacy guide.
+
+Use stable IDs rather than file positions. Measurements carry explicit units. Missing fields mean unknown, not zero. References are evidence links, not a grant to reproduce their contents.

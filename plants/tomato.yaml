@@ -1,0 +1,28 @@
+version: 1
+id: tomato
+name: Tomato
+scientific: Solanum lycopersicum
+family: Solanaceae
+sources:
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds
+parameters:
+  depth:
+    value: 0.25
+    unit: in
+  startBeforeTransplant:
+    min: 5
+    max: 6
+    unit: week
+  method: indoors
+steps:
+  germinate:
+    - tomato-germinate
+  grow:
+    - tomato-grow
+  collect:
+    - tomato-collect
+  prepare:
+    - tomato-prepare
+techniques:
+  - dry-storage
