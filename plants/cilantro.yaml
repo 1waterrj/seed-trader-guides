@@ -1,0 +1,23 @@
+version: 1
+id: cilantro
+name: Cilantro (coriander)
+scientific: Coriandrum sativum
+family: Apiaceae
+sources:
+  - https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden
+parameters:
+  depth:
+    value: 0.5
+    unit: in
+  method: direct
+steps:
+  germinate:
+    - cilantro-germinate
+  grow:
+    - cilantro-grow
+  collect:
+    - cilantro-collect
+  prepare:
+    - cilantro-prepare
+techniques:
+  - dry-storage

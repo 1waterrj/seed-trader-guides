@@ -1,0 +1,23 @@
+version: 1
+id: arugula
+name: Garden arugula
+scientific: Eruca sativa
+family: Brassicaceae
+sources:
+  - https://seedsavers.org/wp-content/uploads/2023/07/PDF-Grow-_-Save-Arugula-1.pdf
+parameters:
+  depth:
+    value: 0.25
+    unit: in
+  method: direct
+steps:
+  germinate:
+    - arugula-germinate
+  grow:
+    - arugula-grow
+  collect:
+    - arugula-collect
+  prepare:
+    - arugula-prepare
+techniques:
+  - dry-storage

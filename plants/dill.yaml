@@ -1,0 +1,23 @@
+version: 1
+id: dill
+name: Dill
+scientific: Anethum graveolens
+family: Apiaceae
+sources:
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-dill
+parameters:
+  depth:
+    value: 0.25
+    unit: in
+  method: direct
+steps:
+  germinate:
+    - dill-germinate
+  grow:
+    - dill-grow
+  collect:
+    - dill-collect
+  prepare:
+    - dill-prepare
+techniques:
+  - dry-storage

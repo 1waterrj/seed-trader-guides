@@ -1,0 +1,23 @@
+version: 1
+id: cucumber
+name: Cucumber
+scientific: Cucumis sativus
+family: Cucurbitaceae
+sources:
+  - https://seedsavers.org/grow-cucumber/
+parameters:
+  depth:
+    value: 1
+    unit: in
+  method: direct
+steps:
+  germinate:
+    - cucumber-germinate
+  grow:
+    - cucumber-grow
+  collect:
+    - cucumber-collect
+  prepare:
+    - cucumber-prepare
+techniques:
+  - dry-storage

@@ -1,0 +1,24 @@
+version: 1
+id: muskmelon
+name: Muskmelon (cantaloupe)
+scientific: Cucumis melo
+family: Cucurbitaceae
+sources:
+  - https://seedsavers.org/grow-melon/
+  - https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden
+parameters:
+  depth:
+    value: 0.5
+    unit: in
+  method: direct
+steps:
+  germinate:
+    - muskmelon-germinate
+  grow:
+    - muskmelon-grow
+  collect:
+    - muskmelon-collect
+  prepare:
+    - muskmelon-prepare
+techniques:
+  - dry-storage
