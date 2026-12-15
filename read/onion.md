@@ -4,6 +4,8 @@
 
 *Allium cepa* · Amaryllidaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 Choose a bulb onion suited to the day length in your region. For a spring transplant crop, start indoors eight to ten weeks before your last frost. Sow a quarter inch deep in damp seed mix that holds together without dripping.

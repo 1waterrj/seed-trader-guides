@@ -6,7 +6,9 @@
 
 An early, compact lima that produces small ivory beans. Also known as Dwarf Sieva.
 
-Based on [the parent guide](lima-bean.md).
+Crop guide · [Lima bean](lima-bean.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

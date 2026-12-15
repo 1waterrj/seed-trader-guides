@@ -4,6 +4,8 @@
 
 *Capsicum annuum* · Solanaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 Sow indoors a quarter inch deep in seed mix 6 to 8 weeks before transplanting. Keep the mix at least 75°F until sprouts appear. Remove bottom heat after emergence and give seedlings plenty of light.

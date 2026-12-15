@@ -4,6 +4,8 @@
 
 *Pisum sativum* · Fabaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 Sow outdoors about 1 inch deep in cool, workable soil. Avoid soggy ground. Put up a trellis at sowing time for climbing varieties.

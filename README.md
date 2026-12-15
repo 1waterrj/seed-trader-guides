@@ -1,6 +1,13 @@
 # Seed Trader field guides
 
-[Browse the field guides](read/README.md) for germination, growing, seed collection and preparation. Each guide includes sources, editable steps and available illustrations. Start with [tomato](read/tomato.md) or [lettuce](read/lettuce.md).
+[Browse by crop and variety](read/README.md) · [Contribute a guide or photo](CONTRIBUTING.md) · [Use the data](#developer-quick-start)
+
+| I want to… | Start here |
+| --- | --- |
+| Pick a variety | [Tomatoes](read/tomato.md) · [Lettuce](read/lettuce.md) · [Beans and peas](read/README.md#beans-and-peas) |
+| Start seeds | [Basil germination](read/basil.md#germinate) · [Carrot germination](read/carrot.md#germinate) |
+| Save seed | [Collect tomato seed](read/tomato.md#collect-seed) · [Clean and dry sunflower seed](read/sunflower.md#clean-and-dry) |
+| Check a recommendation | Follow the source links beneath each step. Use **Edit step** to find the original Markdown. |
 
 ## Before saving seed
 

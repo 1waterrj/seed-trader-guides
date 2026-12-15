@@ -4,6 +4,10 @@
 
 *Anethum graveolens* · Apiaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
+**Named varieties** · [Bouquet dill](bouquet-dill.md)
+
 ## Germinate
 
 Dill is tricky to transplant. After the last spring frost, sow it a quarter inch deep where it will stay. Choose well-drained soil with at least six hours of direct sun and keep the seedbed moist.

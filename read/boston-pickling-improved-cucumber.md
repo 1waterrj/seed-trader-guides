@@ -6,7 +6,9 @@
 
 This bright green pickler produces blocky fruit over a long season with regular picking.
 
-Based on [the parent guide](cucumber.md).
+Crop guide · [Cucumber](cucumber.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

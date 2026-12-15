@@ -6,7 +6,9 @@
 
 Cut a root across the middle to see alternating pink and white rings beneath light red skin. The tops stay green.
 
-Based on [the parent guide](beet.md).
+Crop guide · [Garden beet](beet.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

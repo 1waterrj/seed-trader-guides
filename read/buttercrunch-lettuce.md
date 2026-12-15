@@ -6,7 +6,9 @@
 
 This compact Cornell butterhead wraps a mild, creamy center in thick pale green leaves. It suits both spring and fall gardens.
 
-Based on [the parent guide](lettuce.md).
+Crop guide · [Lettuce](lettuce.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

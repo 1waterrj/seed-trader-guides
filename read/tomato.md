@@ -4,6 +4,10 @@
 
 *Solanum lycopersicum* · Solanaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
+**Named varieties** · [African Queen tomato](african-queen.md) · [Arkansas Traveler tomato](arkansas-traveler.md) · [Black Krim](black-krim.md) · [Brandywine Pink tomato](brandywine-pink.md) · [Cherokee Purple tomato](cherokee-purple.md) · [Green Zebra tomato](green-zebra.md) · [Hawaiian Pineapple tomato](hawaiian-pineapple.md) · [Indian Stripe tomato](indian-stripe.md) · [Tommy Toe tomato](tommy-toe.md) · [Woodle Orange tomato](woodle-orange.md)
+
 ## Germinate
 
 Count back five to six weeks from your planned transplant date. Sow indoors a quarter inch deep in sterile soilless mix. Keep the mix moist and at 75–85°F until seedlings emerge. Measure the mix itself, especially on a heat mat.

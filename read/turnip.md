@@ -4,6 +4,8 @@
 
 *Brassica rapa* · Brassicaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 Direct sow in spring or time a later planting for a cool fall harvest. Space seeds 1 to 2 inches apart and cover with a quarter inch of soil. Watch for seedlings within about ten days.

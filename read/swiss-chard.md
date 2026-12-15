@@ -4,6 +4,8 @@
 
 *Beta vulgaris* · Amaranthaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 Wait until persistent spring cold has passed, since a long chill can trigger early flowering. Sow directly half an inch deep, leaving 2 inches between seeds. Look for seedlings in about 5 to 10 days.

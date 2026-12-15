@@ -4,6 +4,8 @@
 
 *Petroselinum crispum* · Apiaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 Sow thinly in spring and cover with a light layer of soil. Mark the row and water gently to keep it moist. Parsley can take up to six weeks to emerge, so keep tending the row even when it looks empty.

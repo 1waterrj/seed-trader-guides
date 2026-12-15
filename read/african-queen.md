@@ -6,7 +6,9 @@
 
 A late beefsteak with lightly ribbed pink fruit and broad, potato-like leaves.
 
-Based on [the parent guide](tomato.md).
+Crop guide · [Tomato](tomato.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

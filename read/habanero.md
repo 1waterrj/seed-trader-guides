@@ -4,6 +4,8 @@
 
 *Capsicum chinense* · Solanaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 Start indoors at least eight weeks before transplanting. Sow ¼ inch deep and keep the mix warm and evenly damp. Hot peppers may emerge unevenly.

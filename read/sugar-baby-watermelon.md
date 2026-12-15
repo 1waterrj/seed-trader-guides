@@ -6,7 +6,9 @@
 
 An early icebox watermelon with small seeds and a thin, sturdy rind.
 
-Based on [the parent guide](watermelon.md).
+Crop guide · [Watermelon](watermelon.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

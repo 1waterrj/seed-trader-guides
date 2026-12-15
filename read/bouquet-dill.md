@@ -6,7 +6,9 @@
 
 This early dill produces aromatic dark green leaves and broad flower clusters for pickling.
 
-Based on [the parent guide](dill.md).
+Crop guide · [Dill](dill.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

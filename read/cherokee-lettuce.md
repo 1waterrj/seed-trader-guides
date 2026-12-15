@@ -6,7 +6,9 @@
 
 The dark red leaves of this summer crisp start out loose and gather into a dense head as the plant matures.
 
-Based on [the parent guide](lettuce.md).
+Crop guide · [Lettuce](lettuce.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

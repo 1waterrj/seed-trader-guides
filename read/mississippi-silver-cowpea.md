@@ -6,7 +6,9 @@
 
 Silvery pods turn yellow as the large green peas inside mature into brown crowder seeds.
 
-Based on [the parent guide](cowpea.md).
+Crop guide · [Cowpea](cowpea.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

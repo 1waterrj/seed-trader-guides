@@ -4,6 +4,8 @@
 
 *Abelmoschus esculentus* · Malvaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 Okra likes hot soil. For direct sowing, aim for soil warmer than 80°F and plant half an inch deep, 2 inches apart. In a short summer, get a head start in indoor flats and move seedlings outside once the garden warms up.

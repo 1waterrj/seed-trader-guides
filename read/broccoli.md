@@ -4,6 +4,8 @@
 
 *Brassica oleracea* · Brassicaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 For a spring planting, choose a heading variety that can mature before the heat. Sow 1/4 inch deep in fresh seed starting mix indoors. Give seedlings bright light as soon as they emerge and gradually introduce them to outdoor sun and wind once they have four or five true leaves.

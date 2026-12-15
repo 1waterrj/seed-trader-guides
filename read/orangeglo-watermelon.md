@@ -6,7 +6,9 @@
 
 The crisp orange flesh of this sweet watermelon has a hint of tropical fruit.
 
-Based on [the parent guide](watermelon.md).
+Crop guide · [Watermelon](watermelon.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

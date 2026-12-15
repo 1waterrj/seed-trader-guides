@@ -4,6 +4,8 @@
 
 *Allium ampeloprasum var. porrum* · Amaryllidaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 Start leeks in a flat indoors eight to ten weeks before the last spring frost. Cover the seeds with a quarter inch of growing mix.

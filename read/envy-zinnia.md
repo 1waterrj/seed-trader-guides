@@ -6,7 +6,9 @@
 
 The lime green petals of these semi-double flowers stand out among pink and purple blooms.
 
-Based on [the parent guide](zinnia.md).
+Crop guide · [Zinnia](zinnia.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

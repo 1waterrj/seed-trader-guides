@@ -4,6 +4,10 @@
 
 *Phaseolus vulgaris* · Fabaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
+**Named varieties** · [Dallas Edwards Bean](dallas-edwards-bean.md) · [Dragon's Tongue Bean](dragons-tongue-bean.md) · [Purple Podded Pole Bean](purple-podded-pole-bean.md) · [Turkey Craw Bean](turkey-craw-bean.md)
+
 ## Germinate
 
 Wait until frost danger passes and the soil warms. Sow about an inch deep in a sunny bed that drains well. Put up a trellis at sowing time for pole varieties.

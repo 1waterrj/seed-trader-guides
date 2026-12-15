@@ -4,6 +4,8 @@
 
 *Vicia faba* · Fabaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 Choose a cool stretch of weather so plants can flower before summer heat. Sow directly about two inches deep in early spring. Where winters are mild, a locally adapted fall variety is another option.

@@ -6,7 +6,9 @@
 
 Vigorous vines produce straight, blunt-ended cucumbers with an even width for slicing.
 
-Based on [the parent guide](cucumber.md).
+Crop guide · [Cucumber](cucumber.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

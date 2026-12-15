@@ -4,6 +4,10 @@
 
 *Citrullus lanatus* · Cucurbitaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
+**Named varieties** · [Blacktail Mountain Watermelon](blacktail-mountain-watermelon.md) · [Orangeglo Watermelon](orangeglo-watermelon.md) · [Sugar Baby Watermelon](sugar-baby-watermelon.md)
+
 ## Germinate
 
 After the last frost, make hills at least 6 feet apart to give vines room to run. Sow 6 to 8 seeds per hill, cover with half an inch of soil and water. Expect sprouts in 4 to 12 days. Thin to 3 or 4 plants per hill.

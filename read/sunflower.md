@@ -4,6 +4,10 @@
 
 *Helianthus annuus* · Asteraceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
+**Named varieties** · [Arikara sunflower](arikara-sunflower.md) · [Lemon Queen sunflower](lemon-queen-sunflower.md) · [Mammoth Russian sunflower](mammoth-russian-sunflower.md)
+
 ## Germinate
 
 Sow directly after frost in a sunny, well-drained spot. Plant about an inch deep and keep moist until seedlings emerge.

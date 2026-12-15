@@ -6,7 +6,9 @@
 
 Pick this pole bean young for stringless snaps or leave the pods to mature for buttery dry beans.
 
-Based on [the parent guide](common-bean.md).
+Crop guide · [Common bean](common-bean.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

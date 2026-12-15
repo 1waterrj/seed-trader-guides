@@ -6,7 +6,9 @@
 
 This midseason beet forms evenly rounded roots with smooth skin and tender flesh the color of dark cherries.
 
-Based on [the parent guide](beet.md).
+Crop guide · [Garden beet](beet.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

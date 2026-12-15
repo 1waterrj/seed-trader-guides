@@ -6,7 +6,9 @@
 
 An early watermelon for short growing seasons with a solid dark green rind and crimson flesh.
 
-Based on [the parent guide](watermelon.md).
+Crop guide · [Watermelon](watermelon.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

@@ -6,7 +6,9 @@
 
 This heirloom pairs sweet flavor with a crisp bite. Its thick leaves carry both green and red tones.
 
-Based on [the parent guide](lettuce.md).
+Crop guide · [Lettuce](lettuce.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

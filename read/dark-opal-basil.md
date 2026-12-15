@@ -6,7 +6,9 @@
 
 Purple foliage and deep red stems contrast with lilac flowers when the plants bloom.
 
-Based on [the parent guide](basil.md).
+Crop guide · [Sweet basil](basil.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

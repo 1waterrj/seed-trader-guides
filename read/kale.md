@@ -4,6 +4,8 @@
 
 *Brassica oleracea* · Brassicaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 Check the species on the packet. These directions cover Brassica oleracea kale such as Lacinato. Russian and Siberian kales can belong to Brassica napus. For a spring crop, sow indoors about four weeks before transplanting. Cover with 1/4 inch of mix.

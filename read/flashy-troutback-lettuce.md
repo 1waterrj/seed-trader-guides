@@ -6,7 +6,9 @@
 
 Also called Forellenschluss, this romaine has red flecks on green leaves. The spots deepen to maroon as the plant matures.
 
-Based on [the parent guide](lettuce.md).
+Crop guide · [Lettuce](lettuce.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

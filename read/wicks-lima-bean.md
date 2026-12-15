@@ -6,7 +6,9 @@
 
 This vigorous climber bears gently curved pods. The flat seeds can be solid purple or purple-flecked white.
 
-Based on [the parent guide](lima-bean.md).
+Crop guide · [Lima bean](lima-bean.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

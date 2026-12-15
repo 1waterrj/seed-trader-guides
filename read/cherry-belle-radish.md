@@ -6,7 +6,9 @@
 
 Small round roots with smooth red skin and a firm white center make tidy bunches for the market.
 
-Based on [the parent guide](radish.md).
+Crop guide · [Garden radish](radish.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

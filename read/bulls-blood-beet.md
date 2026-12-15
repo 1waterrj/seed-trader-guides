@@ -6,7 +6,9 @@
 
 Grow this beet for its glossy purple-red greens. The leaves take on deeper color as autumn nights cool.
 
-Based on [the parent guide](beet.md).
+Crop guide · [Garden beet](beet.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

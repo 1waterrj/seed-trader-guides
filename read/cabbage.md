@@ -4,6 +4,8 @@
 
 *Brassica oleracea* · Brassicaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 Start cabbage indoors four to six weeks before transplanting. Cover seeds with 1/4 inch of mix. Gradually expose seedlings to outdoor conditions and transplant at the same depth they grew in their pots. Allow 18 inches between plants for a typical heading crop.

@@ -6,7 +6,9 @@
 
 A Cornell slicing cucumber with mild flavor and dark green skin that performs well in cool summers.
 
-Based on [the parent guide](cucumber.md).
+Crop guide · [Cucumber](cucumber.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

@@ -4,6 +4,10 @@
 
 *Phaseolus lunatus* · Fabaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
+**Named varieties** · [Christmas Lima Bean](christmas-lima-bean.md) · [Henderson Bush Lima Bean](henderson-bush-lima-bean.md) · [Wick's Lima Bean](wicks-lima-bean.md)
+
 ## Germinate
 
 Choose an early variety if summers are short. Wait for warm soil and settled weather, then sow about an inch deep. Allow more warm growing time than you would for common beans.

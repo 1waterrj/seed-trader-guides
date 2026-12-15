@@ -6,7 +6,9 @@
 
 The Arikara people grew this tall sunflower for edible seeds. Plants can bear one large head or several smaller ones.
 
-Based on [the parent guide](sunflower.md).
+Crop guide · [Annual sunflower](sunflower.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

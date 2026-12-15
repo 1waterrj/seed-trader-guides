@@ -4,6 +4,10 @@
 
 *Raphanus sativus* · Brassicaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
+**Named varieties** · [Cherry Belle radish](cherry-belle-radish.md) · [Early Scarlet Globe radish](early-scarlet-globe-radish.md) · [French Breakfast radish](french-breakfast-radish.md)
+
 ## Germinate
 
 For small garden radishes, loosen the top 6 inches of soil. Sow outdoors as soon as the spring soil is workable or in early fall. Space seeds an inch apart and cover with 1/2 inch of soil. Long daikon types need a deeper bed.

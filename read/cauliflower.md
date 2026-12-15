@@ -4,6 +4,8 @@
 
 *Brassica oleracea* · Brassicaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 Select a variety that will form its head during a stretch of cool weather. For a transplant crop, sow indoors four to six weeks before planting out. Press seed 1/4 inch into a fresh soilless mix and allow 24 inches per plant in the garden.

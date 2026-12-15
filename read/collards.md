@@ -4,6 +4,8 @@
 
 *Brassica oleracea* · Brassicaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 Start collards indoors four to six weeks before moving them outside. Sow 1/4 inch deep. After frost danger passes, transplant with at least 24 inches between plants for large, full-sized greens.

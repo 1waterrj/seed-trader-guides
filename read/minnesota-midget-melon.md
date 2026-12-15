@@ -6,7 +6,9 @@
 
 A compact, early muskmelon with small fruit that slips free of the vine at maturity.
 
-Based on [the parent guide](muskmelon.md).
+Crop guide · [Muskmelon (cantaloupe)](muskmelon.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

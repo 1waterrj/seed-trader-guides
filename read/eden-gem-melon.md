@@ -6,7 +6,9 @@
 
 Also known as Rocky Ford Green Flesh, this sweet green melon has a densely netted rind and shallow ribs.
 
-Based on [the parent guide](muskmelon.md).
+Crop guide · [Muskmelon (cantaloupe)](muskmelon.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

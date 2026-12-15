@@ -6,7 +6,9 @@
 
 Large pink flowers draw butterflies to the summer garden and last well in bouquets.
 
-Based on [the parent guide](zinnia.md).
+Crop guide · [Zinnia](zinnia.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 
