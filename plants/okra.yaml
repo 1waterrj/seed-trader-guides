@@ -1,0 +1,22 @@
+version: 1
+id: okra
+name: Okra
+scientific: Abelmoschus esculentus
+family: Malvaceae
+sources:
+  - https://seedsavers.org/okra/
+parameters:
+  depth:
+    value: 0.5
+    unit: in
+steps:
+  germinate:
+    - okra-germinate
+  grow:
+    - okra-grow
+  collect:
+    - okra-collect
+  prepare:
+    - okra-prepare
+techniques:
+  - dry-storage

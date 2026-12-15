@@ -1,0 +1,24 @@
+version: 1
+id: watermelon
+name: Watermelon
+scientific: Citrullus lanatus
+family: Cucurbitaceae
+sources:
+  - https://seedsavers.org/grow-watermelon/
+  - https://extension.usu.edu/yardandgarden/research/watermelon-in-the-garden
+parameters:
+  depth:
+    value: 0.5
+    unit: in
+  method: direct
+steps:
+  germinate:
+    - watermelon-germinate
+  grow:
+    - watermelon-grow
+  collect:
+    - watermelon-collect
+  prepare:
+    - watermelon-prepare
+techniques:
+  - dry-storage

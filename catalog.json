@@ -3,6 +3,40 @@
   "plants": [
     {
       "version": 1,
+      "id": "arugula",
+      "name": "Garden arugula",
+      "scientific": "Eruca sativa",
+      "family": "Brassicaceae",
+      "sources": [
+        "https://seedsavers.org/wp-content/uploads/2023/07/PDF-Grow-_-Save-Arugula-1.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "arugula-germinate"
+        ],
+        "grow": [
+          "arugula-grow"
+        ],
+        "collect": [
+          "arugula-collect"
+        ],
+        "prepare": [
+          "arugula-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
       "id": "basil",
       "name": "Sweet basil",
       "scientific": "Ocimum basilicum",
@@ -106,6 +140,108 @@
     },
     {
       "version": 1,
+      "id": "cilantro",
+      "name": "Cilantro (coriander)",
+      "scientific": "Coriandrum sativum",
+      "family": "Apiaceae",
+      "sources": [
+        "https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "cilantro-germinate"
+        ],
+        "grow": [
+          "cilantro-grow"
+        ],
+        "collect": [
+          "cilantro-collect"
+        ],
+        "prepare": [
+          "cilantro-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "cucumber",
+      "name": "Cucumber",
+      "scientific": "Cucumis sativus",
+      "family": "Cucurbitaceae",
+      "sources": [
+        "https://seedsavers.org/grow-cucumber/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 1,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "cucumber-germinate"
+        ],
+        "grow": [
+          "cucumber-grow"
+        ],
+        "collect": [
+          "cucumber-collect"
+        ],
+        "prepare": [
+          "cucumber-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "dill",
+      "name": "Dill",
+      "scientific": "Anethum graveolens",
+      "family": "Apiaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-dill"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "dill-germinate"
+        ],
+        "grow": [
+          "dill-grow"
+        ],
+        "collect": [
+          "dill-collect"
+        ],
+        "prepare": [
+          "dill-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
       "id": "habanero",
       "name": "Habanero pepper",
       "scientific": "Capsicum chinense",
@@ -133,6 +269,143 @@
         ],
         "prepare": [
           "habanero-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "lettuce",
+      "name": "Lettuce",
+      "scientific": "Lactuca sativa",
+      "family": "Asteraceae",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-lettuce.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.125,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "lettuce-germinate"
+        ],
+        "grow": [
+          "lettuce-grow"
+        ],
+        "collect": [
+          "lettuce-collect"
+        ],
+        "prepare": [
+          "lettuce-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "muskmelon",
+      "name": "Muskmelon (cantaloupe)",
+      "scientific": "Cucumis melo",
+      "family": "Cucurbitaceae",
+      "sources": [
+        "https://seedsavers.org/grow-melon/",
+        "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "muskmelon-germinate"
+        ],
+        "grow": [
+          "muskmelon-grow"
+        ],
+        "collect": [
+          "muskmelon-collect"
+        ],
+        "prepare": [
+          "muskmelon-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "okra",
+      "name": "Okra",
+      "scientific": "Abelmoschus esculentus",
+      "family": "Malvaceae",
+      "sources": [
+        "https://seedsavers.org/okra/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        }
+      },
+      "steps": {
+        "germinate": [
+          "okra-germinate"
+        ],
+        "grow": [
+          "okra-grow"
+        ],
+        "collect": [
+          "okra-collect"
+        ],
+        "prepare": [
+          "okra-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "radish",
+      "name": "Garden radish",
+      "scientific": "Raphanus sativus",
+      "family": "Brassicaceae",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-radishes.pdf",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-radishes"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "radish-germinate"
+        ],
+        "grow": [
+          "radish-grow"
+        ],
+        "collect": [
+          "radish-collect"
+        ],
+        "prepare": [
+          "radish-prepare"
         ]
       },
       "techniques": [
@@ -276,6 +549,41 @@
     },
     {
       "version": 1,
+      "id": "watermelon",
+      "name": "Watermelon",
+      "scientific": "Citrullus lanatus",
+      "family": "Cucurbitaceae",
+      "sources": [
+        "https://seedsavers.org/grow-watermelon/",
+        "https://extension.usu.edu/yardandgarden/research/watermelon-in-the-garden"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "watermelon-germinate"
+        ],
+        "grow": [
+          "watermelon-grow"
+        ],
+        "collect": [
+          "watermelon-collect"
+        ],
+        "prepare": [
+          "watermelon-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
       "id": "zinnia",
       "name": "Zinnia",
       "scientific": "Zinnia elegans",
@@ -312,6 +620,34 @@
   ],
   "steps": [
     {
+      "id": "arugula-collect",
+      "sources": [
+        "https://seedsavers.org/wp-content/uploads/2023/07/PDF-Grow-_-Save-Arugula-1.pdf"
+      ],
+      "body": "For a home seed crop, leave at least five plants to flower together. To reduce crossing, separate flowering varieties by 800 feet to half a mile. Cut stalks when most pods are pale brown and brittle. Spread them on a cloth under cover until a fingernail leaves no dent in the seed."
+    },
+    {
+      "id": "arugula-germinate",
+      "sources": [
+        "https://seedsavers.org/wp-content/uploads/2023/07/PDF-Grow-_-Save-Arugula-1.pdf"
+      ],
+      "body": "Sow garden arugula outdoors after the last hard spring frost or in late summer for fall leaves. Cover seeds with 1/4 inch of soil. Look for seedlings in about 7 to 10 days."
+    },
+    {
+      "id": "arugula-grow",
+      "sources": [
+        "https://seedsavers.org/wp-content/uploads/2023/07/PDF-Grow-_-Save-Arugula-1.pdf"
+      ],
+      "body": "Thin to 10 inches between full-sized plants. Pick a few leaves at a time for salads. Hot weather brings on flowering, so sow small batches in succession for a longer leaf harvest. Start seed plants early enough to build a full rosette before the heat."
+    },
+    {
+      "id": "arugula-prepare",
+      "sources": [
+        "https://seedsavers.org/wp-content/uploads/2023/07/PDF-Grow-_-Save-Arugula-1.pdf"
+      ],
+      "body": "Rub a few stalks between your palms over a deep bowl. If pods resist opening, give them more drying time. Once the seeds fall freely, rub the remaining stalks, screen out pod pieces and use a light breeze to separate the chaff."
+    },
+    {
       "id": "basil-collect",
       "sources": [
         "https://extension.illinois.edu/herbs/basil",
@@ -346,6 +682,90 @@
         "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/preparing-your-vegetable-garden-for-fall"
       ],
       "body": "Finish drying the spikes in the bag. Rub the dry flower cups over a light-colored dish. Separate black seeds from the flaky debris and dry thoroughly before storage."
+    },
+    {
+      "id": "cilantro-collect",
+      "sources": [
+        "https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden"
+      ],
+      "body": "Watch the round fruits that form after flowering. When the seed heads turn brown, clip them straight into a paper bag to catch any loose coriander."
+    },
+    {
+      "id": "cilantro-germinate",
+      "sources": [
+        "https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden"
+      ],
+      "body": "Choose a sunny, well-drained bed for a cool stretch of weather. Sow half an inch deep after spring frost, or in fall where winters are mild. Water regularly as the seedlings establish. Allow about three weeks for emergence."
+    },
+    {
+      "id": "cilantro-grow",
+      "sources": [
+        "https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden"
+      ],
+      "body": "Thin according to the harvest you want. Leave 2 inches between plants for cilantro leaves or 8 to 10 inches for coriander seed. Let the seed plants flower. Ease off watering once plants are established and avoid leaving the bed soggy."
+    },
+    {
+      "id": "cilantro-prepare",
+      "sources": [
+        "https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden"
+      ],
+      "body": "Hang the bag with the heads pointing down. As the stems dry, the coriander drops to the bottom. Lift out the stems and pick away loose plant debris. Let the harvest dry completely before sealing it."
+    },
+    {
+      "id": "cucumber-collect",
+      "sources": [
+        "https://seedsavers.org/grow-cucumber/"
+      ],
+      "body": "Leave marked cucumbers well past slicing size. Watch for a color shift, often to yellow or orange, and a gradual loss of firmness. Give the seeds several more weeks after the color changes. If the vine fails, bring the fruit inside and wait for it to soften."
+    },
+    {
+      "id": "cucumber-germinate",
+      "sources": [
+        "https://seedsavers.org/grow-cucumber/"
+      ],
+      "body": "Once frost danger has passed and the soil has warmed, sow 1 inch deep. For climbing cucumbers on a trellis, leave 12 to 15 inches between plants. Watch for seedlings in 4 to 10 days."
+    },
+    {
+      "id": "cucumber-grow",
+      "sources": [
+        "https://seedsavers.org/grow-cucumber/"
+      ],
+      "body": "Guide climbing vines onto a trellis to keep fruit off the ground. Water consistently to limit bitterness. If you plan to save seed, arrange isolation or controlled hand pollination before flowers open. Mark the fruits you intend to leave on the vine."
+    },
+    {
+      "id": "cucumber-prepare",
+      "sources": [
+        "https://seedsavers.org/grow-cucumber/"
+      ],
+      "body": "Halve the fruit lengthwise and scoop the seeds and pulp into a container. Let the gel loosen for 1 to 3 days at 70 to 80°F. Add water, stir, let the heavy seeds settle and pour off floating debris. Rinse the seeds in a sieve and spread them on a screen with good airflow. A dry test seed snaps when bent."
+    },
+    {
+      "id": "dill-collect",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-dill"
+      ],
+      "body": "For seed, leave the heads on the plant past the green stage used for pickles. Cut the stalks as the seeds approach a tan color, before they scatter. Slip a paper bag over each head, tie it to the stem and make small air holes in the sides."
+    },
+    {
+      "id": "dill-germinate",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-dill"
+      ],
+      "body": "Dill is tricky to transplant. After the last spring frost, sow it a quarter inch deep where it will stay. Choose well-drained soil with at least six hours of direct sun and keep the seedbed moist."
+    },
+    {
+      "id": "dill-grow",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-dill"
+      ],
+      "body": "Once the seedlings reach 2 inches tall, thin them to leave 10 to 12 inches between plants. Keep weeds down. Snip feathery leaves before flowering and leave the umbrella-shaped flower heads in place for seed."
+    },
+    {
+      "id": "dill-prepare",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-dill"
+      ],
+      "body": "Hang the bagged heads upside down in a warm, airy spot out of direct sun. Collect seeds as they drop into the bag. Check the storage jar soon after packing. If moisture appears inside, spread the seeds out to dry again."
     },
     {
       "id": "dry-storage",
@@ -385,6 +805,121 @@
         "https://shop.seedsavers.org/site/pdf/grow-save-peppers.pdf"
       ],
       "body": "Scrape mature seeds onto a tray. Separate the flesh and spread seeds on a screen away from direct sun. Let them dry until brittle. Label the packet as hot pepper and wash hands and tools."
+    },
+    {
+      "id": "lettuce-collect",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-lettuce.pdf"
+      ],
+      "body": "Let your seed plants send up flower stalks. Keep flowering lettuce varieties 10 to 20 feet apart to reduce crossing. Watch for white tufts where the flowers were. Pinch the tufts and lift the seeds into a bag before the wind takes them. Check back as more heads ripen."
+    },
+    {
+      "id": "lettuce-germinate",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-lettuce.pdf"
+      ],
+      "body": "Choose a cool stretch in spring or fall. Sow directly in the bed, spacing seeds about an inch apart and covering them with just 1/8 inch of soil."
+    },
+    {
+      "id": "lettuce-grow",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-lettuce.pdf"
+      ],
+      "body": "Thin looseleaf lettuce to 6 to 8 inches apart. Give crisphead types up to 12 inches. To harvest baby leaves a second time, cut 1 to 2 inches above the soil. Leave seed plants uncut, with 12 to 16 inches between them."
+    },
+    {
+      "id": "lettuce-prepare",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-lettuce.pdf"
+      ],
+      "body": "Rub the dry tufts lightly between your palms over a tray. The flat seeds should come free of the fluff. Pick out stems, then use a gentle draft to carry away the lighter fragments. Check the discarded fluff for seeds before clearing the tray."
+    },
+    {
+      "id": "muskmelon-collect",
+      "sources": [
+        "https://seedsavers.org/grow-melon/"
+      ],
+      "body": "Many cantaloupes release easily from the stem when ripe. For varieties that stay attached, check for stronger fragrance and a change in rind color, then cut the stem. Slice a ripe fruit lengthwise and scoop the central seed cavity into a strainer. Keep firm, full seeds."
+    },
+    {
+      "id": "muskmelon-germinate",
+      "sources": [
+        "https://seedsavers.org/grow-melon/"
+      ],
+      "body": "Direct sow outdoors after frost danger passes. Space hills 6 feet apart and plant 6 to 8 seeds per hill, half an inch to 1 inch deep. Look for sprouts in 4 to 7 days, then thin to 3 or 4 seedlings per hill."
+    },
+    {
+      "id": "muskmelon-grow",
+      "sources": [
+        "https://seedsavers.org/grow-melon/",
+        "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden"
+      ],
+      "body": "Remove covers as flowers open. To keep a variety true, plan for isolation from other Cucumis melo varieties or use controlled hand pollination. Give roots a deep soaking between dry spells. Reduce irrigation as fruit approaches ripeness."
+    },
+    {
+      "id": "muskmelon-prepare",
+      "sources": [
+        "https://seedsavers.org/grow-melon/"
+      ],
+      "body": "Rinse the pulp away in the strainer and spread the seeds thinly on a clean screen or coffee filter. Check one seed before sealing the batch. If it flexes, give it longer to dry. A clean snap signals that it is ready."
+    },
+    {
+      "id": "okra-collect",
+      "sources": [
+        "https://seedsavers.org/okra/"
+      ],
+      "body": "Mark a few pods to skip during the kitchen harvest. Let them grow past the tender stage until the husks turn brown and brittle. Wear gloves as you pick and handle dry pods because the spines can irritate skin."
+    },
+    {
+      "id": "okra-germinate",
+      "sources": [
+        "https://seedsavers.org/okra/"
+      ],
+      "body": "Okra likes hot soil. For direct sowing, aim for soil warmer than 80°F and plant half an inch deep, 2 inches apart. In a short summer, get a head start in indoor flats and move seedlings outside once the garden warms up."
+    },
+    {
+      "id": "okra-grow",
+      "sources": [
+        "https://seedsavers.org/okra/"
+      ],
+      "body": "Thin the row to 12 to 18 inches between plants. If you want to maintain a variety over several generations, plan to save seed from 5 to 10 plants. Seed Savers Exchange recommends 500 to 1,600 feet between varieties to reduce crossing."
+    },
+    {
+      "id": "okra-prepare",
+      "sources": [
+        "https://seedsavers.org/okra/"
+      ],
+      "body": "Finish drying the pods on a screen or in a hanging mesh bag. With gloves on, crack each brittle pod over a tray. Roll the pieces between your hands to free the seeds, then sift away smaller flakes of husk."
+    },
+    {
+      "id": "radish-collect",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-radishes.pdf"
+      ],
+      "body": "Plan for at least five flowering plants. Other garden radishes and wild radish can cross with your crop. Aim for 800 feet to half a mile of isolation. Cut branches as the pods turn brown and brittle. Spread them on cloth out of the rain to finish drying."
+    },
+    {
+      "id": "radish-germinate",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-radishes.pdf",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-radishes"
+      ],
+      "body": "For small garden radishes, loosen the top 6 inches of soil. Sow outdoors as soon as the spring soil is workable or in early fall. Space seeds an inch apart and cover with 1/2 inch of soil. Long daikon types need a deeper bed."
+    },
+    {
+      "id": "radish-grow",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-radishes.pdf",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-radishes"
+      ],
+      "body": "Pull the first small roots to leave about 2 inches between table radishes. Water evenly to reduce splitting. For seed, leave annual types 4 to 6 inches apart. Biennial types need to overwinter before flowering and need 12 to 18 inches between seed plants."
+    },
+    {
+      "id": "radish-prepare",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-radishes.pdf"
+      ],
+      "body": "Radish pods can stay closed long after they dry. Fold a tarp over the stalks and tread on the pods to break them up. Check a few fragments for trapped seeds. Screen out the largest pieces, then winnow the lighter chaff away from the heavy seeds."
     },
     {
       "id": "snap-pea-collect",
@@ -558,6 +1093,35 @@
         "https://site.extension.uga.edu/gardener/2025/04/growing-good-tomatoes/"
       ],
       "body": "Water at soil level and count rain toward the weekly total. Minnesota Extension suggests about an inch per week. In Georgia, UGA recommends one to two inches. Check moisture below the surface and adjust for heat and soil type. Consistent moisture helps prevent blossom-end rot."
+    },
+    {
+      "id": "watermelon-collect",
+      "sources": [
+        "https://seedsavers.org/grow-watermelon/"
+      ],
+      "body": "Use a seeded watermelon. Look for several ripeness clues together, including a yellow patch where the melon touches the soil, a drying tendril opposite the fruit and a dull rind. Cut the stem and set aside plump, firm seeds as you slice the melon."
+    },
+    {
+      "id": "watermelon-germinate",
+      "sources": [
+        "https://seedsavers.org/grow-watermelon/"
+      ],
+      "body": "After the last frost, make hills at least 6 feet apart to give vines room to run. Sow 6 to 8 seeds per hill, cover with half an inch of soil and water. Expect sprouts in 4 to 12 days. Thin to 3 or 4 plants per hill."
+    },
+    {
+      "id": "watermelon-grow",
+      "sources": [
+        "https://seedsavers.org/grow-watermelon/",
+        "https://extension.usu.edu/yardandgarden/research/watermelon-in-the-garden"
+      ],
+      "body": "Remove row covers when flowering starts. For seed saving, plan to separate watermelon varieties by at least 800 feet or use controlled hand pollination. Water deeply at the roots and ease back as melons ripen."
+    },
+    {
+      "id": "watermelon-prepare",
+      "sources": [
+        "https://seedsavers.org/grow-watermelon/"
+      ],
+      "body": "Rinse the seeds in a strainer to wash away pieces of flesh. Scatter them across a clean coffee filter or screen so air can reach each seed. Keep varieties on separate labeled surfaces until completely dry."
     },
     {
       "id": "zinnia-collect",

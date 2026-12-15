@@ -1,3 +1,4 @@
+import {reading} from './reading.js'
 import fs from 'node:fs'
 import path from 'node:path'
 import {pathToFileURL} from 'node:url'
@@ -75,6 +76,12 @@ export function compile(root='.'){
 }
 if(pathToFileURL(process.argv[1]).href===import.meta.url){
  const {guides,catalog}=compile()
+ const pages=reading(catalog)
+ if(!process.argv.includes('--check'))fs.mkdirSync('read',{recursive:true})
+ for(const [file,body] of Object.entries(pages)){
+  if(process.argv.includes('--check'))assert.equal(fs.readFileSync(file,'utf8'),body,'Run npm run build for '+file)
+  else fs.writeFileSync(file,body)
+ }
  const outputs={'catalog.json':catalog,...Object.fromEntries(Object.entries(guides).map(([k,v])=>['guides/'+k+'.json',v]))}
  for(const file of fs.readdirSync('guides'))assert(outputs['guides/'+file],'Missing legacy ID '+file)
  for(const [p,v] of Object.entries(outputs)){

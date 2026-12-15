@@ -1,0 +1,24 @@
+version: 1
+id: radish
+name: Garden radish
+scientific: Raphanus sativus
+family: Brassicaceae
+sources:
+  - https://shop.seedsavers.org/site/pdf/grow-save-radishes.pdf
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-radishes
+parameters:
+  depth:
+    value: 0.5
+    unit: in
+  method: direct
+steps:
+  germinate:
+    - radish-germinate
+  grow:
+    - radish-grow
+  collect:
+    - radish-collect
+  prepare:
+    - radish-prepare
+techniques:
+  - dry-storage

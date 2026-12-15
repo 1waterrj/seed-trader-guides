@@ -1,0 +1,23 @@
+version: 1
+id: lettuce
+name: Lettuce
+scientific: Lactuca sativa
+family: Asteraceae
+sources:
+  - https://shop.seedsavers.org/site/pdf/grow-save-lettuce.pdf
+parameters:
+  depth:
+    value: 0.125
+    unit: in
+  method: direct
+steps:
+  germinate:
+    - lettuce-germinate
+  grow:
+    - lettuce-grow
+  collect:
+    - lettuce-collect
+  prepare:
+    - lettuce-prepare
+techniques:
+  - dry-storage

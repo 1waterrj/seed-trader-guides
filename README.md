@@ -1,13 +1,6 @@
 # Seed Trader field guides
 
-Original growing and seed-saving notes for home gardeners. Each guide is a JSON document with four short passages that can be read separately on a plant page or in an email.
-
-- [Tomato](guides/tomato.json) — *Solanum lycopersicum*
-- [Zinnia](guides/zinnia.json) — *Zinnia elegans*
-- [Sweet basil](guides/basil.json) — *Ocimum basilicum*
-- [Habanero pepper](guides/habanero.json) — *Capsicum chinense*
-- [Annual sunflower](guides/sunflower.json) — *Helianthus annuus*
-- [Sugar snap pea](guides/snap-pea.json) — *Pisum sativum*
+[Browse the field guides](read/README.md) for germination, growing, seed collection and preparation. Each guide includes sources, editable steps and available illustrations. Start with [tomato](read/tomato.md) or [lettuce](read/lettuce.md).
 
 ## Before saving seed
 
@@ -25,7 +18,7 @@ The source of truth is [plant YAML](plants/) and [Markdown steps](steps/), check
 
 - [catalog.json](catalog.json) is the portable version 1 export. Find a plant by id, then resolve its ordered steps against the top-level steps array. Each step has its own citations and optional media. Additional techniques are separate from the four core sections.
 - [Black Krim](plants/black-krim.yaml) inherits tomato taxonomy, cultivation and procedures. Scalars override parent values. Parameters and phases override one key at a time. A supplied list replaces the inherited list. Source lists are combined. Parent cycles are invalid.
-- [Dry storage](steps/dry-storage.md) demonstrates one technique shared by six crops.
+- [Dry storage](steps/dry-storage.md) demonstrates one technique shared by multiple crops.
 - guides/ remains the flat species-only compatibility export. Pin consumers to a reviewed Git commit. A new cultivar does not create a new legacy guide.
 
 Use stable IDs rather than file positions. Measurements carry explicit units. Missing fields mean unknown, not zero. References are evidence links, not a grant to reproduce their contents.
@@ -36,4 +29,4 @@ Start with [tomato](plants/tomato.yaml) and [one illustrated step](steps/tomato-
 
 Order steps within each stage. Put regional advice in sourced prose. Use germinationMixTemperature for the starting medium (°F), soilPH for the site, hardeningDuration for outdoor acclimation (weeks), and vineSpacing only for vining plants (feet). Count startBeforeTransplant back from a locally chosen transplant date. Omit unknowns. Black Krim inherits these species defaults. Override a stage by supplying its entire ordered list.
 
-Run npm ci, npm run build and npm test. Commit the source, media, catalog and generated guides together.
+Run npm ci, npm run build and npm test. Commit the source, media, catalog, generated guides and read/ pages together.

@@ -41,3 +41,17 @@ test('check media metadata against real pixels and reject duplicate IDs',t=>{
  fs.writeFileSync(p,bad);assert.throws(()=>compile(root))
  }
 })
+
+test('the readable edition includes cultivars, all stages, credited images and editable sources',async()=>{
+ const {reading}=await import('../scripts/reading.js')
+ const {catalog}=compile()
+ const pages=reading(catalog)
+ for(const p of catalog.plants){
+  const body=pages['read/'+p.id+'.md']
+  assert(pages['read/README.md'].includes(']('+p.id+'.md)'))
+  for(const stage of ['Germinate','Grow','Collect seed','Clean and dry'])assert(body.includes('## '+stage))
+  for(const id of Object.values(p.steps).flat())assert(body.includes('../steps/'+id+'.md'))
+ }
+ assert(pages['read/black-krim.md'].includes('../media/tomato-germinate.jpg'))
+ assert(pages['read/tomato.md'].includes('CC-BY-4.0'))
+})
