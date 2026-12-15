@@ -6,7 +6,9 @@
 
 Look for a faint red blush across the green leaves of this heirloom. The leaves gather into a loose head.
 
-Based on [the parent guide](lettuce.md).
+Crop guide · [Lettuce](lettuce.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

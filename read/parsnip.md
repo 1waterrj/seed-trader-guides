@@ -4,6 +4,8 @@
 
 *Pastinaca sativa* · Apiaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 Choose deep, well-drained soil in full sun. Sow directly half an inch deep so the taproot can develop undisturbed. Mark the row and keep it evenly moist for up to three weeks while waiting for sprouts.

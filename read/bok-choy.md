@@ -4,6 +4,8 @@
 
 *Brassica rapa subsp. chinensis* · Brassicaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 For a fall crop in Minnesota, sow outdoors in July. Cover the seeds with a quarter inch of soil. Elsewhere, time sowing so the plants fill out in cool fall weather.

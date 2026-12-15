@@ -6,7 +6,9 @@
 
 Also called May Wonder, this looseleaf lettuce holds its rounded lime-green leaves upright and favors cool weather.
 
-Based on [the parent guide](lettuce.md).
+Crop guide · [Lettuce](lettuce.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

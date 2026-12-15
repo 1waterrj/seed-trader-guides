@@ -4,6 +4,8 @@
 
 *Cucurbita pepo* · Cucurbitaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 Wait until frost danger has passed and the soil is warm. Sow an inch deep in a sunny spot. Check the packet for the mature width of your variety before spacing the plants.

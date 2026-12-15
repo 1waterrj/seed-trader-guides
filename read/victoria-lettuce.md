@@ -6,7 +6,9 @@
 
 This heat-tolerant butterhead forms a weighty head that stays open at the top and resists early flowering.
 
-Based on [the parent guide](lettuce.md).
+Crop guide · [Lettuce](lettuce.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

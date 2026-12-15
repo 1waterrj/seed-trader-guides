@@ -4,6 +4,8 @@
 
 *Solanum melongena* · Solanaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 Count back 7 to 10 weeks from your expected transplant date. Start indoors in moist seed mix. Minnesota Extension suggests a quarter inch of cover, while Seed Savers Exchange uses half an inch. Keep the tray warm and give sprouts bright light.

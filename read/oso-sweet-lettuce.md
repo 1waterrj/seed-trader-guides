@@ -6,7 +6,9 @@
 
 A miniature butterhead sized for a single salad, with glossy outer leaves and a tightly folded, tender heart.
 
-Based on [the parent guide](lettuce.md).
+Crop guide · [Lettuce](lettuce.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

@@ -6,7 +6,9 @@
 
 Look for a yellow background under the green stripes as this tangy slicing tomato ripens.
 
-Based on [the parent guide](tomato.md).
+Crop guide · [Tomato](tomato.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

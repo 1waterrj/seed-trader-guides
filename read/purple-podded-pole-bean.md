@@ -6,7 +6,9 @@
 
 Lilac blooms give way to stringless purple pods that turn green in the pot.
 
-Based on [the parent guide](common-bean.md).
+Crop guide · [Common bean](common-bean.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

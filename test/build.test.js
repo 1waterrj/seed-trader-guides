@@ -55,3 +55,19 @@ test('the readable edition includes cultivars, all stages, credited images and e
  assert(pages['read/black-krim.md'].includes('../media/tomato-germinate.jpg'))
  assert(pages['read/tomato.md'].includes('CC-BY-4.0'))
 })
+
+test('every plant is listed once, cultivars link both ways and new crops remain discoverable',async()=>{
+ const {reading}=await import('../scripts/reading.js')
+ const {catalog}=compile()
+ const pages=reading(catalog)
+ const index=pages['read/README.md']
+ for(const p of catalog.plants){
+  assert.equal(index.split(']('+p.id+'.md)').length,2,p.id)
+  if(!p.parent)continue
+  assert(pages['read/'+p.parent+'.md'].includes(']('+p.id+'.md)'))
+  assert(pages['read/'+p.id+'.md'].includes(']('+p.parent+'.md)'))
+ }
+ const extra={...catalog.plants.find(p=>!p.parent),id:'unclassified',name:'New crop'}
+ const updated=reading({...catalog,plants:[...catalog.plants,extra]})
+ assert.match(updated['read/README.md'],/## Other crops[\s\S]*New crop/)
+})

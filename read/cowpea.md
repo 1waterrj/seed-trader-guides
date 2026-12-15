@@ -4,6 +4,10 @@
 
 *Vigna unguiculata* · Fabaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
+**Named varieties** · [Mississippi Purple Cowpea](mississippi-purple-cowpea.md) · [Mississippi Silver Cowpea](mississippi-silver-cowpea.md)
+
 ## Germinate
 
 After the last frost, sow directly into warm soil about half an inch deep. Leave two to three inches between seeds and water the row well.

@@ -6,7 +6,9 @@
 
 Light ribs mark the firm rind of this large muskmelon with a thick layer of orange flesh.
 
-Based on [the parent guide](muskmelon.md).
+Crop guide · [Muskmelon (cantaloupe)](muskmelon.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

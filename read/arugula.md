@@ -4,6 +4,8 @@
 
 *Eruca sativa* · Brassicaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 Sow garden arugula outdoors after the last hard spring frost or in late summer for fall leaves. Cover seeds with 1/4 inch of soil. Look for seedlings in about 7 to 10 days.

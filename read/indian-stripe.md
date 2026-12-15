@@ -6,7 +6,9 @@
 
 Faint green stripes fade as these flattened tomatoes ripen to maroon with green shoulders.
 
-Based on [the parent guide](tomato.md).
+Crop guide · [Tomato](tomato.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

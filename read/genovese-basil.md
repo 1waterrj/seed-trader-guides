@@ -6,7 +6,9 @@
 
 Broad, fragrant leaves make this Italian sweet basil a favorite for pesto.
 
-Based on [the parent guide](basil.md).
+Crop guide · [Sweet basil](basil.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

@@ -6,7 +6,9 @@
 
 Thick stalks carry huge flower heads filled with gray striped seeds.
 
-Based on [the parent guide](sunflower.md).
+Crop guide · [Annual sunflower](sunflower.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

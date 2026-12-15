@@ -6,7 +6,9 @@
 
 Allow a long season for this sweet golden beefsteak to develop its scarlet blush.
 
-Based on [the parent guide](tomato.md).
+Crop guide · [Tomato](tomato.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

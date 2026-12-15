@@ -4,6 +4,10 @@
 
 *Daucus carota* · Apiaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
+**Named varieties** · [Danvers carrot](danvers-carrot.md) · [Red Cored Chantenay carrot](red-cored-chantenay-carrot.md) · [Scarlet Nantes carrot](scarlet-nantes-carrot.md)
+
 ## Germinate
 
 Sow carrots directly in loose soil under a quarter inch of fine earth. Keep the surface moist and mark the row. The first pair of leaves looks like grass, and seedlings can take three weeks to appear.

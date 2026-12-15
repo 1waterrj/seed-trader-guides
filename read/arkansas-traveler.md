@@ -6,7 +6,9 @@
 
 A mild pink slicer for hot gardens. Its medium-sized fruit ripens from midseason onward.
 
-Based on [the parent guide](tomato.md).
+Crop guide · [Tomato](tomato.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

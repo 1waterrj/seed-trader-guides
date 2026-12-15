@@ -6,7 +6,9 @@
 
 Upright plants bear single and double blooms, mostly scarlet with an occasional orange flower.
 
-Based on [the parent guide](zinnia.md).
+Crop guide · [Zinnia](zinnia.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

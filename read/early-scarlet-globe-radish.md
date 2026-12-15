@@ -6,7 +6,9 @@
 
 An early choice for containers, with bright red globes and a mild, juicy crunch.
 
-Based on [the parent guide](radish.md).
+Crop guide · [Garden radish](radish.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

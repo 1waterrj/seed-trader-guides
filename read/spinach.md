@@ -4,6 +4,8 @@
 
 *Spinacia oleracea* · Amaranthaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 Sow outdoors half an inch deep as soon as spring soil is workable. For another crop in cool weather, sow again in late summer.

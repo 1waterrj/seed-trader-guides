@@ -4,6 +4,10 @@
 
 *Ocimum basilicum* · Lamiaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
+**Named varieties** · [Dark Opal basil](dark-opal-basil.md) · [Genovese basil](genovese-basil.md)
+
 ## Germinate
 
 Wait for warm soil and frost-free nights. Sow shallowly, about ¼ inch deep. Mist gently to avoid washing the small seeds away.

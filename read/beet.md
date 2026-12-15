@@ -4,6 +4,10 @@
 
 *Beta vulgaris* · Amaranthaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
+**Named varieties** · [Bull's Blood beet](bulls-blood-beet.md) · [Chioggia beet](chioggia-beet.md) · [Detroit Dark Red beet](detroit-dark-red-beet.md)
+
 ## Germinate
 
 Direct sow beets half an inch deep in a sunny bed with loose, well-drained soil. Start in cool spring weather and water gently to keep the seedbed evenly moist.

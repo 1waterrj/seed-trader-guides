@@ -4,6 +4,8 @@
 
 *Glycine max* · Fabaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 Choose a vegetable soybean variety for edamame. After frost danger passes, sow about an inch deep in warm, well-drained soil. Protect the emerging row if rabbits visit the garden.

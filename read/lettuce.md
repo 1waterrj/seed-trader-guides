@@ -4,6 +4,10 @@
 
 *Lactuca sativa* · Asteraceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
+**Named varieties** · [Brown Goldring Lettuce](brown-goldring-lettuce.md) · [Buttercrunch Lettuce](buttercrunch-lettuce.md) · [Capitan Lettuce](capitan-lettuce.md) · [Cherokee Lettuce](cherokee-lettuce.md) · [Crader Family Lettuce](crader-family-lettuce.md) · [Flashy Troutback Lettuce](flashy-troutback-lettuce.md) · [Merveille de Mai Lettuce](merveille-de-mai-lettuce.md) · [OSO Sweet Lettuce](oso-sweet-lettuce.md) · [Victoria Lettuce](victoria-lettuce.md)
+
 ## Germinate
 
 Choose a cool stretch in spring or fall. Sow directly in the bed, spacing seeds about an inch apart and covering them with just 1/8 inch of soil.

@@ -4,6 +4,10 @@
 
 *Cucumis sativus* · Cucurbitaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
+**Named varieties** · [Boston Pickling Improved Cucumber](boston-pickling-improved-cucumber.md) · [Marketmore 76 Cucumber](marketmore-76-cucumber.md) · [Straight Eight Cucumber](straight-eight-cucumber.md)
+
 ## Germinate
 
 Once frost danger has passed and the soil has warmed, sow 1 inch deep. For climbing cucumbers on a trellis, leave 12 to 15 inches between plants. Watch for seedlings in 4 to 10 days.

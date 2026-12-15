@@ -6,7 +6,9 @@
 
 Flat white beans with maroon swirls develop a rich, nutty flavor. Also known as Large Speckled Calico.
 
-Based on [the parent guide](lima-bean.md).
+Crop guide · [Lima bean](lima-bean.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

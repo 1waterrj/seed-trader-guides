@@ -4,6 +4,8 @@
 
 *Tagetes patula* · Asteraceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 Sow outdoors once the soil reaches 65°F. To get a head start indoors, cover seeds with a quarter inch of seed-starting mix and mist gently. At 70 to 75°F, indoor seedlings usually emerge in 5 to 8 days.

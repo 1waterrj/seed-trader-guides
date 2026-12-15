@@ -4,6 +4,10 @@
 
 *Zinnia elegans* · Asteraceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
+**Named varieties** · [Envy zinnia](envy-zinnia.md) · [Gift zinnia](gift-zinnia.md) · [Luminosa zinnia](luminosa-zinnia.md)
+
 ## Germinate
 
 Sow directly in a sunny bed after frost once the soil warms. Cover with about ¼ inch of soil and keep the surface moist until emergence.

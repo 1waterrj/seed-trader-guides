@@ -6,7 +6,9 @@
 
 A brown crowder whose pale green pods turn purple before drying to brown.
 
-Based on [the parent guide](cowpea.md).
+Crop guide · [Cowpea](cowpea.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

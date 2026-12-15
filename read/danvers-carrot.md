@@ -6,7 +6,9 @@
 
 A broad orange carrot that narrows to a point. Its sturdy roots handle heavier garden soils and keep well into winter.
 
-Based on [the parent guide](carrot.md).
+Crop guide · [Carrot](carrot.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

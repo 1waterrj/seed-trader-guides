@@ -6,7 +6,9 @@
 
 Thick, reddish orange roots give this French heirloom a place in gardens where long, slender carrots struggle in heavy soil.
 
-Based on [the parent guide](carrot.md).
+Crop guide · [Carrot](carrot.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

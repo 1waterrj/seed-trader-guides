@@ -4,6 +4,8 @@
 
 *Brassica juncea* · Brassicaceae
 
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
+
 ## Germinate
 
 Sow mustard greens outdoors about an inch apart. You can start in early spring even if a light frost is still possible.

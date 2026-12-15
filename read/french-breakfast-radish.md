@@ -6,7 +6,9 @@
 
 A slender red radish with a distinctive white tip. Small tops give way to long, crisp roots.
 
-Based on [the parent guide](radish.md).
+Crop guide · [Garden radish](radish.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 

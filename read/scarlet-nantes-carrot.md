@@ -6,7 +6,9 @@
 
 A sweet orange carrot with a small, darker center. Set some of the harvest aside for storage.
 
-Based on [the parent guide](carrot.md).
+Crop guide · [Carrot](carrot.md)
+
+[Germinate](#germinate) · [Grow](#grow) · [Collect seed](#collect-seed) · [Clean and dry](#clean-and-dry)
 
 ## Germinate
 
