@@ -1,0 +1,15 @@
+{
+  "id": "sweet-corn",
+  "name": "Sweet corn",
+  "scientific": "Zea mays",
+  "germinate": "Wait for the soil to warm to the temperature on your packet. Sow directly about an inch deep, 8 to 12 inches apart. Keep the seedbed evenly moist through emergence, especially for supersweet types.",
+  "grow": "Plant a block at least four rows wide so wind carries pollen to the silks. Nearby corn can change the texture of this harvest. To save seed, choose an open-pollinated variety and plan controlled pollination before silks appear. Wind can carry pollen well beyond your garden.",
+  "collect": "Mark ears with known pollination and let them mature well past the tender eating stage. Collect dry ears from many plants across the block. Remove husks promptly so moisture can escape.",
+  "prepare": "Keep ears in a dry place protected from rodents for at least two months. Once fully dry, work kernels loose from each cob by hand. Keep each variety separate and note any uncertainty about nearby pollen on the label.",
+  "sources": [
+    "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-sweet-corn",
+    "https://seedsavers.org/learn/isolation-methods/",
+    "https://extension.usu.edu/yardandgarden/research/collecting-and-storing-seeds-from-your-garden",
+    "https://ucanr.edu/sites/default/files/2016-09/248080.pdf"
+  ]
+}

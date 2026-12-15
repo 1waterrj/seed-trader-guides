@@ -1,0 +1,24 @@
+version: 1
+id: calendula
+name: Calendula
+scientific: Calendula officinalis
+family: Asteraceae
+sources:
+  - https://hort.extension.wisc.edu/articles/calendula-calendula-officinalis/
+  - https://www.rhs.org.uk/propagation/seed-collecting-storing
+parameters:
+  depth:
+    value: 0.25
+    unit: in
+  method: direct
+steps:
+  germinate:
+    - calendula-germinate
+  grow:
+    - calendula-grow
+  collect:
+    - calendula-collect
+  prepare:
+    - calendula-prepare
+techniques:
+  - dry-storage

@@ -1,0 +1,24 @@
+version: 1
+id: bell-pepper
+name: Bell pepper
+scientific: Capsicum annuum
+family: Solanaceae
+sources:
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers
+  - https://seedsavers.org/grow-pepper/
+parameters:
+  depth:
+    value: 0.25
+    unit: in
+  method: indoors
+steps:
+  germinate:
+    - bell-pepper-germinate
+  grow:
+    - bell-pepper-grow
+  collect:
+    - bell-pepper-collect
+  prepare:
+    - bell-pepper-prepare
+techniques:
+  - dry-storage

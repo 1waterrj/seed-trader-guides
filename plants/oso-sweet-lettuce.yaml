@@ -1,0 +1,7 @@
+version: 1
+id: oso-sweet-lettuce
+name: OSO Sweet Lettuce
+parent: lettuce
+description: A miniature butterhead sized for a single salad, with glossy outer leaves and a tightly folded, tender heart.
+sources:
+  - https://www.vegvariety.cce.cornell.edu/main/detail.php?variety_id=5988

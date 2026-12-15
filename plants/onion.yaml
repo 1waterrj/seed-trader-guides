@@ -1,0 +1,23 @@
+version: 1
+id: onion
+name: Bulb onion
+scientific: Allium cepa
+family: Amaryllidaceae
+sources:
+  - https://seedsavers.org/grow-onion/
+parameters:
+  depth:
+    value: 0.25
+    unit: in
+  method: indoors
+steps:
+  germinate:
+    - onion-germinate
+  grow:
+    - onion-grow
+  collect:
+    - onion-collect
+  prepare:
+    - onion-prepare
+techniques:
+  - dry-storage

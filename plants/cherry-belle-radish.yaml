@@ -1,0 +1,8 @@
+version: 1
+id: cherry-belle-radish
+name: Cherry Belle radish
+parent: radish
+description: Small round roots with smooth red skin and a firm white center make tidy bunches for the market.
+sources:
+  - https://www.uaf.edu/ces/publications/database/gardening/growing-great-brassicas.php
+  - https://fedcoseeds.com/seeds/cherry-belle-radish-2214

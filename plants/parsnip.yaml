@@ -1,0 +1,26 @@
+version: 1
+id: parsnip
+name: Parsnip
+scientific: Pastinaca sativa
+family: Apiaceae
+sources:
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-carrots-and-parsnips
+  - https://extension.usu.edu/yardandgarden/research/parsnips-in-the-garden
+  - https://shop.seedsavers.org/hollow-crown-parsnip
+  - https://www.diyseeds.org/wp-content/plugins/diyseeds/export/uk/voicecode/parsnip.pdf
+parameters:
+  depth:
+    value: 0.5
+    unit: in
+  method: direct
+steps:
+  germinate:
+    - parsnip-germinate
+  grow:
+    - parsnip-grow
+  collect:
+    - parsnip-collect
+  prepare:
+    - parsnip-prepare
+techniques:
+  - dry-storage

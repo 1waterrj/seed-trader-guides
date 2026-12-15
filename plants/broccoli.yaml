@@ -1,0 +1,25 @@
+version: 1
+id: broccoli
+name: Broccoli
+scientific: Brassica oleracea
+family: Brassicaceae
+sources:
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-broccoli
+  - https://seedalliance.org/publications/broccoli-seed-production-quick-reference/
+  - https://shop.seedsavers.org/site/pdf/crop_chart.pdf
+parameters:
+  depth:
+    value: 0.25
+    unit: in
+  method: indoors
+steps:
+  germinate:
+    - broccoli-germinate
+  grow:
+    - broccoli-grow
+  collect:
+    - broccoli-collect
+  prepare:
+    - broccoli-prepare
+techniques:
+  - dry-storage

@@ -1,0 +1,20 @@
+version: 1
+id: mustard-greens
+name: Mustard greens
+scientific: Brassica juncea
+family: Brassicaceae
+sources:
+  - https://seedsavers.org/grow-mustard/
+parameters:
+  method: direct
+steps:
+  germinate:
+    - mustard-greens-germinate
+  grow:
+    - mustard-greens-grow
+  collect:
+    - mustard-greens-collect
+  prepare:
+    - mustard-greens-prepare
+techniques:
+  - dry-storage

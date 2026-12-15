@@ -1,0 +1,7 @@
+version: 1
+id: tommy-toe
+name: Tommy Toe tomato
+parent: tomato
+description: A vigorous cherry tomato that keeps producing small red fruit in summer heat.
+sources:
+  - https://ucanr.edu/sites/default/files/2025-03/2025%20MG%20tomato%20handout_1.pdf

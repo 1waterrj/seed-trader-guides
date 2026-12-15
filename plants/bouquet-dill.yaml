@@ -1,0 +1,8 @@
+version: 1
+id: bouquet-dill
+name: Bouquet dill
+parent: dill
+description: This early dill produces aromatic dark green leaves and broad flower clusters for pickling.
+sources:
+  - https://shop.seedsavers.org/dill-bouquet-organic-herb
+  - https://seedsavers.org/learn/seed-saving/

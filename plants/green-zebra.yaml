@@ -1,0 +1,8 @@
+version: 1
+id: green-zebra
+name: Green Zebra tomato
+parent: tomato
+description: Look for a yellow background under the green stripes as this tangy slicing tomato ripens.
+sources:
+  - https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/heirloom-tomatoes/
+  - https://extension.rutgers.edu/tomato-varieties?nid=2140

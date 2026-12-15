@@ -1,0 +1,26 @@
+version: 1
+id: sweet-corn
+name: Sweet corn
+scientific: Zea mays
+family: Poaceae
+sources:
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-sweet-corn
+  - https://seedsavers.org/learn/isolation-methods/
+  - https://extension.usu.edu/yardandgarden/research/collecting-and-storing-seeds-from-your-garden
+  - https://ucanr.edu/sites/default/files/2016-09/248080.pdf
+parameters:
+  depth:
+    value: 1
+    unit: in
+  method: direct
+steps:
+  germinate:
+    - sweet-corn-germinate
+  grow:
+    - sweet-corn-grow
+  collect:
+    - sweet-corn-collect
+  prepare:
+    - sweet-corn-prepare
+techniques:
+  - dry-storage

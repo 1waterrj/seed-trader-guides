@@ -1,0 +1,8 @@
+version: 1
+id: orangeglo-watermelon
+name: Orangeglo Watermelon
+parent: watermelon
+description: The crisp orange flesh of this sweet watermelon has a hint of tropical fruit.
+sources:
+  - https://victoryseeds.com/products/orangeglo-watermelon
+  - https://shop.seedsavers.org/orangeglo-watermelon

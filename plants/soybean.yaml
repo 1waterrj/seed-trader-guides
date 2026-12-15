@@ -1,0 +1,26 @@
+version: 1
+id: soybean
+name: Soybean
+scientific: Glycine max
+family: Fabaceae
+sources:
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans
+  - https://ask.ifas.ufl.edu/publication/HS1498
+  - https://www.ndsu.edu/agriculture/sites/default/files/2021-05/Soybean%20Growth%20and%20Management%20Quick%20Guide%20%28A1174%29.pdf
+  - https://shop.seedsavers.org/site/pdf/grow-save-beans.pdf
+parameters:
+  depth:
+    value: 1
+    unit: in
+  method: direct
+steps:
+  germinate:
+    - soybean-germinate
+  grow:
+    - soybean-grow
+  collect:
+    - soybean-collect
+  prepare:
+    - soybean-prepare
+techniques:
+  - dry-storage

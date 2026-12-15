@@ -1,0 +1,8 @@
+version: 1
+id: luminosa-zinnia
+name: Luminosa zinnia
+parent: zinnia
+description: Large pink flowers draw butterflies to the summer garden and last well in bouquets.
+sources:
+  - https://shop.seedsavers.org/Luminosa-Zinnia-Flower
+  - https://seedsavers.org/learn/seed-saving/

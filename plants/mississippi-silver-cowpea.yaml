@@ -1,0 +1,8 @@
+version: 1
+id: mississippi-silver-cowpea
+name: Mississippi Silver Cowpea
+parent: cowpea
+description: Silvery pods turn yellow as the large green peas inside mature into brown crowder seeds.
+sources:
+  - https://extension.msstate.edu/lawn-and-garden/vegetable-gardens/peas-southern
+  - https://www.reimerseeds.com/files/digitalcatalog/reimerseeds-catalog.pdf#page=17

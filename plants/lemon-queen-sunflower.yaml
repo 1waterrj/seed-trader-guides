@@ -1,0 +1,8 @@
+version: 1
+id: lemon-queen-sunflower
+name: Lemon Queen sunflower
+parent: sunflower
+description: Multiple flowers per plant pair pale yellow petals with dark brown centers.
+sources:
+  - https://shop.seedsavers.org/lemon-queen-organic-sunflower
+  - https://seedsavers.org/learn/seed-saving/

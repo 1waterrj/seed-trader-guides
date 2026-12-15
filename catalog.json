@@ -3,6 +3,181 @@
   "plants": [
     {
       "version": 1,
+      "id": "african-queen",
+      "name": "African Queen tomato",
+      "scientific": "Solanum lycopersicum",
+      "family": "Solanaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds",
+        "https://site.extension.uga.edu/gardener/2025/04/growing-good-tomatoes/",
+        "https://ucanr.edu/sites/default/files/2025-03/2025%20MG%20tomato%20handout_1.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "startBeforeTransplant": {
+          "min": 5,
+          "max": 6,
+          "unit": "week"
+        },
+        "method": "indoors",
+        "germinationMixTemperature": {
+          "min": 75,
+          "max": 85,
+          "unit": "°F"
+        },
+        "soilPH": {
+          "min": 5.5,
+          "max": 7,
+          "unit": "pH"
+        },
+        "hardeningDuration": {
+          "min": 1,
+          "max": 2,
+          "unit": "week"
+        },
+        "vineSpacing": {
+          "min": 2,
+          "max": 3,
+          "unit": "ft"
+        }
+      },
+      "steps": {
+        "germinate": [
+          "tomato-germinate",
+          "tomato-emergence"
+        ],
+        "grow": [
+          "tomato-harden",
+          "tomato-grow",
+          "tomato-water"
+        ],
+        "collect": [
+          "tomato-collect"
+        ],
+        "prepare": [
+          "tomato-separate",
+          "tomato-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "tomato",
+      "description": "A late beefsteak with lightly ribbed pink fruit and broad, potato-like leaves."
+    },
+    {
+      "version": 1,
+      "id": "arikara-sunflower",
+      "name": "Arikara sunflower",
+      "scientific": "Helianthus annuus",
+      "family": "Asteraceae",
+      "sources": [
+        "https://secure.caes.uga.edu/extension/publications/files/pdf/C%201121_2.PDF",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/preparing-your-vegetable-garden-for-fall",
+        "https://shop.seedsavers.org/arikara-organic-sunflower",
+        "https://seedsavers.org/learn/seed-saving/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 1,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "sunflower-germinate"
+        ],
+        "grow": [
+          "sunflower-grow"
+        ],
+        "collect": [
+          "sunflower-collect"
+        ],
+        "prepare": [
+          "sunflower-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "sunflower",
+      "description": "The Arikara people grew this tall sunflower for edible seeds. Plants can bear one large head or several smaller ones."
+    },
+    {
+      "version": 1,
+      "id": "arkansas-traveler",
+      "name": "Arkansas Traveler tomato",
+      "scientific": "Solanum lycopersicum",
+      "family": "Solanaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds",
+        "https://site.extension.uga.edu/gardener/2025/04/growing-good-tomatoes/",
+        "https://ucanr.edu/sites/default/files/2025-03/2025%20MG%20tomato%20handout_1.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "startBeforeTransplant": {
+          "min": 5,
+          "max": 6,
+          "unit": "week"
+        },
+        "method": "indoors",
+        "germinationMixTemperature": {
+          "min": 75,
+          "max": 85,
+          "unit": "°F"
+        },
+        "soilPH": {
+          "min": 5.5,
+          "max": 7,
+          "unit": "pH"
+        },
+        "hardeningDuration": {
+          "min": 1,
+          "max": 2,
+          "unit": "week"
+        },
+        "vineSpacing": {
+          "min": 2,
+          "max": 3,
+          "unit": "ft"
+        }
+      },
+      "steps": {
+        "germinate": [
+          "tomato-germinate",
+          "tomato-emergence"
+        ],
+        "grow": [
+          "tomato-harden",
+          "tomato-grow",
+          "tomato-water"
+        ],
+        "collect": [
+          "tomato-collect"
+        ],
+        "prepare": [
+          "tomato-separate",
+          "tomato-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "tomato",
+      "description": "A mild pink slicer for hot gardens. Its medium-sized fruit ripens from midseason onward."
+    },
+    {
+      "version": 1,
       "id": "arugula",
       "name": "Garden arugula",
       "scientific": "Eruca sativa",
@@ -64,6 +239,77 @@
         ],
         "prepare": [
           "basil-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "beet",
+      "name": "Garden beet",
+      "scientific": "Beta vulgaris",
+      "family": "Amaranthaceae",
+      "sources": [
+        "https://extension.usu.edu/yardandgarden/research/beets-in-the-garden",
+        "https://shop.seedsavers.org/site/img/PDFGrowSaveBeets.pdf",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-spinach-and-swiss-chard"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "beet-germinate"
+        ],
+        "grow": [
+          "beet-grow"
+        ],
+        "collect": [
+          "beet-collect"
+        ],
+        "prepare": [
+          "beet-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "bell-pepper",
+      "name": "Bell pepper",
+      "scientific": "Capsicum annuum",
+      "family": "Solanaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers",
+        "https://seedsavers.org/grow-pepper/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "indoors"
+      },
+      "steps": {
+        "germinate": [
+          "bell-pepper-germinate"
+        ],
+        "grow": [
+          "bell-pepper-grow"
+        ],
+        "collect": [
+          "bell-pepper-collect"
+        ],
+        "prepare": [
+          "bell-pepper-prepare"
         ]
       },
       "techniques": [
@@ -140,6 +386,849 @@
     },
     {
       "version": 1,
+      "id": "blacktail-mountain-watermelon",
+      "name": "Blacktail Mountain Watermelon",
+      "scientific": "Citrullus lanatus",
+      "family": "Cucurbitaceae",
+      "sources": [
+        "https://seedsavers.org/grow-watermelon/",
+        "https://extension.usu.edu/yardandgarden/research/watermelon-in-the-garden",
+        "https://victoryseeds.com/products/blacktail-mountain-watermelon",
+        "https://shop.seedsavers.org/blacktail-mountain-organic-watermelon"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "watermelon-germinate"
+        ],
+        "grow": [
+          "watermelon-grow"
+        ],
+        "collect": [
+          "watermelon-collect"
+        ],
+        "prepare": [
+          "watermelon-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "watermelon",
+      "description": "An early watermelon for short growing seasons with a solid dark green rind and crimson flesh."
+    },
+    {
+      "version": 1,
+      "id": "bok-choy",
+      "name": "Bok choy",
+      "scientific": "Brassica rapa subsp. chinensis",
+      "family": "Brassicaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-chinese-cabbage-and-bok-choy",
+        "https://www.edendale.vic.gov.au/Learn/What-you-can-do/In-the-garden/Home-Harvest"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "bok-choy-germinate"
+        ],
+        "grow": [
+          "bok-choy-grow"
+        ],
+        "collect": [
+          "bok-choy-collect"
+        ],
+        "prepare": [
+          "bok-choy-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "boston-pickling-improved-cucumber",
+      "name": "Boston Pickling Improved Cucumber",
+      "scientific": "Cucumis sativus",
+      "family": "Cucurbitaceae",
+      "sources": [
+        "https://seedsavers.org/grow-cucumber/",
+        "https://victoryseeds.com/products/boston-pickling-improved-cucumber"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 1,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "cucumber-germinate"
+        ],
+        "grow": [
+          "cucumber-grow"
+        ],
+        "collect": [
+          "cucumber-collect"
+        ],
+        "prepare": [
+          "cucumber-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "cucumber",
+      "description": "This bright green pickler produces blocky fruit over a long season with regular picking."
+    },
+    {
+      "version": 1,
+      "id": "bouquet-dill",
+      "name": "Bouquet dill",
+      "scientific": "Anethum graveolens",
+      "family": "Apiaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-dill",
+        "https://shop.seedsavers.org/dill-bouquet-organic-herb",
+        "https://seedsavers.org/learn/seed-saving/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "dill-germinate"
+        ],
+        "grow": [
+          "dill-grow"
+        ],
+        "collect": [
+          "dill-collect"
+        ],
+        "prepare": [
+          "dill-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "dill",
+      "description": "This early dill produces aromatic dark green leaves and broad flower clusters for pickling."
+    },
+    {
+      "version": 1,
+      "id": "brandywine-pink",
+      "name": "Brandywine Pink tomato",
+      "scientific": "Solanum lycopersicum",
+      "family": "Solanaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds",
+        "https://site.extension.uga.edu/gardener/2025/04/growing-good-tomatoes/",
+        "https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/heirloom-tomatoes/",
+        "https://extension.rutgers.edu/tomato-varieties?Brandywine=&page=8"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "startBeforeTransplant": {
+          "min": 5,
+          "max": 6,
+          "unit": "week"
+        },
+        "method": "indoors",
+        "germinationMixTemperature": {
+          "min": 75,
+          "max": 85,
+          "unit": "°F"
+        },
+        "soilPH": {
+          "min": 5.5,
+          "max": 7,
+          "unit": "pH"
+        },
+        "hardeningDuration": {
+          "min": 1,
+          "max": 2,
+          "unit": "week"
+        },
+        "vineSpacing": {
+          "min": 2,
+          "max": 3,
+          "unit": "ft"
+        }
+      },
+      "steps": {
+        "germinate": [
+          "tomato-germinate",
+          "tomato-emergence"
+        ],
+        "grow": [
+          "tomato-harden",
+          "tomato-grow",
+          "tomato-water"
+        ],
+        "collect": [
+          "tomato-collect"
+        ],
+        "prepare": [
+          "tomato-separate",
+          "tomato-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "tomato",
+      "description": "This indeterminate tomato bears large, deep pink fruit with smooth red flesh."
+    },
+    {
+      "version": 1,
+      "id": "broccoli",
+      "name": "Broccoli",
+      "scientific": "Brassica oleracea",
+      "family": "Brassicaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-broccoli",
+        "https://seedalliance.org/publications/broccoli-seed-production-quick-reference/",
+        "https://shop.seedsavers.org/site/pdf/crop_chart.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "indoors"
+      },
+      "steps": {
+        "germinate": [
+          "broccoli-germinate"
+        ],
+        "grow": [
+          "broccoli-grow"
+        ],
+        "collect": [
+          "broccoli-collect"
+        ],
+        "prepare": [
+          "broccoli-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "brown-goldring-lettuce",
+      "name": "Brown Goldring Lettuce",
+      "scientific": "Lactuca sativa",
+      "family": "Asteraceae",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-lettuce.pdf",
+        "https://shop.seedsavers.org/Brown-Goldring-Lettuce"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.125,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "lettuce-germinate"
+        ],
+        "grow": [
+          "lettuce-grow"
+        ],
+        "collect": [
+          "lettuce-collect"
+        ],
+        "prepare": [
+          "lettuce-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "lettuce",
+      "description": "This heirloom pairs sweet flavor with a crisp bite. Its thick leaves carry both green and red tones."
+    },
+    {
+      "version": 1,
+      "id": "bulls-blood-beet",
+      "name": "Bull's Blood beet",
+      "scientific": "Beta vulgaris",
+      "family": "Amaranthaceae",
+      "sources": [
+        "https://extension.usu.edu/yardandgarden/research/beets-in-the-garden",
+        "https://shop.seedsavers.org/site/img/PDFGrowSaveBeets.pdf",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-spinach-and-swiss-chard",
+        "https://vegcrops.ca.uky.edu/sites/vegcrops.ca.uky.edu/files/2025_SEVEG_final_online%281%29.pdf#page=68",
+        "https://fedcoseeds.com/seeds/bulls-blood-organic-beet-2187"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "beet-germinate"
+        ],
+        "grow": [
+          "beet-grow"
+        ],
+        "collect": [
+          "beet-collect"
+        ],
+        "prepare": [
+          "beet-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "beet",
+      "description": "Grow this beet for its glossy purple-red greens. The leaves take on deeper color as autumn nights cool."
+    },
+    {
+      "version": 1,
+      "id": "buttercrunch-lettuce",
+      "name": "Buttercrunch Lettuce",
+      "scientific": "Lactuca sativa",
+      "family": "Asteraceae",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-lettuce.pdf",
+        "https://smallfarms.cornell.edu/wp-content/uploads/2023/04/Vegetable-Varieties-for-NY-Gardeners-Catalog-2.pdf#page=32"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.125,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "lettuce-germinate"
+        ],
+        "grow": [
+          "lettuce-grow"
+        ],
+        "collect": [
+          "lettuce-collect"
+        ],
+        "prepare": [
+          "lettuce-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "lettuce",
+      "description": "This compact Cornell butterhead wraps a mild, creamy center in thick pale green leaves. It suits both spring and fall gardens."
+    },
+    {
+      "version": 1,
+      "id": "butternut-squash",
+      "name": "Butternut squash",
+      "scientific": "Cucurbita moschata",
+      "family": "Cucurbitaceae",
+      "sources": [
+        "https://extension.umn.edu/agriculture/specialty-crops/commercial-fruit-production/harvesting-and-storing-melons-squash-and-pumpkins",
+        "https://seedsavers.org/grow-squash/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 1,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "butternut-squash-germinate"
+        ],
+        "grow": [
+          "butternut-squash-grow"
+        ],
+        "collect": [
+          "butternut-squash-collect"
+        ],
+        "prepare": [
+          "butternut-squash-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "cabbage",
+      "name": "Cabbage",
+      "scientific": "Brassica oleracea",
+      "family": "Brassicaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cabbage",
+        "https://shop.seedsavers.org/site/pdf/grow-save-cabbage.pdf",
+        "https://shop.seedsavers.org/site/pdf/crop_chart.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "indoors"
+      },
+      "steps": {
+        "germinate": [
+          "cabbage-germinate"
+        ],
+        "grow": [
+          "cabbage-grow"
+        ],
+        "collect": [
+          "cabbage-collect"
+        ],
+        "prepare": [
+          "cabbage-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "calendula",
+      "name": "Calendula",
+      "scientific": "Calendula officinalis",
+      "family": "Asteraceae",
+      "sources": [
+        "https://hort.extension.wisc.edu/articles/calendula-calendula-officinalis/",
+        "https://www.rhs.org.uk/propagation/seed-collecting-storing"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "calendula-germinate"
+        ],
+        "grow": [
+          "calendula-grow"
+        ],
+        "collect": [
+          "calendula-collect"
+        ],
+        "prepare": [
+          "calendula-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "capitan-lettuce",
+      "name": "Capitan Lettuce",
+      "scientific": "Lactuca sativa",
+      "family": "Asteraceae",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-lettuce.pdf",
+        "https://shop.seedsavers.org/capitan-organic-lettuce"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.125,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "lettuce-germinate"
+        ],
+        "grow": [
+          "lettuce-grow"
+        ],
+        "collect": [
+          "lettuce-collect"
+        ],
+        "prepare": [
+          "lettuce-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "lettuce",
+      "description": "This Dutch heirloom produces pale green Boston lettuce heads with unusually consistent growth across a planting."
+    },
+    {
+      "version": 1,
+      "id": "carrot",
+      "name": "Carrot",
+      "scientific": "Daucus carota",
+      "family": "Apiaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-carrots-and-parsnips",
+        "https://shop.seedsavers.org/site/pdf/grow-save-carrots.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "carrot-germinate"
+        ],
+        "grow": [
+          "carrot-grow"
+        ],
+        "collect": [
+          "carrot-collect"
+        ],
+        "prepare": [
+          "carrot-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "cauliflower",
+      "name": "Cauliflower",
+      "scientific": "Brassica oleracea",
+      "family": "Brassicaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cauliflower",
+        "https://shop.seedsavers.org/site/pdf/grow-save-cauliflower.pdf",
+        "https://shop.seedsavers.org/site/pdf/crop_chart.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "indoors"
+      },
+      "steps": {
+        "germinate": [
+          "cauliflower-germinate"
+        ],
+        "grow": [
+          "cauliflower-grow"
+        ],
+        "collect": [
+          "cauliflower-collect"
+        ],
+        "prepare": [
+          "cauliflower-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "cherokee-lettuce",
+      "name": "Cherokee Lettuce",
+      "scientific": "Lactuca sativa",
+      "family": "Asteraceae",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-lettuce.pdf",
+        "https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=0&variety_id=7086"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.125,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "lettuce-germinate"
+        ],
+        "grow": [
+          "lettuce-grow"
+        ],
+        "collect": [
+          "lettuce-collect"
+        ],
+        "prepare": [
+          "lettuce-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "lettuce",
+      "description": "The dark red leaves of this summer crisp start out loose and gather into a dense head as the plant matures."
+    },
+    {
+      "version": 1,
+      "id": "cherokee-purple",
+      "name": "Cherokee Purple tomato",
+      "scientific": "Solanum lycopersicum",
+      "family": "Solanaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds",
+        "https://site.extension.uga.edu/gardener/2025/04/growing-good-tomatoes/",
+        "https://ucanr.edu/sites/default/files/2025-03/2025%20MG%20tomato%20handout_1.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "startBeforeTransplant": {
+          "min": 5,
+          "max": 6,
+          "unit": "week"
+        },
+        "method": "indoors",
+        "germinationMixTemperature": {
+          "min": 75,
+          "max": 85,
+          "unit": "°F"
+        },
+        "soilPH": {
+          "min": 5.5,
+          "max": 7,
+          "unit": "pH"
+        },
+        "hardeningDuration": {
+          "min": 1,
+          "max": 2,
+          "unit": "week"
+        },
+        "vineSpacing": {
+          "min": 2,
+          "max": 3,
+          "unit": "ft"
+        }
+      },
+      "steps": {
+        "germinate": [
+          "tomato-germinate",
+          "tomato-emergence"
+        ],
+        "grow": [
+          "tomato-harden",
+          "tomato-grow",
+          "tomato-water"
+        ],
+        "collect": [
+          "tomato-collect"
+        ],
+        "prepare": [
+          "tomato-separate",
+          "tomato-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "tomato",
+      "description": "Look for dark shoulders above dusky pink-purple skin on these slightly flattened tomatoes."
+    },
+    {
+      "version": 1,
+      "id": "cherry-belle-radish",
+      "name": "Cherry Belle radish",
+      "scientific": "Raphanus sativus",
+      "family": "Brassicaceae",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-radishes.pdf",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-radishes",
+        "https://www.uaf.edu/ces/publications/database/gardening/growing-great-brassicas.php",
+        "https://fedcoseeds.com/seeds/cherry-belle-radish-2214"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "radish-germinate"
+        ],
+        "grow": [
+          "radish-grow"
+        ],
+        "collect": [
+          "radish-collect"
+        ],
+        "prepare": [
+          "radish-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "radish",
+      "description": "Small round roots with smooth red skin and a firm white center make tidy bunches for the market."
+    },
+    {
+      "version": 1,
+      "id": "chioggia-beet",
+      "name": "Chioggia beet",
+      "scientific": "Beta vulgaris",
+      "family": "Amaranthaceae",
+      "sources": [
+        "https://extension.usu.edu/yardandgarden/research/beets-in-the-garden",
+        "https://shop.seedsavers.org/site/img/PDFGrowSaveBeets.pdf",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-spinach-and-swiss-chard",
+        "https://vegcrops.ca.uky.edu/sites/vegcrops.ca.uky.edu/files/2025_SEVEG_final_online%281%29.pdf#page=68",
+        "https://fedcoseeds.com/seeds/chioggia-beet-2136"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "beet-germinate"
+        ],
+        "grow": [
+          "beet-grow"
+        ],
+        "collect": [
+          "beet-collect"
+        ],
+        "prepare": [
+          "beet-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "beet",
+      "description": "Cut a root across the middle to see alternating pink and white rings beneath light red skin. The tops stay green."
+    },
+    {
+      "version": 1,
+      "id": "chives",
+      "name": "Chives",
+      "scientific": "Allium schoenoprasum",
+      "family": "Amaryllidaceae",
+      "sources": [
+        "https://www.rhs.org.uk/herbs/chives/grow-your-own",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-chives",
+        "https://www.rhs.org.uk/propagation/seed-collecting-storing"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "chives-germinate"
+        ],
+        "grow": [
+          "chives-grow"
+        ],
+        "collect": [
+          "chives-collect"
+        ],
+        "prepare": [
+          "chives-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "christmas-lima-bean",
+      "name": "Christmas Lima Bean",
+      "scientific": "Phaseolus lunatus",
+      "family": "Fabaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans",
+        "https://shop.seedsavers.org/site/pdf/crop_chart.pdf",
+        "https://seedsavers.org/preservation/renew/",
+        "https://shop.seedsavers.org/site/pdf/grow-save-beans.pdf",
+        "https://shop.seedsavers.org/product/28916",
+        "https://seedsavers.org/learn/seed-saving/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 1,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "lima-bean-germinate"
+        ],
+        "grow": [
+          "lima-bean-grow"
+        ],
+        "collect": [
+          "lima-bean-collect"
+        ],
+        "prepare": [
+          "lima-bean-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "lima-bean",
+      "description": "Flat white beans with maroon swirls develop a rich, nutty flavor. Also known as Large Speckled Calico."
+    },
+    {
+      "version": 1,
       "id": "cilantro",
       "name": "Cilantro (coriander)",
       "scientific": "Coriandrum sativum",
@@ -171,6 +1260,181 @@
       "techniques": [
         "dry-storage"
       ]
+    },
+    {
+      "version": 1,
+      "id": "collards",
+      "name": "Collards",
+      "scientific": "Brassica oleracea",
+      "family": "Brassicaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-collards-and-kale",
+        "https://shop.seedsavers.org/site/pdf/grow-save-collards.pdf",
+        "https://shop.seedsavers.org/site/pdf/crop_chart.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "indoors"
+      },
+      "steps": {
+        "germinate": [
+          "collards-germinate"
+        ],
+        "grow": [
+          "collards-grow"
+        ],
+        "collect": [
+          "collards-collect"
+        ],
+        "prepare": [
+          "collards-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "common-bean",
+      "name": "Common bean",
+      "scientific": "Phaseolus vulgaris",
+      "family": "Fabaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans",
+        "https://shop.seedsavers.org/site/pdf/grow-save-beans.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 1,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "common-bean-germinate"
+        ],
+        "grow": [
+          "common-bean-grow"
+        ],
+        "collect": [
+          "common-bean-collect"
+        ],
+        "prepare": [
+          "common-bean-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "cosmos",
+      "name": "Garden cosmos",
+      "scientific": "Cosmos bipinnatus",
+      "family": "Asteraceae",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/cosmos-bipinnatus/",
+        "https://ucanr.edu/sites/default/files/2023-08/387125.pdf",
+        "https://www.rhs.org.uk/propagation/seed-collecting-storing"
+      ],
+      "parameters": {
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "cosmos-germinate"
+        ],
+        "grow": [
+          "cosmos-grow"
+        ],
+        "collect": [
+          "cosmos-collect"
+        ],
+        "prepare": [
+          "cosmos-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "cowpea",
+      "name": "Cowpea",
+      "scientific": "Vigna unguiculata",
+      "family": "Fabaceae",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-cowpeas.pdf",
+        "https://fieldreport.caes.uga.edu/wp-content/uploads/2025/08/B-1480_2.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "cowpea-germinate"
+        ],
+        "grow": [
+          "cowpea-grow"
+        ],
+        "collect": [
+          "cowpea-collect"
+        ],
+        "prepare": [
+          "cowpea-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "crader-family-lettuce",
+      "name": "Crader Family Lettuce",
+      "scientific": "Lactuca sativa",
+      "family": "Asteraceae",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-lettuce.pdf",
+        "https://shop.seedsavers.org/product/48811"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.125,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "lettuce-germinate"
+        ],
+        "grow": [
+          "lettuce-grow"
+        ],
+        "collect": [
+          "lettuce-collect"
+        ],
+        "prepare": [
+          "lettuce-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "lettuce",
+      "description": "Look for a faint red blush across the green leaves of this heirloom. The leaves gather into a loose head."
     },
     {
       "version": 1,
@@ -208,6 +1472,163 @@
     },
     {
       "version": 1,
+      "id": "dallas-edwards-bean",
+      "name": "Dallas Edwards Bean",
+      "scientific": "Phaseolus vulgaris",
+      "family": "Fabaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans",
+        "https://shop.seedsavers.org/site/pdf/grow-save-beans.pdf",
+        "https://shop.seedsavers.org/product/46470",
+        "https://seedsavers.org/learn/seed-saving/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 1,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "common-bean-germinate"
+        ],
+        "grow": [
+          "common-bean-grow"
+        ],
+        "collect": [
+          "common-bean-collect"
+        ],
+        "prepare": [
+          "common-bean-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "common-bean",
+      "description": "A climbing snap bean whose pods stay crisp and juicy over a long picking window."
+    },
+    {
+      "version": 1,
+      "id": "danvers-carrot",
+      "name": "Danvers carrot",
+      "scientific": "Daucus carota",
+      "family": "Apiaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-carrots-and-parsnips",
+        "https://shop.seedsavers.org/site/pdf/grow-save-carrots.pdf",
+        "https://extension.oregonstate.edu/sites/default/files/catalog/auto/EC871.pdf#page=14",
+        "https://fedcoseeds.com/seeds/danvers-organic-main-season-carrot-2076"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "carrot-germinate"
+        ],
+        "grow": [
+          "carrot-grow"
+        ],
+        "collect": [
+          "carrot-collect"
+        ],
+        "prepare": [
+          "carrot-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "carrot",
+      "description": "A broad orange carrot that narrows to a point. Its sturdy roots handle heavier garden soils and keep well into winter."
+    },
+    {
+      "version": 1,
+      "id": "dark-opal-basil",
+      "name": "Dark Opal basil",
+      "scientific": "Ocimum basilicum",
+      "family": "Lamiaceae",
+      "sources": [
+        "https://extension.illinois.edu/herbs/basil",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/growing-basil",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/preparing-your-vegetable-garden-for-fall",
+        "https://shop.seedsavers.org/product/28782",
+        "https://seedsavers.org/learn/seed-saving/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        }
+      },
+      "steps": {
+        "germinate": [
+          "basil-germinate"
+        ],
+        "grow": [
+          "basil-grow"
+        ],
+        "collect": [
+          "basil-collect"
+        ],
+        "prepare": [
+          "basil-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "basil",
+      "description": "Purple foliage and deep red stems contrast with lilac flowers when the plants bloom."
+    },
+    {
+      "version": 1,
+      "id": "detroit-dark-red-beet",
+      "name": "Detroit Dark Red beet",
+      "scientific": "Beta vulgaris",
+      "family": "Amaranthaceae",
+      "sources": [
+        "https://extension.usu.edu/yardandgarden/research/beets-in-the-garden",
+        "https://shop.seedsavers.org/site/img/PDFGrowSaveBeets.pdf",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-spinach-and-swiss-chard",
+        "https://vegcrops.ca.uky.edu/sites/vegcrops.ca.uky.edu/files/2025_SEVEG_final_online%281%29.pdf#page=68",
+        "https://fedcoseeds.com/seeds/detroit-dark-red-beet-2182"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "beet-germinate"
+        ],
+        "grow": [
+          "beet-grow"
+        ],
+        "collect": [
+          "beet-collect"
+        ],
+        "prepare": [
+          "beet-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "beet",
+      "description": "This midseason beet forms evenly rounded roots with smooth skin and tender flesh the color of dark cherries."
+    },
+    {
+      "version": 1,
       "id": "dill",
       "name": "Dill",
       "scientific": "Anethum graveolens",
@@ -239,6 +1660,457 @@
       "techniques": [
         "dry-storage"
       ]
+    },
+    {
+      "version": 1,
+      "id": "dragons-tongue-bean",
+      "name": "Dragon's Tongue Bean",
+      "scientific": "Phaseolus vulgaris",
+      "family": "Fabaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans",
+        "https://shop.seedsavers.org/site/pdf/grow-save-beans.pdf",
+        "https://shop.seedsavers.org/product/28812",
+        "https://seedsavers.org/learn/seed-saving/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 1,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "common-bean-germinate"
+        ],
+        "grow": [
+          "common-bean-grow"
+        ],
+        "collect": [
+          "common-bean-collect"
+        ],
+        "prepare": [
+          "common-bean-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "common-bean",
+      "description": "Compact plants produce broad yellow wax pods streaked with purple. The markings fade during cooking."
+    },
+    {
+      "version": 1,
+      "id": "early-scarlet-globe-radish",
+      "name": "Early Scarlet Globe radish",
+      "scientific": "Raphanus sativus",
+      "family": "Brassicaceae",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-radishes.pdf",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-radishes",
+        "https://www.uaf.edu/ces/publications/database/gardening/growing-great-brassicas.php",
+        "https://www.willhiteseed.com/0232"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "radish-germinate"
+        ],
+        "grow": [
+          "radish-grow"
+        ],
+        "collect": [
+          "radish-collect"
+        ],
+        "prepare": [
+          "radish-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "radish",
+      "description": "An early choice for containers, with bright red globes and a mild, juicy crunch."
+    },
+    {
+      "version": 1,
+      "id": "eden-gem-melon",
+      "name": "Eden Gem Muskmelon",
+      "scientific": "Cucumis melo",
+      "family": "Cucurbitaceae",
+      "sources": [
+        "https://seedsavers.org/grow-melon/",
+        "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden",
+        "https://victoryseeds.com/products/eden-gem-rocky-ford-green-flesh-melon"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "muskmelon-germinate"
+        ],
+        "grow": [
+          "muskmelon-grow"
+        ],
+        "collect": [
+          "muskmelon-collect"
+        ],
+        "prepare": [
+          "muskmelon-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "muskmelon",
+      "description": "Also known as Rocky Ford Green Flesh, this sweet green melon has a densely netted rind and shallow ribs."
+    },
+    {
+      "version": 1,
+      "id": "eggplant",
+      "name": "Eggplant",
+      "scientific": "Solanum melongena",
+      "family": "Solanaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-eggplant",
+        "https://seedsavers.org/grow-eggplant/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "indoors"
+      },
+      "steps": {
+        "germinate": [
+          "eggplant-germinate"
+        ],
+        "grow": [
+          "eggplant-grow"
+        ],
+        "collect": [
+          "eggplant-collect"
+        ],
+        "prepare": [
+          "eggplant-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "envy-zinnia",
+      "name": "Envy zinnia",
+      "scientific": "Zinnia elegans",
+      "family": "Asteraceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/zinnia",
+        "https://ucanr.edu/sites/default/files/2020-09/334921.pdf",
+        "https://shop.seedsavers.org/envy-zinnia-flower",
+        "https://seedsavers.org/learn/seed-saving/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "zinnia-germinate"
+        ],
+        "grow": [
+          "zinnia-grow"
+        ],
+        "collect": [
+          "zinnia-collect"
+        ],
+        "prepare": [
+          "zinnia-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "zinnia",
+      "description": "The lime green petals of these semi-double flowers stand out among pink and purple blooms."
+    },
+    {
+      "version": 1,
+      "id": "fava-bean",
+      "name": "Fava bean",
+      "scientific": "Vicia faba",
+      "family": "Fabaceae",
+      "sources": [
+        "https://mccc.msu.edu/wp-content/uploads/2020/07/NRCS_2020_Fava-Bean-Vicia-faba-Plant-Guide.pdf",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans",
+        "https://seedsavers.org/preservation/renew/",
+        "https://shop.seedsavers.org/site/pdf/crop_chart.pdf",
+        "https://shop.seedsavers.org/site/pdf/grow-save-beans.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 2,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "fava-bean-germinate"
+        ],
+        "grow": [
+          "fava-bean-grow"
+        ],
+        "collect": [
+          "fava-bean-collect"
+        ],
+        "prepare": [
+          "fava-bean-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "flashy-troutback-lettuce",
+      "name": "Flashy Troutback Lettuce",
+      "scientific": "Lactuca sativa",
+      "family": "Asteraceae",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-lettuce.pdf",
+        "https://vegvariety.cce.cornell.edu/main/detail.php?variety_id=7151"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.125,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "lettuce-germinate"
+        ],
+        "grow": [
+          "lettuce-grow"
+        ],
+        "collect": [
+          "lettuce-collect"
+        ],
+        "prepare": [
+          "lettuce-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "lettuce",
+      "description": "Also called Forellenschluss, this romaine has red flecks on green leaves. The spots deepen to maroon as the plant matures."
+    },
+    {
+      "version": 1,
+      "id": "french-breakfast-radish",
+      "name": "French Breakfast radish",
+      "scientific": "Raphanus sativus",
+      "family": "Brassicaceae",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-radishes.pdf",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-radishes",
+        "https://www.uaf.edu/ces/publications/database/gardening/growing-great-brassicas.php",
+        "https://fedcoseeds.com/seeds/french-breakfast-radish-2248"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "radish-germinate"
+        ],
+        "grow": [
+          "radish-grow"
+        ],
+        "collect": [
+          "radish-collect"
+        ],
+        "prepare": [
+          "radish-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "radish",
+      "description": "A slender red radish with a distinctive white tip. Small tops give way to long, crisp roots."
+    },
+    {
+      "version": 1,
+      "id": "genovese-basil",
+      "name": "Genovese basil",
+      "scientific": "Ocimum basilicum",
+      "family": "Lamiaceae",
+      "sources": [
+        "https://extension.illinois.edu/herbs/basil",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/growing-basil",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/preparing-your-vegetable-garden-for-fall",
+        "https://shop.seedsavers.org/product/28779",
+        "https://seedsavers.org/learn/seed-saving/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        }
+      },
+      "steps": {
+        "germinate": [
+          "basil-germinate"
+        ],
+        "grow": [
+          "basil-grow"
+        ],
+        "collect": [
+          "basil-collect"
+        ],
+        "prepare": [
+          "basil-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "basil",
+      "description": "Broad, fragrant leaves make this Italian sweet basil a favorite for pesto."
+    },
+    {
+      "version": 1,
+      "id": "gift-zinnia",
+      "name": "Gift zinnia",
+      "scientific": "Zinnia elegans",
+      "family": "Asteraceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/zinnia",
+        "https://ucanr.edu/sites/default/files/2020-09/334921.pdf",
+        "https://shop.seedsavers.org/gift-zinnia-organic-flower",
+        "https://seedsavers.org/learn/seed-saving/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "zinnia-germinate"
+        ],
+        "grow": [
+          "zinnia-grow"
+        ],
+        "collect": [
+          "zinnia-collect"
+        ],
+        "prepare": [
+          "zinnia-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "zinnia",
+      "description": "Upright plants bear single and double blooms, mostly scarlet with an occasional orange flower."
+    },
+    {
+      "version": 1,
+      "id": "green-zebra",
+      "name": "Green Zebra tomato",
+      "scientific": "Solanum lycopersicum",
+      "family": "Solanaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds",
+        "https://site.extension.uga.edu/gardener/2025/04/growing-good-tomatoes/",
+        "https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/heirloom-tomatoes/",
+        "https://extension.rutgers.edu/tomato-varieties?nid=2140"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "startBeforeTransplant": {
+          "min": 5,
+          "max": 6,
+          "unit": "week"
+        },
+        "method": "indoors",
+        "germinationMixTemperature": {
+          "min": 75,
+          "max": 85,
+          "unit": "°F"
+        },
+        "soilPH": {
+          "min": 5.5,
+          "max": 7,
+          "unit": "pH"
+        },
+        "hardeningDuration": {
+          "min": 1,
+          "max": 2,
+          "unit": "week"
+        },
+        "vineSpacing": {
+          "min": 2,
+          "max": 3,
+          "unit": "ft"
+        }
+      },
+      "steps": {
+        "germinate": [
+          "tomato-germinate",
+          "tomato-emergence"
+        ],
+        "grow": [
+          "tomato-harden",
+          "tomato-grow",
+          "tomato-water"
+        ],
+        "collect": [
+          "tomato-collect"
+        ],
+        "prepare": [
+          "tomato-separate",
+          "tomato-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "tomato",
+      "description": "Look for a yellow background under the green stripes as this tangy slicing tomato ripens."
     },
     {
       "version": 1,
@@ -277,6 +2149,292 @@
     },
     {
       "version": 1,
+      "id": "hawaiian-pineapple",
+      "name": "Hawaiian Pineapple tomato",
+      "scientific": "Solanum lycopersicum",
+      "family": "Solanaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds",
+        "https://site.extension.uga.edu/gardener/2025/04/growing-good-tomatoes/",
+        "https://ucanr.edu/sites/default/files/2025-03/2025%20MG%20tomato%20handout_1.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "startBeforeTransplant": {
+          "min": 5,
+          "max": 6,
+          "unit": "week"
+        },
+        "method": "indoors",
+        "germinationMixTemperature": {
+          "min": 75,
+          "max": 85,
+          "unit": "°F"
+        },
+        "soilPH": {
+          "min": 5.5,
+          "max": 7,
+          "unit": "pH"
+        },
+        "hardeningDuration": {
+          "min": 1,
+          "max": 2,
+          "unit": "week"
+        },
+        "vineSpacing": {
+          "min": 2,
+          "max": 3,
+          "unit": "ft"
+        }
+      },
+      "steps": {
+        "germinate": [
+          "tomato-germinate",
+          "tomato-emergence"
+        ],
+        "grow": [
+          "tomato-harden",
+          "tomato-grow",
+          "tomato-water"
+        ],
+        "collect": [
+          "tomato-collect"
+        ],
+        "prepare": [
+          "tomato-separate",
+          "tomato-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "tomato",
+      "description": "Allow a long season for this sweet golden beefsteak to develop its scarlet blush."
+    },
+    {
+      "version": 1,
+      "id": "henderson-bush-lima-bean",
+      "name": "Henderson Bush Lima Bean",
+      "scientific": "Phaseolus lunatus",
+      "family": "Fabaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans",
+        "https://shop.seedsavers.org/site/pdf/crop_chart.pdf",
+        "https://seedsavers.org/preservation/renew/",
+        "https://shop.seedsavers.org/site/pdf/grow-save-beans.pdf",
+        "https://shop.seedsavers.org/henderson-bush-lima-bean",
+        "https://seedsavers.org/learn/seed-saving/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 1,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "lima-bean-germinate"
+        ],
+        "grow": [
+          "lima-bean-grow"
+        ],
+        "collect": [
+          "lima-bean-collect"
+        ],
+        "prepare": [
+          "lima-bean-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "lima-bean",
+      "description": "An early, compact lima that produces small ivory beans. Also known as Dwarf Sieva."
+    },
+    {
+      "version": 1,
+      "id": "indian-stripe",
+      "name": "Indian Stripe tomato",
+      "scientific": "Solanum lycopersicum",
+      "family": "Solanaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds",
+        "https://site.extension.uga.edu/gardener/2025/04/growing-good-tomatoes/",
+        "https://ucanr.edu/sites/default/files/2025-03/2025%20MG%20tomato%20handout_1.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "startBeforeTransplant": {
+          "min": 5,
+          "max": 6,
+          "unit": "week"
+        },
+        "method": "indoors",
+        "germinationMixTemperature": {
+          "min": 75,
+          "max": 85,
+          "unit": "°F"
+        },
+        "soilPH": {
+          "min": 5.5,
+          "max": 7,
+          "unit": "pH"
+        },
+        "hardeningDuration": {
+          "min": 1,
+          "max": 2,
+          "unit": "week"
+        },
+        "vineSpacing": {
+          "min": 2,
+          "max": 3,
+          "unit": "ft"
+        }
+      },
+      "steps": {
+        "germinate": [
+          "tomato-germinate",
+          "tomato-emergence"
+        ],
+        "grow": [
+          "tomato-harden",
+          "tomato-grow",
+          "tomato-water"
+        ],
+        "collect": [
+          "tomato-collect"
+        ],
+        "prepare": [
+          "tomato-separate",
+          "tomato-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "tomato",
+      "description": "Faint green stripes fade as these flattened tomatoes ripen to maroon with green shoulders."
+    },
+    {
+      "version": 1,
+      "id": "kale",
+      "name": "Kale",
+      "scientific": "Brassica oleracea",
+      "family": "Brassicaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-collards-and-kale",
+        "https://seedalliance.org/publications/kale-seed-production-quick-reference/",
+        "https://shop.seedsavers.org/site/pdf/crop_chart.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "indoors"
+      },
+      "steps": {
+        "germinate": [
+          "kale-germinate"
+        ],
+        "grow": [
+          "kale-grow"
+        ],
+        "collect": [
+          "kale-collect"
+        ],
+        "prepare": [
+          "kale-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "leek",
+      "name": "Leek",
+      "scientific": "Allium ampeloprasum var. porrum",
+      "family": "Amaryllidaceae",
+      "sources": [
+        "https://seedsavers.org/grow-leeks/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "indoors"
+      },
+      "steps": {
+        "germinate": [
+          "leek-germinate"
+        ],
+        "grow": [
+          "leek-grow"
+        ],
+        "collect": [
+          "leek-collect"
+        ],
+        "prepare": [
+          "leek-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "lemon-queen-sunflower",
+      "name": "Lemon Queen sunflower",
+      "scientific": "Helianthus annuus",
+      "family": "Asteraceae",
+      "sources": [
+        "https://secure.caes.uga.edu/extension/publications/files/pdf/C%201121_2.PDF",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/preparing-your-vegetable-garden-for-fall",
+        "https://shop.seedsavers.org/lemon-queen-organic-sunflower",
+        "https://seedsavers.org/learn/seed-saving/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 1,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "sunflower-germinate"
+        ],
+        "grow": [
+          "sunflower-grow"
+        ],
+        "collect": [
+          "sunflower-collect"
+        ],
+        "prepare": [
+          "sunflower-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "sunflower",
+      "description": "Multiple flowers per plant pair pale yellow petals with dark brown centers."
+    },
+    {
+      "version": 1,
       "id": "lettuce",
       "name": "Lettuce",
       "scientific": "Lactuca sativa",
@@ -311,6 +2469,345 @@
     },
     {
       "version": 1,
+      "id": "lima-bean",
+      "name": "Lima bean",
+      "scientific": "Phaseolus lunatus",
+      "family": "Fabaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans",
+        "https://shop.seedsavers.org/site/pdf/crop_chart.pdf",
+        "https://seedsavers.org/preservation/renew/",
+        "https://shop.seedsavers.org/site/pdf/grow-save-beans.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 1,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "lima-bean-germinate"
+        ],
+        "grow": [
+          "lima-bean-grow"
+        ],
+        "collect": [
+          "lima-bean-collect"
+        ],
+        "prepare": [
+          "lima-bean-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "luminosa-zinnia",
+      "name": "Luminosa zinnia",
+      "scientific": "Zinnia elegans",
+      "family": "Asteraceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/zinnia",
+        "https://ucanr.edu/sites/default/files/2020-09/334921.pdf",
+        "https://shop.seedsavers.org/Luminosa-Zinnia-Flower",
+        "https://seedsavers.org/learn/seed-saving/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "zinnia-germinate"
+        ],
+        "grow": [
+          "zinnia-grow"
+        ],
+        "collect": [
+          "zinnia-collect"
+        ],
+        "prepare": [
+          "zinnia-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "zinnia",
+      "description": "Large pink flowers draw butterflies to the summer garden and last well in bouquets."
+    },
+    {
+      "version": 1,
+      "id": "mammoth-russian-sunflower",
+      "name": "Mammoth Russian sunflower",
+      "scientific": "Helianthus annuus",
+      "family": "Asteraceae",
+      "sources": [
+        "https://secure.caes.uga.edu/extension/publications/files/pdf/C%201121_2.PDF",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/preparing-your-vegetable-garden-for-fall",
+        "https://shop.seedsavers.org/product/34878",
+        "https://seedsavers.org/learn/seed-saving/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 1,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "sunflower-germinate"
+        ],
+        "grow": [
+          "sunflower-grow"
+        ],
+        "collect": [
+          "sunflower-collect"
+        ],
+        "prepare": [
+          "sunflower-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "sunflower",
+      "description": "Thick stalks carry huge flower heads filled with gray striped seeds."
+    },
+    {
+      "version": 1,
+      "id": "marigold",
+      "name": "French marigold",
+      "scientific": "Tagetes patula",
+      "family": "Asteraceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/marigolds",
+        "https://www.uaex.uada.edu/yard-garden/in-the-garden/reference-desk/annuals/marigold.aspx",
+        "https://www.rhs.org.uk/propagation/seed-collecting-storing"
+      ],
+      "parameters": {
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "marigold-germinate"
+        ],
+        "grow": [
+          "marigold-grow"
+        ],
+        "collect": [
+          "marigold-collect"
+        ],
+        "prepare": [
+          "marigold-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "marketmore-76-cucumber",
+      "name": "Marketmore 76 Cucumber",
+      "scientific": "Cucumis sativus",
+      "family": "Cucurbitaceae",
+      "sources": [
+        "https://seedsavers.org/grow-cucumber/",
+        "https://victoryseeds.com/products/marketmore-76-cucumber",
+        "https://cld.mgcafe.uky.edu/sites/cld.ca.uky.edu/files/Seed_Reference_Guide.pdf#page=28"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 1,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "cucumber-germinate"
+        ],
+        "grow": [
+          "cucumber-grow"
+        ],
+        "collect": [
+          "cucumber-collect"
+        ],
+        "prepare": [
+          "cucumber-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "cucumber",
+      "description": "A Cornell slicing cucumber with mild flavor and dark green skin that performs well in cool summers."
+    },
+    {
+      "version": 1,
+      "id": "merveille-de-mai-lettuce",
+      "name": "Merveille de Mai Lettuce",
+      "scientific": "Lactuca sativa",
+      "family": "Asteraceae",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-lettuce.pdf",
+        "https://vegvariety.cce.cornell.edu/main/detail.php?variety_id=4379"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.125,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "lettuce-germinate"
+        ],
+        "grow": [
+          "lettuce-grow"
+        ],
+        "collect": [
+          "lettuce-collect"
+        ],
+        "prepare": [
+          "lettuce-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "lettuce",
+      "description": "Also called May Wonder, this looseleaf lettuce holds its rounded lime-green leaves upright and favors cool weather."
+    },
+    {
+      "version": 1,
+      "id": "minnesota-midget-melon",
+      "name": "Minnesota Midget Muskmelon",
+      "scientific": "Cucumis melo",
+      "family": "Cucurbitaceae",
+      "sources": [
+        "https://seedsavers.org/grow-melon/",
+        "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden",
+        "https://victoryseeds.com/products/minnesota-midget-melon",
+        "https://shop.seedsavers.org/minnesota-midget-organic-melon"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "muskmelon-germinate"
+        ],
+        "grow": [
+          "muskmelon-grow"
+        ],
+        "collect": [
+          "muskmelon-collect"
+        ],
+        "prepare": [
+          "muskmelon-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "muskmelon",
+      "description": "A compact, early muskmelon with small fruit that slips free of the vine at maturity."
+    },
+    {
+      "version": 1,
+      "id": "mississippi-purple-cowpea",
+      "name": "Mississippi Purple Cowpea",
+      "scientific": "Vigna unguiculata",
+      "family": "Fabaceae",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-cowpeas.pdf",
+        "https://fieldreport.caes.uga.edu/wp-content/uploads/2025/08/B-1480_2.pdf",
+        "https://extension.msstate.edu/lawn-and-garden/vegetable-gardens/peas-southern",
+        "https://www.reimerseeds.com/files/digitalcatalog/reimerseeds-catalog.pdf#page=17"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "cowpea-germinate"
+        ],
+        "grow": [
+          "cowpea-grow"
+        ],
+        "collect": [
+          "cowpea-collect"
+        ],
+        "prepare": [
+          "cowpea-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "cowpea",
+      "description": "A brown crowder whose pale green pods turn purple before drying to brown."
+    },
+    {
+      "version": 1,
+      "id": "mississippi-silver-cowpea",
+      "name": "Mississippi Silver Cowpea",
+      "scientific": "Vigna unguiculata",
+      "family": "Fabaceae",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-cowpeas.pdf",
+        "https://fieldreport.caes.uga.edu/wp-content/uploads/2025/08/B-1480_2.pdf",
+        "https://extension.msstate.edu/lawn-and-garden/vegetable-gardens/peas-southern",
+        "https://www.reimerseeds.com/files/digitalcatalog/reimerseeds-catalog.pdf#page=17"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "cowpea-germinate"
+        ],
+        "grow": [
+          "cowpea-grow"
+        ],
+        "collect": [
+          "cowpea-collect"
+        ],
+        "prepare": [
+          "cowpea-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "cowpea",
+      "description": "Silvery pods turn yellow as the large green peas inside mature into brown crowder seeds."
+    },
+    {
+      "version": 1,
       "id": "muskmelon",
       "name": "Muskmelon (cantaloupe)",
       "scientific": "Cucumis melo",
@@ -338,6 +2835,36 @@
         ],
         "prepare": [
           "muskmelon-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "mustard-greens",
+      "name": "Mustard greens",
+      "scientific": "Brassica juncea",
+      "family": "Brassicaceae",
+      "sources": [
+        "https://seedsavers.org/grow-mustard/"
+      ],
+      "parameters": {
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "mustard-greens-germinate"
+        ],
+        "grow": [
+          "mustard-greens-grow"
+        ],
+        "collect": [
+          "mustard-greens-collect"
+        ],
+        "prepare": [
+          "mustard-greens-prepare"
         ]
       },
       "techniques": [
@@ -379,6 +2906,261 @@
     },
     {
       "version": 1,
+      "id": "onion",
+      "name": "Bulb onion",
+      "scientific": "Allium cepa",
+      "family": "Amaryllidaceae",
+      "sources": [
+        "https://seedsavers.org/grow-onion/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "indoors"
+      },
+      "steps": {
+        "germinate": [
+          "onion-germinate"
+        ],
+        "grow": [
+          "onion-grow"
+        ],
+        "collect": [
+          "onion-collect"
+        ],
+        "prepare": [
+          "onion-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "orangeglo-watermelon",
+      "name": "Orangeglo Watermelon",
+      "scientific": "Citrullus lanatus",
+      "family": "Cucurbitaceae",
+      "sources": [
+        "https://seedsavers.org/grow-watermelon/",
+        "https://extension.usu.edu/yardandgarden/research/watermelon-in-the-garden",
+        "https://victoryseeds.com/products/orangeglo-watermelon",
+        "https://shop.seedsavers.org/orangeglo-watermelon"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "watermelon-germinate"
+        ],
+        "grow": [
+          "watermelon-grow"
+        ],
+        "collect": [
+          "watermelon-collect"
+        ],
+        "prepare": [
+          "watermelon-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "watermelon",
+      "description": "The crisp orange flesh of this sweet watermelon has a hint of tropical fruit."
+    },
+    {
+      "version": 1,
+      "id": "oso-sweet-lettuce",
+      "name": "OSO Sweet Lettuce",
+      "scientific": "Lactuca sativa",
+      "family": "Asteraceae",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-lettuce.pdf",
+        "https://www.vegvariety.cce.cornell.edu/main/detail.php?variety_id=5988"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.125,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "lettuce-germinate"
+        ],
+        "grow": [
+          "lettuce-grow"
+        ],
+        "collect": [
+          "lettuce-collect"
+        ],
+        "prepare": [
+          "lettuce-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "lettuce",
+      "description": "A miniature butterhead sized for a single salad, with glossy outer leaves and a tightly folded, tender heart."
+    },
+    {
+      "version": 1,
+      "id": "parsley",
+      "name": "Parsley",
+      "scientific": "Petroselinum crispum",
+      "family": "Apiaceae",
+      "sources": [
+        "https://www.rhs.org.uk/herbs/parsley/grow-your-own",
+        "https://www.seedsavers.org.au/2025/10/19/parsley/"
+      ],
+      "parameters": {
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "parsley-germinate"
+        ],
+        "grow": [
+          "parsley-grow"
+        ],
+        "collect": [
+          "parsley-collect"
+        ],
+        "prepare": [
+          "parsley-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "parsnip",
+      "name": "Parsnip",
+      "scientific": "Pastinaca sativa",
+      "family": "Apiaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-carrots-and-parsnips",
+        "https://extension.usu.edu/yardandgarden/research/parsnips-in-the-garden",
+        "https://shop.seedsavers.org/hollow-crown-parsnip",
+        "https://www.diyseeds.org/wp-content/plugins/diyseeds/export/uk/voicecode/parsnip.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "parsnip-germinate"
+        ],
+        "grow": [
+          "parsnip-grow"
+        ],
+        "collect": [
+          "parsnip-collect"
+        ],
+        "prepare": [
+          "parsnip-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "planters-jumbo-melon",
+      "name": "Planter's Jumbo Muskmelon",
+      "scientific": "Cucumis melo",
+      "family": "Cucurbitaceae",
+      "sources": [
+        "https://seedsavers.org/grow-melon/",
+        "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden",
+        "https://victoryseeds.com/products/planters-jumbo-melon"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "muskmelon-germinate"
+        ],
+        "grow": [
+          "muskmelon-grow"
+        ],
+        "collect": [
+          "muskmelon-collect"
+        ],
+        "prepare": [
+          "muskmelon-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "muskmelon",
+      "description": "Light ribs mark the firm rind of this large muskmelon with a thick layer of orange flesh."
+    },
+    {
+      "version": 1,
+      "id": "purple-podded-pole-bean",
+      "name": "Purple Podded Pole Bean",
+      "scientific": "Phaseolus vulgaris",
+      "family": "Fabaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans",
+        "https://shop.seedsavers.org/site/pdf/grow-save-beans.pdf",
+        "https://shop.seedsavers.org/product/28711",
+        "https://seedsavers.org/learn/seed-saving/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 1,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "common-bean-germinate"
+        ],
+        "grow": [
+          "common-bean-grow"
+        ],
+        "collect": [
+          "common-bean-collect"
+        ],
+        "prepare": [
+          "common-bean-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "common-bean",
+      "description": "Lilac blooms give way to stringless purple pods that turn green in the pot."
+    },
+    {
+      "version": 1,
       "id": "radish",
       "name": "Garden radish",
       "scientific": "Raphanus sativus",
@@ -411,6 +3193,84 @@
       "techniques": [
         "dry-storage"
       ]
+    },
+    {
+      "version": 1,
+      "id": "red-cored-chantenay-carrot",
+      "name": "Red Cored Chantenay carrot",
+      "scientific": "Daucus carota",
+      "family": "Apiaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-carrots-and-parsnips",
+        "https://shop.seedsavers.org/site/pdf/grow-save-carrots.pdf",
+        "https://extension.oregonstate.edu/sites/default/files/catalog/auto/EC871.pdf#page=14",
+        "https://fedcoseeds.com/seeds/red-cored-chantenay-main-season-carrot-2058"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "carrot-germinate"
+        ],
+        "grow": [
+          "carrot-grow"
+        ],
+        "collect": [
+          "carrot-collect"
+        ],
+        "prepare": [
+          "carrot-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "carrot",
+      "description": "Thick, reddish orange roots give this French heirloom a place in gardens where long, slender carrots struggle in heavy soil."
+    },
+    {
+      "version": 1,
+      "id": "scarlet-nantes-carrot",
+      "name": "Scarlet Nantes carrot",
+      "scientific": "Daucus carota",
+      "family": "Apiaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-carrots-and-parsnips",
+        "https://shop.seedsavers.org/site/pdf/grow-save-carrots.pdf",
+        "https://extension.oregonstate.edu/sites/default/files/catalog/auto/EC871.pdf#page=14",
+        "https://fedcoseeds.com/seeds/scarlet-nantes-organic-main-season-carrot-2043"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "carrot-germinate"
+        ],
+        "grow": [
+          "carrot-grow"
+        ],
+        "collect": [
+          "carrot-collect"
+        ],
+        "prepare": [
+          "carrot-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "carrot",
+      "description": "A sweet orange carrot with a small, darker center. Set some of the harvest aside for storage."
     },
     {
       "version": 1,
@@ -449,6 +3309,153 @@
     },
     {
       "version": 1,
+      "id": "soybean",
+      "name": "Soybean",
+      "scientific": "Glycine max",
+      "family": "Fabaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans",
+        "https://ask.ifas.ufl.edu/publication/HS1498",
+        "https://www.ndsu.edu/agriculture/sites/default/files/2021-05/Soybean%20Growth%20and%20Management%20Quick%20Guide%20%28A1174%29.pdf",
+        "https://shop.seedsavers.org/site/pdf/grow-save-beans.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 1,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "soybean-germinate"
+        ],
+        "grow": [
+          "soybean-grow"
+        ],
+        "collect": [
+          "soybean-collect"
+        ],
+        "prepare": [
+          "soybean-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "spinach",
+      "name": "Spinach",
+      "scientific": "Spinacia oleracea",
+      "family": "Amaranthaceae",
+      "sources": [
+        "https://seedsavers.org/grow-spinach/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "spinach-germinate"
+        ],
+        "grow": [
+          "spinach-grow"
+        ],
+        "collect": [
+          "spinach-collect"
+        ],
+        "prepare": [
+          "spinach-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "straight-eight-cucumber",
+      "name": "Straight Eight Cucumber",
+      "scientific": "Cucumis sativus",
+      "family": "Cucurbitaceae",
+      "sources": [
+        "https://seedsavers.org/grow-cucumber/",
+        "https://victoryseeds.com/products/straight-eight-cucumber",
+        "https://cld.mgcafe.uky.edu/sites/cld.ca.uky.edu/files/Seed_Reference_Guide.pdf#page=28"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 1,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "cucumber-germinate"
+        ],
+        "grow": [
+          "cucumber-grow"
+        ],
+        "collect": [
+          "cucumber-collect"
+        ],
+        "prepare": [
+          "cucumber-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "cucumber",
+      "description": "Vigorous vines produce straight, blunt-ended cucumbers with an even width for slicing."
+    },
+    {
+      "version": 1,
+      "id": "sugar-baby-watermelon",
+      "name": "Sugar Baby Watermelon",
+      "scientific": "Citrullus lanatus",
+      "family": "Cucurbitaceae",
+      "sources": [
+        "https://seedsavers.org/grow-watermelon/",
+        "https://extension.usu.edu/yardandgarden/research/watermelon-in-the-garden",
+        "https://victoryseeds.com/products/sugar-baby-watermelon"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "watermelon-germinate"
+        ],
+        "grow": [
+          "watermelon-grow"
+        ],
+        "collect": [
+          "watermelon-collect"
+        ],
+        "prepare": [
+          "watermelon-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "watermelon",
+      "description": "An early icebox watermelon with small seeds and a thin, sturdy rind."
+    },
+    {
+      "version": 1,
       "id": "sunflower",
       "name": "Annual sunflower",
       "scientific": "Helianthus annuus",
@@ -476,6 +3483,78 @@
         ],
         "prepare": [
           "sunflower-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "sweet-corn",
+      "name": "Sweet corn",
+      "scientific": "Zea mays",
+      "family": "Poaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-sweet-corn",
+        "https://seedsavers.org/learn/isolation-methods/",
+        "https://extension.usu.edu/yardandgarden/research/collecting-and-storing-seeds-from-your-garden",
+        "https://ucanr.edu/sites/default/files/2016-09/248080.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 1,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "sweet-corn-germinate"
+        ],
+        "grow": [
+          "sweet-corn-grow"
+        ],
+        "collect": [
+          "sweet-corn-collect"
+        ],
+        "prepare": [
+          "sweet-corn-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "swiss-chard",
+      "name": "Swiss chard",
+      "scientific": "Beta vulgaris",
+      "family": "Amaranthaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-spinach-and-swiss-chard",
+        "https://shop.seedsavers.org/site/pdf/grow-save-swiss-chard.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.5,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "swiss-chard-germinate"
+        ],
+        "grow": [
+          "swiss-chard-grow"
+        ],
+        "collect": [
+          "swiss-chard-collect"
+        ],
+        "prepare": [
+          "swiss-chard-prepare"
         ]
       },
       "techniques": [
@@ -549,6 +3628,186 @@
     },
     {
       "version": 1,
+      "id": "tommy-toe",
+      "name": "Tommy Toe tomato",
+      "scientific": "Solanum lycopersicum",
+      "family": "Solanaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds",
+        "https://site.extension.uga.edu/gardener/2025/04/growing-good-tomatoes/",
+        "https://ucanr.edu/sites/default/files/2025-03/2025%20MG%20tomato%20handout_1.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "startBeforeTransplant": {
+          "min": 5,
+          "max": 6,
+          "unit": "week"
+        },
+        "method": "indoors",
+        "germinationMixTemperature": {
+          "min": 75,
+          "max": 85,
+          "unit": "°F"
+        },
+        "soilPH": {
+          "min": 5.5,
+          "max": 7,
+          "unit": "pH"
+        },
+        "hardeningDuration": {
+          "min": 1,
+          "max": 2,
+          "unit": "week"
+        },
+        "vineSpacing": {
+          "min": 2,
+          "max": 3,
+          "unit": "ft"
+        }
+      },
+      "steps": {
+        "germinate": [
+          "tomato-germinate",
+          "tomato-emergence"
+        ],
+        "grow": [
+          "tomato-harden",
+          "tomato-grow",
+          "tomato-water"
+        ],
+        "collect": [
+          "tomato-collect"
+        ],
+        "prepare": [
+          "tomato-separate",
+          "tomato-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "tomato",
+      "description": "A vigorous cherry tomato that keeps producing small red fruit in summer heat."
+    },
+    {
+      "version": 1,
+      "id": "turkey-craw-bean",
+      "name": "Turkey Craw Bean",
+      "scientific": "Phaseolus vulgaris",
+      "family": "Fabaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans",
+        "https://shop.seedsavers.org/site/pdf/grow-save-beans.pdf",
+        "https://shop.seedsavers.org/turkey-craw-bean",
+        "https://seedsavers.org/learn/seed-saving/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 1,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "common-bean-germinate"
+        ],
+        "grow": [
+          "common-bean-grow"
+        ],
+        "collect": [
+          "common-bean-collect"
+        ],
+        "prepare": [
+          "common-bean-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "common-bean",
+      "description": "Pick this pole bean young for stringless snaps or leave the pods to mature for buttery dry beans."
+    },
+    {
+      "version": 1,
+      "id": "turnip",
+      "name": "Turnip",
+      "scientific": "Brassica rapa",
+      "family": "Brassicaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-turnips-and-rutabagas",
+        "https://shop.seedsavers.org/purple-top-white-organic-turnip",
+        "https://www.ars.usda.gov/northeast-area/geneva-ny/plant-genetic-resources-unit-pgru/docs/brassica-production/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "turnip-germinate"
+        ],
+        "grow": [
+          "turnip-grow"
+        ],
+        "collect": [
+          "turnip-collect"
+        ],
+        "prepare": [
+          "turnip-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "victoria-lettuce",
+      "name": "Victoria Lettuce",
+      "scientific": "Lactuca sativa",
+      "family": "Asteraceae",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-lettuce.pdf",
+        "https://www.vegvariety.cce.cornell.edu/main/detail.php?variety_id=4377"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.125,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "lettuce-germinate"
+        ],
+        "grow": [
+          "lettuce-grow"
+        ],
+        "collect": [
+          "lettuce-collect"
+        ],
+        "prepare": [
+          "lettuce-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "lettuce",
+      "description": "This heat-tolerant butterhead forms a weighty head that stays open at the top and resists early flowering."
+    },
+    {
+      "version": 1,
       "id": "watermelon",
       "name": "Watermelon",
       "scientific": "Citrullus lanatus",
@@ -584,6 +3843,115 @@
     },
     {
       "version": 1,
+      "id": "wicks-lima-bean",
+      "name": "Wick's Lima Bean",
+      "scientific": "Phaseolus lunatus",
+      "family": "Fabaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans",
+        "https://shop.seedsavers.org/site/pdf/crop_chart.pdf",
+        "https://seedsavers.org/preservation/renew/",
+        "https://shop.seedsavers.org/site/pdf/grow-save-beans.pdf",
+        "https://shop.seedsavers.org/site/pdf/2016-catalog-for-web.pdf#page=8",
+        "https://seedsavers.org/learn/seed-saving/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 1,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "lima-bean-germinate"
+        ],
+        "grow": [
+          "lima-bean-grow"
+        ],
+        "collect": [
+          "lima-bean-collect"
+        ],
+        "prepare": [
+          "lima-bean-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "lima-bean",
+      "description": "This vigorous climber bears gently curved pods. The flat seeds can be solid purple or purple-flecked white."
+    },
+    {
+      "version": 1,
+      "id": "woodle-orange",
+      "name": "Woodle Orange tomato",
+      "scientific": "Solanum lycopersicum",
+      "family": "Solanaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds",
+        "https://site.extension.uga.edu/gardener/2025/04/growing-good-tomatoes/",
+        "https://ucanr.edu/sites/default/files/2025-03/2025%20MG%20tomato%20handout_1.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "startBeforeTransplant": {
+          "min": 5,
+          "max": 6,
+          "unit": "week"
+        },
+        "method": "indoors",
+        "germinationMixTemperature": {
+          "min": 75,
+          "max": 85,
+          "unit": "°F"
+        },
+        "soilPH": {
+          "min": 5.5,
+          "max": 7,
+          "unit": "pH"
+        },
+        "hardeningDuration": {
+          "min": 1,
+          "max": 2,
+          "unit": "week"
+        },
+        "vineSpacing": {
+          "min": 2,
+          "max": 3,
+          "unit": "ft"
+        }
+      },
+      "steps": {
+        "germinate": [
+          "tomato-germinate",
+          "tomato-emergence"
+        ],
+        "grow": [
+          "tomato-harden",
+          "tomato-grow",
+          "tomato-water"
+        ],
+        "collect": [
+          "tomato-collect"
+        ],
+        "prepare": [
+          "tomato-separate",
+          "tomato-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ],
+      "parent": "tomato",
+      "description": "This midseason Iowa heirloom produces round, tangerine-colored tomatoes with a rich flavor."
+    },
+    {
+      "version": 1,
       "id": "zinnia",
       "name": "Zinnia",
       "scientific": "Zinnia elegans",
@@ -611,6 +3979,41 @@
         ],
         "prepare": [
           "zinnia-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "zucchini",
+      "name": "Zucchini",
+      "scientific": "Cucurbita pepo",
+      "family": "Cucurbitaceae",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-summer-squash-and-zucchini",
+        "https://seedsavers.org/grow-squash/"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 1,
+          "unit": "in"
+        },
+        "method": "direct"
+      },
+      "steps": {
+        "germinate": [
+          "zucchini-germinate"
+        ],
+        "grow": [
+          "zucchini-grow"
+        ],
+        "collect": [
+          "zucchini-collect"
+        ],
+        "prepare": [
+          "zucchini-prepare"
         ]
       },
       "techniques": [
@@ -684,6 +4087,306 @@
       "body": "Finish drying the spikes in the bag. Rub the dry flower cups over a light-colored dish. Separate black seeds from the flaky debris and dry thoroughly before storage."
     },
     {
+      "id": "beet-collect",
+      "sources": [
+        "https://shop.seedsavers.org/site/img/PDFGrowSaveBeets.pdf"
+      ],
+      "body": "Check the bottom of each second-year seed stalk first. The clusters there turn brown while those nearer the tip may still be green. Cut the stalk when about two thirds of its clusters are brown and lay it out to dry under cover."
+    },
+    {
+      "id": "beet-germinate",
+      "sources": [
+        "https://extension.usu.edu/yardandgarden/research/beets-in-the-garden"
+      ],
+      "body": "Direct sow beets half an inch deep in a sunny bed with loose, well-drained soil. Start in cool spring weather and water gently to keep the seedbed evenly moist."
+    },
+    {
+      "id": "beet-grow",
+      "sources": [
+        "https://extension.usu.edu/yardandgarden/research/beets-in-the-garden",
+        "https://shop.seedsavers.org/site/img/PDFGrowSaveBeets.pdf",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-spinach-and-swiss-chard"
+      ],
+      "body": "Thin seedlings to 3 inches apart for table beets. Water regularly as roots swell. For seed, keep at least five healthy plants through winter. Arrange for only one beet or Swiss chard variety to flower nearby the following year. Both crops belong to the same species and can cross."
+    },
+    {
+      "id": "beet-prepare",
+      "sources": [
+        "https://shop.seedsavers.org/site/img/PDFGrowSaveBeets.pdf"
+      ],
+      "body": "Hold a thoroughly dry stalk over a wide tub. Slide a gloved hand down the stem to free the clusters. Pick out broken stalks and use a sieve to separate the clusters from loose debris."
+    },
+    {
+      "id": "bell-pepper-collect",
+      "sources": [
+        "https://seedsavers.org/grow-pepper/"
+      ],
+      "body": "Leave marked peppers on the plant until they reach the final color listed for the variety. A firm green bell may be ready for dinner weeks before its seeds finish developing. Choose healthy, fully colored fruit."
+    },
+    {
+      "id": "bell-pepper-germinate",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers",
+        "https://seedsavers.org/grow-pepper/"
+      ],
+      "body": "Sow indoors a quarter inch deep in seed mix 6 to 8 weeks before transplanting. Keep the mix at least 75°F until sprouts appear. Remove bottom heat after emergence and give seedlings plenty of light."
+    },
+    {
+      "id": "bell-pepper-grow",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers",
+        "https://seedsavers.org/grow-pepper/"
+      ],
+      "body": "Harden seedlings off before moving them into warm soil in full sun. Space them 12 to 24 inches apart. Hot peppers can cross with bells. For seed saving, cover unopened buds with blossom bags to keep insects out and mark the resulting fruit."
+    },
+    {
+      "id": "bell-pepper-prepare",
+      "sources": [
+        "https://seedsavers.org/grow-pepper/"
+      ],
+      "body": "Cut around the core and lift it out intact. Rub the seeds free, pick out bits of flesh and spread the seeds on a screen. After several days, rub a seed between sheets of paper. A damp mark means it needs more drying time."
+    },
+    {
+      "id": "bok-choy-collect",
+      "sources": [
+        "https://www.edendale.vic.gov.au/Learn/What-you-can-do/In-the-garden/Home-Harvest"
+      ],
+      "body": "Leave a group of plants to flower. Keep them isolated from other flowering Brassica rapa crops to limit crossing by insects. Wait for the pods to dry completely on the plants before collecting them."
+    },
+    {
+      "id": "bok-choy-germinate",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-chinese-cabbage-and-bok-choy"
+      ],
+      "body": "For a fall crop in Minnesota, sow outdoors in July. Cover the seeds with a quarter inch of soil. Elsewhere, time sowing so the plants fill out in cool fall weather."
+    },
+    {
+      "id": "bok-choy-grow",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-chinese-cabbage-and-bok-choy"
+      ],
+      "body": "Give dwarf plants about 12 inches of space and full-sized heads about 18 inches. Keep the soil evenly moist as the thick leaf stalks fill out."
+    },
+    {
+      "id": "bok-choy-prepare",
+      "sources": [
+        "https://www.edendale.vic.gov.au/Learn/What-you-can-do/In-the-garden/Home-Harvest"
+      ],
+      "body": "Spread the pods in a warm, shaded spot to finish drying. Rub the pods over a tray to release the round seeds. Sieve out pod fragments and pick out any remaining stems."
+    },
+    {
+      "id": "broccoli-collect",
+      "sources": [
+        "https://seedalliance.org/publications/broccoli-seed-production-quick-reference/",
+        "https://shop.seedsavers.org/site/pdf/crop_chart.pdf"
+      ],
+      "body": "Spring-sown heading types can produce seed in one season. Winter sprouting types need a cold period. Keep flowering plants isolated from other Brassica oleracea varieties, including cabbage. Check often because pods ripen unevenly. Cut stalks when most pods are tan and finish drying them on a sheet."
+    },
+    {
+      "id": "broccoli-germinate",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-broccoli",
+        "https://seedalliance.org/publications/broccoli-seed-production-quick-reference/"
+      ],
+      "body": "For a spring planting, choose a heading variety that can mature before the heat. Sow 1/4 inch deep in fresh seed starting mix indoors. Give seedlings bright light as soon as they emerge and gradually introduce them to outdoor sun and wind once they have four or five true leaves."
+    },
+    {
+      "id": "broccoli-grow",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-broccoli",
+        "https://seedalliance.org/publications/broccoli-seed-production-quick-reference/"
+      ],
+      "body": "Time the crop so heads form in cool weather. Cut the main head while the buds are still tight and leave the plant in place for smaller side shoots. Mark a separate group of plants for seed and let their buds open."
+    },
+    {
+      "id": "broccoli-prepare",
+      "sources": [
+        "https://seedalliance.org/publications/broccoli-seed-production-quick-reference/"
+      ],
+      "body": "Try rubbing a few pods over a tray. If they resist opening, let them dry longer. Once the seeds fall free, separate the coarse stalks with a screen. Pour the seed through a gentle breeze over a second tray to remove lighter husks."
+    },
+    {
+      "id": "butternut-squash-collect",
+      "sources": [
+        "https://extension.umn.edu/agriculture/specialty-crops/commercial-fruit-production/harvesting-and-storing-melons-squash-and-pumpkins",
+        "https://seedsavers.org/grow-squash/"
+      ],
+      "body": "Look for the mature color of your variety and a drying stem. Harvest before a freeze. Keep sound fruit intact indoors for at least 20 days after maturity so the seeds have time to finish developing."
+    },
+    {
+      "id": "butternut-squash-germinate",
+      "sources": [
+        "https://seedsavers.org/grow-squash/"
+      ],
+      "body": "After frost danger passes, sow an inch deep in warm soil. For hill planting, space hills 6 feet apart and sow 6 to 8 seeds per hill. Thin to 3 or 4 vigorous seedlings per hill."
+    },
+    {
+      "id": "butternut-squash-grow",
+      "sources": [
+        "https://seedsavers.org/grow-squash/"
+      ],
+      "body": "Give vines room to spread. Check the species of nearby squash before saving seed. Seed Savers Exchange suggests 800 feet to half a mile between varieties of the same species. In smaller gardens, hand-pollinate protected flowers and tag the fruit."
+    },
+    {
+      "id": "butternut-squash-prepare",
+      "sources": [
+        "https://seedsavers.org/grow-squash/"
+      ],
+      "body": "Open the rounded end with shallow cuts to avoid slicing the seeds. Scoop out the cavity, tease off the strings and rinse the seeds in a strainer. Lay them out on a screen with air circulating above and below until completely dry."
+    },
+    {
+      "id": "cabbage-collect",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-cabbage.pdf",
+        "https://shop.seedsavers.org/site/pdf/crop_chart.pdf"
+      ],
+      "body": "Reserve at least five plants of one variety. Where winters regularly dip below 35°F, lift plants with roots and hold in damp sand at 34 to 39°F with high humidity. Replant in spring away from other flowering Brassica oleracea crops. When pods and seeds turn brown, cut dry branches over a cloth to catch falling seed."
+    },
+    {
+      "id": "cabbage-germinate",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cabbage",
+        "https://shop.seedsavers.org/site/pdf/grow-save-cabbage.pdf"
+      ],
+      "body": "Start cabbage indoors four to six weeks before transplanting. Cover seeds with 1/4 inch of mix. Gradually expose seedlings to outdoor conditions and transplant at the same depth they grew in their pots. Allow 18 inches between plants for a typical heading crop."
+    },
+    {
+      "id": "cabbage-grow",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cabbage",
+        "https://shop.seedsavers.org/site/pdf/grow-save-cabbage.pdf"
+      ],
+      "body": "For a fall harvest, check the maturity time on the packet and plan for heads to fill before a hard freeze. Cut mature heads above the outer leaves before heavy rain can split them. Leave the heads on plants reserved for seed."
+    },
+    {
+      "id": "cabbage-prepare",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-cabbage.pdf"
+      ],
+      "body": "Roll dry pods between your palms over a shallow container. Lift away the broken stems and pod walls. Check for seeds caught in the folds of the collecting cloth before putting the dry seed into airtight storage."
+    },
+    {
+      "id": "calendula-collect",
+      "sources": [
+        "https://hort.extension.wisc.edu/articles/calendula-calendula-officinalis/",
+        "https://www.rhs.org.uk/propagation/seed-collecting-storing"
+      ],
+      "body": "Look where the petals have fallen away. A ring of curled seeds forms around the center. Wait for the ring to turn gray or light brown, then clip the dry head into a paper bag."
+    },
+    {
+      "id": "calendula-germinate",
+      "sources": [
+        "https://hort.extension.wisc.edu/articles/calendula-calendula-officinalis/"
+      ],
+      "body": "Sow fresh seed outdoors shortly before the last expected spring frost. Cover with a quarter to half an inch of soil because light can slow germination. Look for seedlings in 5 to 15 days."
+    },
+    {
+      "id": "calendula-grow",
+      "sources": [
+        "https://hort.extension.wisc.edu/articles/calendula-calendula-officinalis/"
+      ],
+      "body": "Give calendula full sun and soil that drains well. Pinch the growing tips once plants are several inches tall to encourage branching. Water moderately and remove faded flowers except those selected for seed."
+    },
+    {
+      "id": "calendula-prepare",
+      "sources": [
+        "https://hort.extension.wisc.edu/articles/calendula-calendula-officinalis/",
+        "https://www.rhs.org.uk/propagation/seed-collecting-storing"
+      ],
+      "body": "Let the heads dry on paper, then ease the curled seeds away from the flower base. Keep the curved pieces and discard the remains of the petals and stems. Mark the harvest year and use fresh seed first because germination declines in storage."
+    },
+    {
+      "id": "carrot-collect",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-carrots.pdf"
+      ],
+      "body": "Carrots normally flower in their second year. Keep the flowering crop isolated from other carrot varieties and wild carrot, also called Queen Anne’s lace. Collect from at least five plants. Clip individual umbrella-shaped heads as the seeds turn tan and begin to loosen."
+    },
+    {
+      "id": "carrot-germinate",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-carrots-and-parsnips",
+        "https://shop.seedsavers.org/site/pdf/grow-save-carrots.pdf"
+      ],
+      "body": "Sow carrots directly in loose soil under a quarter inch of fine earth. Keep the surface moist and mark the row. The first pair of leaves looks like grass, and seedlings can take three weeks to appear."
+    },
+    {
+      "id": "carrot-grow",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-carrots-and-parsnips",
+        "https://shop.seedsavers.org/site/pdf/grow-save-carrots.pdf"
+      ],
+      "body": "Thin to 2 to 3 inches apart. For seed, keep healthy roots through winter. Where hard freezes threaten, lift them in autumn, brush off the soil and trim leaves above the crown. Pack in clean sand in a ventilated container in cold storage. Replant in spring with crowns just above the soil."
+    },
+    {
+      "id": "carrot-prepare",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-carrots.pdf"
+      ],
+      "body": "Spread the heads on a tray to finish drying. Rub a head gently against fine mesh over a bowl. If many flower stems come away with the seed, use less pressure. Pick out the remaining stem fragments."
+    },
+    {
+      "id": "cauliflower-collect",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-cauliflower.pdf",
+        "https://shop.seedsavers.org/site/pdf/crop_chart.pdf"
+      ],
+      "body": "For biennial varieties, aim for small loose heads going into a mild winter. If lows regularly fall below 35°F, lift plants with full heads and roots intact and hold in slightly moist sand at 34 to 39°F with high humidity. Replant in spring away from other flowering Brassica oleracea crops. Cut brown, dry pods over a tray."
+    },
+    {
+      "id": "cauliflower-germinate",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cauliflower",
+        "https://shop.seedsavers.org/site/pdf/grow-save-cauliflower.pdf"
+      ],
+      "body": "Select a variety that will form its head during a stretch of cool weather. For a transplant crop, sow indoors four to six weeks before planting out. Press seed 1/4 inch into a fresh soilless mix and allow 24 inches per plant in the garden."
+    },
+    {
+      "id": "cauliflower-grow",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cauliflower",
+        "https://shop.seedsavers.org/site/pdf/grow-save-cauliflower.pdf"
+      ],
+      "body": "Watch the center of each plant for the first small head, called a curd. To keep white varieties pale, gather the outer leaves loosely over the curd and tie them together. Check underneath often and harvest while the curd is dense. Leave seed heads intact."
+    },
+    {
+      "id": "cauliflower-prepare",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-cauliflower.pdf"
+      ],
+      "body": "Open a few pods and look for brown seeds. Rub the brittle pods gently over the tray, then pick out the empty shells. Keep the cleaned seed dry and seal it in a container once fully dry."
+    },
+    {
+      "id": "chives-collect",
+      "sources": [
+        "https://www.rhs.org.uk/herbs/chives/grow-your-own",
+        "https://www.rhs.org.uk/propagation/seed-collecting-storing"
+      ],
+      "body": "Watch the round flower heads after the purple blooms fade. When the capsules dry and begin to open, slip a paper bag beneath each head before snipping the stem to catch loose seed."
+    },
+    {
+      "id": "chives-germinate",
+      "sources": [
+        "https://www.rhs.org.uk/herbs/chives/grow-your-own"
+      ],
+      "body": "Rake a sunny patch of soil to a fine texture in spring. Sow thinly about a quarter inch deep. For an indoor start, sow a few seeds per cell and keep the mix lightly moist in a warm, bright spot."
+    },
+    {
+      "id": "chives-grow",
+      "sources": [
+        "https://www.rhs.org.uk/herbs/chives/grow-your-own",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-chives"
+      ],
+      "body": "Move young clumps into well-drained soil rich in organic matter. Water deeply during dry spells. Cut spent flower stalks at the base for leaf production, leaving a few marked stalks intact for seed."
+    },
+    {
+      "id": "chives-prepare",
+      "sources": [
+        "https://www.rhs.org.uk/propagation/seed-collecting-storing"
+      ],
+      "body": "Spread the heads on paper until the capsules are crisp. Shake them over a tray and pick out bits of stalk and papery husk. Check the folds in the collecting bag for stray seeds."
+    },
+    {
       "id": "cilantro-collect",
       "sources": [
         "https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden"
@@ -710,6 +4413,128 @@
         "https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden"
       ],
       "body": "Hang the bag with the heads pointing down. As the stems dry, the coriander drops to the bottom. Lift out the stems and pick away loose plant debris. Let the harvest dry completely before sealing it."
+    },
+    {
+      "id": "collards-collect",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-collards.pdf",
+        "https://shop.seedsavers.org/site/pdf/crop_chart.pdf"
+      ],
+      "body": "Where winters fall below 20°F, lift the plants with roots, trim outer leaves and protect the center. Hold roots in slightly moist sand at 34 to 39°F with high humidity. Replant in spring away from flowering kale and other Brassica oleracea varieties. When the pods become brittle and the seeds feel hard, cut branches into a tub."
+    },
+    {
+      "id": "collards-germinate",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-collards-and-kale",
+        "https://shop.seedsavers.org/site/pdf/grow-save-collards.pdf"
+      ],
+      "body": "Start collards indoors four to six weeks before moving them outside. Sow 1/4 inch deep. After frost danger passes, transplant with at least 24 inches between plants for large, full-sized greens."
+    },
+    {
+      "id": "collards-grow",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-collards-and-kale",
+        "https://shop.seedsavers.org/site/pdf/grow-save-collards.pdf"
+      ],
+      "body": "Choose individual leaves for the kitchen while leaving the growing center intact. Collards tolerate summer heat and often keep producing after the first fall frosts. Mark several plants of the same variety to carry through winter for seed."
+    },
+    {
+      "id": "collards-prepare",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-collards.pdf"
+      ],
+      "body": "Work inside the tub so the round seeds cannot roll away. Rub the pods in small batches, lifting out spent stalks as you go. Check the bottom corners for stray seed and transfer the cleaned, fully dry seed to an airtight container."
+    },
+    {
+      "id": "common-bean-collect",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-beans.pdf",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans"
+      ],
+      "body": "Let the marked pods lose their color and turn brittle. Shake one and listen for a rattle, then open it to check that the beans are hard. Pick dry pods from healthy plants."
+    },
+    {
+      "id": "common-bean-germinate",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans",
+        "https://shop.seedsavers.org/site/pdf/grow-save-beans.pdf"
+      ],
+      "body": "Wait until frost danger passes and the soil warms. Sow about an inch deep in a sunny bed that drains well. Put up a trellis at sowing time for pole varieties."
+    },
+    {
+      "id": "common-bean-grow",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans",
+        "https://shop.seedsavers.org/site/pdf/grow-save-beans.pdf"
+      ],
+      "body": "Give pole beans room to twine and let bush types stand on their own. Weed shallowly to protect surface roots. Mark several healthy plants so you remember to leave their pods when picking snap beans."
+    },
+    {
+      "id": "common-bean-prepare",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-beans.pdf"
+      ],
+      "body": "Split each pod along the seam over a tray. Pick out bits of pod and set aside any beans with holes or cracked coats. Let the sound beans finish drying before packing them."
+    },
+    {
+      "id": "cosmos-collect",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/cosmos-bipinnatus/",
+        "https://ucanr.edu/sites/default/files/2023-08/387125.pdf",
+        "https://www.rhs.org.uk/propagation/seed-collecting-storing"
+      ],
+      "body": "Check faded flowers often because ripe cosmos seeds fall easily. On a dry day, hold a paper bag under each browning head and tap it gently. Return later for heads that still hold their seeds tightly."
+    },
+    {
+      "id": "cosmos-germinate",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/cosmos-bipinnatus/"
+      ],
+      "body": "Wait until frost danger has passed and the soil reaches 65°F. Rake the seed lightly into loose soil. A deep covering can prevent emergence. Keep the surface moist and watch for sprouts over the next one to three weeks."
+    },
+    {
+      "id": "cosmos-grow",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/cosmos-bipinnatus/"
+      ],
+      "body": "Choose a spot with at least half a day of direct sun. Stake tall varieties in windy gardens. Removing spent flowers keeps new blooms coming, so mark a few heads to leave in place for seed."
+    },
+    {
+      "id": "cosmos-prepare",
+      "sources": [
+        "https://ucanr.edu/sites/default/files/2023-08/387125.pdf",
+        "https://www.rhs.org.uk/propagation/seed-collecting-storing"
+      ],
+      "body": "Tip the contents of each bag onto a separate sheet of paper. Pick out the flower fragments and stems, then spread the seed in a thin layer out of direct sun until dry."
+    },
+    {
+      "id": "cowpea-collect",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-cowpeas.pdf"
+      ],
+      "body": "Check the row often as pods turn tan. Gather mature pods before their seams spring open and scatter seed. Finish drying under cover until the pod walls snap and a fingernail leaves no dent in the seed."
+    },
+    {
+      "id": "cowpea-germinate",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-cowpeas.pdf"
+      ],
+      "body": "After the last frost, sow directly into warm soil about half an inch deep. Leave two to three inches between seeds and water the row well."
+    },
+    {
+      "id": "cowpea-grow",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-cowpeas.pdf",
+        "https://fieldreport.caes.uga.edu/wp-content/uploads/2025/08/B-1480_2.pdf"
+      ],
+      "body": "Give vining cowpeas a support to climb. Keep compact bush varieties in a separate row where trailing vines will not cover them. Rotate the planting site to reduce disease carryover."
+    },
+    {
+      "id": "cowpea-prepare",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-cowpeas.pdf"
+      ],
+      "body": "Twist the brittle pods over a bowl and lift out the empty shells. Pour the seeds between two containers in a light breeze to separate loose chaff. Keep each variety in its own labeled batch."
     },
     {
       "id": "cucumber-collect",
@@ -775,6 +4600,69 @@
       "body": "Label the variety and harvest date. Once seeds are fully dry, seal them and store somewhere cool, dark and dry."
     },
     {
+      "id": "eggplant-collect",
+      "sources": [
+        "https://seedsavers.org/grow-eggplant/"
+      ],
+      "body": "Tag fruit on several healthy plants and leave it beyond the glossy eating stage. Watch for dull skin that turns yellow or brown and flesh that begins to soften. Cut one open and check that seeds release easily."
+    },
+    {
+      "id": "eggplant-germinate",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-eggplant",
+        "https://seedsavers.org/grow-eggplant/"
+      ],
+      "body": "Count back 7 to 10 weeks from your expected transplant date. Start indoors in moist seed mix. Minnesota Extension suggests a quarter inch of cover, while Seed Savers Exchange uses half an inch. Keep the tray warm and give sprouts bright light."
+    },
+    {
+      "id": "eggplant-grow",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-eggplant",
+        "https://seedsavers.org/grow-eggplant/"
+      ],
+      "body": "Gradually introduce seedlings to outdoor conditions. Once frost danger has passed and the soil is warm, space plants 18 to 24 inches apart in full sun. For seed saving, allow 300 to 1,600 feet between varieties to limit crossing."
+    },
+    {
+      "id": "eggplant-prepare",
+      "sources": [
+        "https://seedsavers.org/grow-eggplant/"
+      ],
+      "body": "Chop the seeded flesh and gently mash it in water. Let the seeds settle, then tip away the floating pulp. Repeat with fresh water until clean. Rinse the seeds in a sieve and spread them thinly to air-dry."
+    },
+    {
+      "id": "fava-bean-collect",
+      "sources": [
+        "https://mccc.msu.edu/wp-content/uploads/2020/07/NRCS_2020_Fava-Bean-Vicia-faba-Plant-Guide.pdf",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans"
+      ],
+      "body": "Leave pods for seed beyond the green shelling stage. Gather the crop when nearly all the pods have turned black, while the stems still retain some color. Let the pods dry fully under cover."
+    },
+    {
+      "id": "fava-bean-germinate",
+      "sources": [
+        "https://mccc.msu.edu/wp-content/uploads/2020/07/NRCS_2020_Fava-Bean-Vicia-faba-Plant-Guide.pdf",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans"
+      ],
+      "body": "Choose a cool stretch of weather so plants can flower before summer heat. Sow directly about two inches deep in early spring. Where winters are mild, a locally adapted fall variety is another option."
+    },
+    {
+      "id": "fava-bean-grow",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans",
+        "https://seedsavers.org/preservation/renew/",
+        "https://shop.seedsavers.org/site/pdf/crop_chart.pdf"
+      ],
+      "body": "Run supports along the row before heavy stems start to lean. Watch for pods forming low on the plants. If saving seed, plan for insect pollination and avoid growing several fava varieties in bloom together."
+    },
+    {
+      "id": "fava-bean-prepare",
+      "sources": [
+        "https://mccc.msu.edu/wp-content/uploads/2020/07/NRCS_2020_Fava-Bean-Vicia-faba-Plant-Guide.pdf",
+        "https://shop.seedsavers.org/site/pdf/grow-save-beans.pdf"
+      ],
+      "body": "Break the dry pods open by hand and separate the large seeds from pieces of shell. Sort out split or damaged beans. Check that the seeds themselves have dried before putting them away."
+    },
+    {
       "id": "habanero-collect",
       "sources": [
         "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers",
@@ -807,6 +4695,65 @@
       "body": "Scrape mature seeds onto a tray. Separate the flesh and spread seeds on a screen away from direct sun. Let them dry until brittle. Label the packet as hot pepper and wash hands and tools."
     },
     {
+      "id": "kale-collect",
+      "sources": [
+        "https://seedalliance.org/publications/kale-seed-production-quick-reference/",
+        "https://shop.seedsavers.org/site/pdf/crop_chart.pdf"
+      ],
+      "body": "Keep several plants of the same variety through winter for flowering next spring. Prevent other Brassica oleracea crops, including collards and broccoli, from flowering nearby at the same time. When the pods turn pale tan, cut the stalks and lay them on a clean sheet."
+    },
+    {
+      "id": "kale-germinate",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-collards-and-kale",
+        "https://seedalliance.org/publications/kale-seed-production-quick-reference/"
+      ],
+      "body": "Check the species on the packet. These directions cover Brassica oleracea kale such as Lacinato. Russian and Siberian kales can belong to Brassica napus. For a spring crop, sow indoors about four weeks before transplanting. Cover with 1/4 inch of mix."
+    },
+    {
+      "id": "kale-grow",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-collards-and-kale",
+        "https://seedalliance.org/publications/kale-seed-production-quick-reference/"
+      ],
+      "body": "Pick a few young leaves at a time so the plant can keep producing. For seed, give plants 18 to 24 inches each and choose a variety hardy enough for your winter. A crop that survives the first frost can still be lost in midwinter."
+    },
+    {
+      "id": "kale-prepare",
+      "sources": [
+        "https://seedalliance.org/publications/kale-seed-production-quick-reference/"
+      ],
+      "body": "Let the stalks finish drying under cover with good airflow if rain threatens. Rub brittle pods over the sheet. Use a coarse screen to catch stems and a finer screen to let dust fall through while retaining the seed."
+    },
+    {
+      "id": "leek-collect",
+      "sources": [
+        "https://seedsavers.org/grow-leeks/"
+      ],
+      "body": "Stake the tall flower stems in the second season. When the capsules start opening and you can see black seeds, cut each stalk six to eight inches below the head. Leave the heads in an open container with good airflow for at least a week."
+    },
+    {
+      "id": "leek-germinate",
+      "sources": [
+        "https://seedsavers.org/grow-leeks/"
+      ],
+      "body": "Start leeks in a flat indoors eight to ten weeks before the last spring frost. Cover the seeds with a quarter inch of growing mix."
+    },
+    {
+      "id": "leek-grow",
+      "sources": [
+        "https://seedsavers.org/grow-leeks/"
+      ],
+      "body": "Once the danger of hard frost has passed, transplant leeks six inches apart. If you plan to save seed, select several healthy plants to overwinter in a cool, dark place and replant in early spring."
+    },
+    {
+      "id": "leek-prepare",
+      "sources": [
+        "https://seedsavers.org/grow-leeks/"
+      ],
+      "body": "Use the short stem as a handle to shake each dry head inside a paper bag. If seeds cling tightly, give the heads more drying time. Spread the loose seeds out to air-dry for a few days."
+    },
+    {
       "id": "lettuce-collect",
       "sources": [
         "https://shop.seedsavers.org/site/pdf/grow-save-lettuce.pdf"
@@ -833,6 +4780,66 @@
         "https://shop.seedsavers.org/site/pdf/grow-save-lettuce.pdf"
       ],
       "body": "Rub the dry tufts lightly between your palms over a tray. The flat seeds should come free of the fluff. Pick out stems, then use a gentle draft to carry away the lighter fragments. Check the discarded fluff for seeds before clearing the tray."
+    },
+    {
+      "id": "lima-bean-collect",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans"
+      ],
+      "body": "A bulging pod can still hold soft beans. Leave seed pods on the plant past the fresh shelling stage until the pod walls dry all the way through. Pick them before they split."
+    },
+    {
+      "id": "lima-bean-germinate",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans"
+      ],
+      "body": "Choose an early variety if summers are short. Wait for warm soil and settled weather, then sow about an inch deep. Allow more warm growing time than you would for common beans."
+    },
+    {
+      "id": "lima-bean-grow",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans",
+        "https://shop.seedsavers.org/site/pdf/crop_chart.pdf",
+        "https://seedsavers.org/preservation/renew/"
+      ],
+      "body": "Check the variety before planting and give climbing limas a sturdy trellis. Insects can carry pollen between lima varieties. For a small seed garden, grow one lima variety at a time and check for other limas flowering nearby."
+    },
+    {
+      "id": "lima-bean-prepare",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans",
+        "https://shop.seedsavers.org/site/pdf/grow-save-beans.pdf"
+      ],
+      "body": "Open dry pods by hand over a wide bowl to catch the broad seeds. Remove pod fragments and beans with damaged coats. Spread any that still feel soft out to dry before storage."
+    },
+    {
+      "id": "marigold-collect",
+      "sources": [
+        "https://www.uaex.uada.edu/yard-garden/in-the-garden/reference-desk/annuals/marigold.aspx"
+      ],
+      "body": "Allow the selected flowers to dry on the plant. When the whole head is brown and dry, clip it into a paper bag. Some marigold varieties produce little or no seed, so check several heads."
+    },
+    {
+      "id": "marigold-germinate",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/marigolds"
+      ],
+      "body": "Sow outdoors once the soil reaches 65°F. To get a head start indoors, cover seeds with a quarter inch of seed-starting mix and mist gently. At 70 to 75°F, indoor seedlings usually emerge in 5 to 8 days."
+    },
+    {
+      "id": "marigold-grow",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/marigolds"
+      ],
+      "body": "Give French marigolds full sun and good drainage. Remove spent blooms to encourage flowering and clear away rotting flowers in humid weather. Leave a few healthy blooms to mature for seed."
+    },
+    {
+      "id": "marigold-prepare",
+      "sources": [
+        "https://www.uaex.uada.edu/yard-garden/in-the-garden/reference-desk/annuals/marigold.aspx",
+        "https://www.rhs.org.uk/propagation/seed-collecting-storing"
+      ],
+      "body": "Air-dry the clipped heads for a few more days. Open each dry head over a sheet of paper, separate the seeds from the old flower parts and transfer the dry seeds to a labeled envelope."
     },
     {
       "id": "muskmelon-collect",
@@ -864,6 +4871,34 @@
       "body": "Rinse the pulp away in the strainer and spread the seeds thinly on a clean screen or coffee filter. Check one seed before sealing the batch. If it flexes, give it longer to dry. A clean snap signals that it is ready."
     },
     {
+      "id": "mustard-greens-collect",
+      "sources": [
+        "https://seedsavers.org/grow-mustard/"
+      ],
+      "body": "Keep at least five plants of the same variety for seed and isolate them from other flowering varieties. Watch for light brown pods. Clip branches directly into a tub because dry pods can split when handled."
+    },
+    {
+      "id": "mustard-greens-germinate",
+      "sources": [
+        "https://seedsavers.org/grow-mustard/"
+      ],
+      "body": "Sow mustard greens outdoors about an inch apart. You can start in early spring even if a light frost is still possible."
+    },
+    {
+      "id": "mustard-greens-grow",
+      "sources": [
+        "https://seedsavers.org/grow-mustard/"
+      ],
+      "body": "Thin to 6 inches apart for small varieties or up to 18 inches for larger ones. Cut outer leaves near the base and let the center keep growing. Give plants reserved for seed extra room and support the flower stalks."
+    },
+    {
+      "id": "mustard-greens-prepare",
+      "sources": [
+        "https://seedsavers.org/grow-mustard/"
+      ],
+      "body": "Rub dry pods between your palms over the tub. Lift out the stalks and sift away the broken pods. Pour the seeds between containers in a light breeze to separate the last flakes of chaff."
+    },
+    {
       "id": "okra-collect",
       "sources": [
         "https://seedsavers.org/okra/"
@@ -890,6 +4925,94 @@
         "https://seedsavers.org/okra/"
       ],
       "body": "Finish drying the pods on a screen or in a hanging mesh bag. With gloves on, crack each brittle pod over a tray. Roll the pieces between your hands to free the seeds, then sift away smaller flakes of husk."
+    },
+    {
+      "id": "onion-collect",
+      "sources": [
+        "https://seedsavers.org/grow-onion/"
+      ],
+      "body": "Keep healthy bulbs through winter for a second season of growth. After flowering, inspect each round head for tiny capsules opening to reveal black seeds. When about a fifth have opened, clip the head into a paper bag."
+    },
+    {
+      "id": "onion-germinate",
+      "sources": [
+        "https://seedsavers.org/grow-onion/"
+      ],
+      "body": "Choose a bulb onion suited to the day length in your region. For a spring transplant crop, start indoors eight to ten weeks before your last frost. Sow a quarter inch deep in damp seed mix that holds together without dripping."
+    },
+    {
+      "id": "onion-grow",
+      "sources": [
+        "https://seedsavers.org/grow-onion/"
+      ],
+      "body": "Gradually introduce seedlings to outdoor conditions. When they reach pencil thickness, set them at least six inches apart. Check rainfall before watering and aim for an inch of water a week as bulbs swell. Weed shallowly to spare the roots."
+    },
+    {
+      "id": "onion-prepare",
+      "sources": [
+        "https://seedsavers.org/grow-onion/"
+      ],
+      "body": "Leave the bag open in a sheltered, airy spot for one to two weeks. When the heads are fully dry, shake them inside the bag. Ease out trapped seeds with your fingertips to protect their thin coats."
+    },
+    {
+      "id": "parsley-collect",
+      "sources": [
+        "https://www.seedsavers.org.au/2025/10/19/parsley/"
+      ],
+      "body": "Choose plants that flower in their second season. Watch the central umbrella of flowers first. Clip each cluster as its seeds turn brown, before they scatter. Check the smaller side clusters again later."
+    },
+    {
+      "id": "parsley-germinate",
+      "sources": [
+        "https://www.rhs.org.uk/herbs/parsley/grow-your-own"
+      ],
+      "body": "Sow thinly in spring and cover with a light layer of soil. Mark the row and water gently to keep it moist. Parsley can take up to six weeks to emerge, so keep tending the row even when it looks empty."
+    },
+    {
+      "id": "parsley-grow",
+      "sources": [
+        "https://www.rhs.org.uk/herbs/parsley/grow-your-own",
+        "https://www.seedsavers.org.au/2025/10/19/parsley/"
+      ],
+      "body": "Thin seedlings to 6 to 12 inches apart according to variety. Weed around the young plants and water in dry weather. For seed, plan for a second season. The plants need a cold period before flowering, so check local overwintering advice where winters are severe."
+    },
+    {
+      "id": "parsley-prepare",
+      "sources": [
+        "https://www.seedsavers.org.au/2025/10/19/parsley/"
+      ],
+      "body": "Rub the heads between gloved hands over a tray. Sift out the stem pieces and let the cleaned seeds finish drying in a paper bag in a dry room before packing."
+    },
+    {
+      "id": "parsnip-collect",
+      "sources": [
+        "https://shop.seedsavers.org/hollow-crown-parsnip",
+        "https://www.diyseeds.org/wp-content/plugins/diyseeds/export/uk/voicecode/parsnip.pdf"
+      ],
+      "body": "Second-year parsnips can cross with nearby flowering wild parsnips and other varieties. Isolate the seed crop. Wear gloves when handling the heads. Watch the large flower head at the tip of each main stem first. Clip it over a tray as soon as ripe seeds start dropping."
+    },
+    {
+      "id": "parsnip-germinate",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-carrots-and-parsnips",
+        "https://extension.usu.edu/yardandgarden/research/parsnips-in-the-garden"
+      ],
+      "body": "Choose deep, well-drained soil in full sun. Sow directly half an inch deep so the taproot can develop undisturbed. Mark the row and keep it evenly moist for up to three weeks while waiting for sprouts."
+    },
+    {
+      "id": "parsnip-grow",
+      "sources": [
+        "https://extension.usu.edu/yardandgarden/research/parsnips-in-the-garden",
+        "https://www.diyseeds.org/wp-content/plugins/diyseeds/export/uk/voicecode/parsnip.pdf"
+      ],
+      "body": "Thin to 3 inches apart for table roots. Mark vigorous plants to carry through winter for seed. Where roots overwinter well in the ground, lift them in early spring and replant the best examples of the variety with their crowns at soil level. Give the tall stalks room and support."
+    },
+    {
+      "id": "parsnip-prepare",
+      "sources": [
+        "https://www.diyseeds.org/wp-content/plugins/diyseeds/export/uk/voicecode/parsnip.pdf"
+      ],
+      "body": "Let the heads dry somewhere airy. Wear gloves and work out of direct sunlight to avoid skin reactions to the seed oils. Gently free the flat seeds by hand. Use a coarse sieve to catch stalk pieces, then a finer screen to let dust fall through while retaining the seeds."
     },
     {
       "id": "radish-collect",
@@ -954,6 +5077,66 @@
       "body": "Shell over a tray. Discard damaged or discolored peas and spread the rest in a single layer to finish drying. Store only once the peas are hard and dry."
     },
     {
+      "id": "soybean-collect",
+      "sources": [
+        "https://ask.ifas.ufl.edu/publication/HS1498",
+        "https://www.ndsu.edu/agriculture/sites/default/files/2021-05/Soybean%20Growth%20and%20Management%20Quick%20Guide%20%28A1174%29.pdf"
+      ],
+      "body": "Leave seed pods past the plump green stage. A single tan pod signals the start of ripening. Wait until nearly all pods have turned tan or brown and had time to dry before gathering them."
+    },
+    {
+      "id": "soybean-germinate",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans"
+      ],
+      "body": "Choose a vegetable soybean variety for edamame. After frost danger passes, sow about an inch deep in warm, well-drained soil. Protect the emerging row if rabbits visit the garden."
+    },
+    {
+      "id": "soybean-grow",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans",
+        "https://ask.ifas.ufl.edu/publication/HS1498"
+      ],
+      "body": "Let the upright plants grow without a trellis. As the fuzzy green pods fill out, mark the plants you intend to save for seed so they escape the edamame harvest."
+    },
+    {
+      "id": "soybean-prepare",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans",
+        "https://www.ndsu.edu/agriculture/sites/default/files/2021-05/Soybean%20Growth%20and%20Management%20Quick%20Guide%20%28A1174%29.pdf",
+        "https://shop.seedsavers.org/site/pdf/grow-save-beans.pdf"
+      ],
+      "body": "Open a few dry pods over a tray and check that the seeds are hard. Shell the rest gently to keep the coats intact. Remove chaff and any split seeds before storing the dry batch."
+    },
+    {
+      "id": "spinach-collect",
+      "sources": [
+        "https://seedsavers.org/grow-spinach/"
+      ],
+      "body": "Look low on the stalk first. Spinach seed ripens from the bottom up. Once at least two thirds of the seeds have turned tan or brown, clip the branches and lay them in a single layer under cover with good airflow for ten days."
+    },
+    {
+      "id": "spinach-germinate",
+      "sources": [
+        "https://seedsavers.org/grow-spinach/"
+      ],
+      "body": "Sow outdoors half an inch deep as soon as spring soil is workable. For another crop in cool weather, sow again in late summer."
+    },
+    {
+      "id": "spinach-grow",
+      "sources": [
+        "https://seedsavers.org/grow-spinach/"
+      ],
+      "body": "Pick the largest leaves around the outside of each plant. Leave the small leaves at the center to grow into the next harvest. Set aside a group of plants to flower away from other spinach varieties."
+    },
+    {
+      "id": "spinach-prepare",
+      "sources": [
+        "https://seedsavers.org/grow-spinach/"
+      ],
+      "body": "Hold a dry stalk over a bowl and slide a gloved hand along it to strip off the seed. Rub clusters apart, then sift out stems and use a gentle breeze to carry off the lighter debris."
+    },
+    {
       "id": "sunflower-collect",
       "sources": [
         "https://secure.caes.uga.edu/extension/publications/files/pdf/C%201121_2.PDF",
@@ -984,6 +5167,68 @@
         "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/preparing-your-vegetable-garden-for-fall"
       ],
       "body": "Rub seeds free from the dry head over a tray. Keep plump, intact seeds in their hulls. Dry fully and store unroasted. Some ornamental hybrids produce few viable seeds."
+    },
+    {
+      "id": "sweet-corn-collect",
+      "sources": [
+        "https://extension.usu.edu/yardandgarden/research/collecting-and-storing-seeds-from-your-garden",
+        "https://ucanr.edu/sites/default/files/2016-09/248080.pdf"
+      ],
+      "body": "Mark ears with known pollination and let them mature well past the tender eating stage. Collect dry ears from many plants across the block. Remove husks promptly so moisture can escape."
+    },
+    {
+      "id": "sweet-corn-germinate",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-sweet-corn"
+      ],
+      "body": "Wait for the soil to warm to the temperature on your packet. Sow directly about an inch deep, 8 to 12 inches apart. Keep the seedbed evenly moist through emergence, especially for supersweet types."
+    },
+    {
+      "id": "sweet-corn-grow",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-sweet-corn",
+        "https://seedsavers.org/learn/isolation-methods/",
+        "https://extension.usu.edu/yardandgarden/research/collecting-and-storing-seeds-from-your-garden"
+      ],
+      "body": "Plant a block at least four rows wide so wind carries pollen to the silks. Nearby corn can change the texture of this harvest. To save seed, choose an open-pollinated variety and plan controlled pollination before silks appear. Wind can carry pollen well beyond your garden."
+    },
+    {
+      "id": "sweet-corn-prepare",
+      "sources": [
+        "https://ucanr.edu/sites/default/files/2016-09/248080.pdf"
+      ],
+      "body": "Keep ears in a dry place protected from rodents for at least two months. Once fully dry, work kernels loose from each cob by hand. Keep each variety separate and note any uncertainty about nearby pollen on the label."
+    },
+    {
+      "id": "swiss-chard-collect",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-spinach-and-swiss-chard",
+        "https://shop.seedsavers.org/site/pdf/grow-save-swiss-chard.pdf"
+      ],
+      "body": "Keep flowering chard isolated from flowering beets and other chard varieties. Collect from at least five second-year plants. Look for a shift from green to tan that starts low on each stalk. When about two thirds of the clusters are brown, cut the branch over a collecting sheet."
+    },
+    {
+      "id": "swiss-chard-germinate",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-spinach-and-swiss-chard",
+        "https://shop.seedsavers.org/site/pdf/grow-save-swiss-chard.pdf"
+      ],
+      "body": "Wait until persistent spring cold has passed, since a long chill can trigger early flowering. Sow directly half an inch deep, leaving 2 inches between seeds. Look for seedlings in about 5 to 10 days."
+    },
+    {
+      "id": "swiss-chard-grow",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-spinach-and-swiss-chard",
+        "https://shop.seedsavers.org/site/pdf/grow-save-swiss-chard.pdf"
+      ],
+      "body": "Thin to 6 inches apart for greens. Cut outer stalks near the base, keeping four or five inner leaves growing. Harvest lightly from plants selected for seed and give them 24 inches each. Overwinter them and stake their tall flower stems the next year."
+    },
+    {
+      "id": "swiss-chard-prepare",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-swiss-chard.pdf"
+      ],
+      "body": "Allow cut stems to dry for about one to two weeks, checking that the clusters come away easily. Strip them into a tray with a gloved hand. Remove spent stems and screen out the remaining chaff."
     },
     {
       "id": "tomato-collect",
@@ -1095,6 +5340,36 @@
       "body": "Water at soil level and count rain toward the weekly total. Minnesota Extension suggests about an inch per week. In Georgia, UGA recommends one to two inches. Check moisture below the surface and adjust for heat and soil type. Consistent moisture helps prevent blossom-end rot."
     },
     {
+      "id": "turnip-collect",
+      "sources": [
+        "https://www.ars.usda.gov/northeast-area/geneva-ny/plant-genetic-resources-unit-pgru/docs/brassica-production/"
+      ],
+      "body": "Watch the second-year pods closely as they turn brown. Pick fully mature pods before they become brittle enough to split in the garden. Leave immature pods on the plant because they will not finish ripening once cut."
+    },
+    {
+      "id": "turnip-germinate",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-turnips-and-rutabagas",
+        "https://shop.seedsavers.org/purple-top-white-organic-turnip"
+      ],
+      "body": "Direct sow in spring or time a later planting for a cool fall harvest. Space seeds 1 to 2 inches apart and cover with a quarter inch of soil. Watch for seedlings within about ten days."
+    },
+    {
+      "id": "turnip-grow",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-turnips-and-rutabagas",
+        "https://www.ars.usda.gov/northeast-area/geneva-ny/plant-genetic-resources-unit-pgru/docs/brassica-production/"
+      ],
+      "body": "When true leaves appear, thin to 3 to 6 inches apart. Keep moisture steady so the roots stay tender. For biennial turnips, reserve several plants to overwinter for flowering next season. Isolate them from flowering Brassica rapa crops, including Chinese cabbage, while allowing pollinators to visit."
+    },
+    {
+      "id": "turnip-prepare",
+      "sources": [
+        "https://www.ars.usda.gov/northeast-area/geneva-ny/plant-genetic-resources-unit-pgru/docs/brassica-production/"
+      ],
+      "body": "Finish drying the mature pods in a mesh bag over a tray. Crush the dry pods by hand to release the round seeds. Screen away large shell pieces and use a gentle breeze to carry off lighter debris."
+    },
+    {
       "id": "watermelon-collect",
       "sources": [
         "https://seedsavers.org/grow-watermelon/"
@@ -1154,6 +5429,36 @@
         "https://ucanr.edu/sites/default/files/2020-09/334921.pdf"
       ],
       "body": "Pull the dry heads apart over a tray. Look for firm arrowhead-shaped seeds at the base of petals and among the central florets. Discard empty husks. Air-dry before packing. Mixed colors can surprise you next year."
+    },
+    {
+      "id": "zucchini-collect",
+      "sources": [
+        "https://seedsavers.org/grow-squash/"
+      ],
+      "body": "Allow a marked zucchini to grow far larger than you would for cooking. Wait for a dry stem and a rind that resists a fingernail. Hold the intact fruit in shade for at least 20 more days while the seeds finish maturing."
+    },
+    {
+      "id": "zucchini-germinate",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-summer-squash-and-zucchini",
+        "https://seedsavers.org/grow-squash/"
+      ],
+      "body": "Wait until frost danger has passed and the soil is warm. Sow an inch deep in a sunny spot. Check the packet for the mature width of your variety before spacing the plants."
+    },
+    {
+      "id": "zucchini-grow",
+      "sources": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-summer-squash-and-zucchini",
+        "https://seedsavers.org/grow-squash/"
+      ],
+      "body": "Leave flowers accessible to bees for fruit production. For seed saving, check nearby pumpkins and squash for the name Cucurbita pepo. If another variety of that species is flowering nearby, hand-pollinate protected blooms with pollen from the intended variety and mark the fruit."
+    },
+    {
+      "id": "zucchini-prepare",
+      "sources": [
+        "https://seedsavers.org/grow-squash/"
+      ],
+      "body": "Score the rind lengthwise on both sides and pull the halves apart to protect the seeds. Scoop out the center and rub away the pulp in a strainer under running water. Spread the rinsed seeds on a screen in a single layer to dry."
     }
   ]
 }

@@ -1,0 +1,26 @@
+version: 1
+id: lima-bean
+name: Lima bean
+scientific: Phaseolus lunatus
+family: Fabaceae
+sources:
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans
+  - https://shop.seedsavers.org/site/pdf/crop_chart.pdf
+  - https://seedsavers.org/preservation/renew/
+  - https://shop.seedsavers.org/site/pdf/grow-save-beans.pdf
+parameters:
+  depth:
+    value: 1
+    unit: in
+  method: direct
+steps:
+  germinate:
+    - lima-bean-germinate
+  grow:
+    - lima-bean-grow
+  collect:
+    - lima-bean-collect
+  prepare:
+    - lima-bean-prepare
+techniques:
+  - dry-storage

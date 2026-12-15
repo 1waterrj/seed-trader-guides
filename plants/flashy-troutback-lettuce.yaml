@@ -1,0 +1,7 @@
+version: 1
+id: flashy-troutback-lettuce
+name: Flashy Troutback Lettuce
+parent: lettuce
+description: Also called Forellenschluss, this romaine has red flecks on green leaves. The spots deepen to maroon as the plant matures.
+sources:
+  - https://vegvariety.cce.cornell.edu/main/detail.php?variety_id=7151

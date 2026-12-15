@@ -1,0 +1,8 @@
+version: 1
+id: bulls-blood-beet
+name: Bull's Blood beet
+parent: beet
+description: Grow this beet for its glossy purple-red greens. The leaves take on deeper color as autumn nights cool.
+sources:
+  - https://vegcrops.ca.uky.edu/sites/vegcrops.ca.uky.edu/files/2025_SEVEG_final_online%281%29.pdf#page=68
+  - https://fedcoseeds.com/seeds/bulls-blood-organic-beet-2187

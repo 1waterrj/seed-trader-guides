@@ -1,0 +1,24 @@
+version: 1
+id: carrot
+name: Carrot
+scientific: Daucus carota
+family: Apiaceae
+sources:
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-carrots-and-parsnips
+  - https://shop.seedsavers.org/site/pdf/grow-save-carrots.pdf
+parameters:
+  depth:
+    value: 0.25
+    unit: in
+  method: direct
+steps:
+  germinate:
+    - carrot-germinate
+  grow:
+    - carrot-grow
+  collect:
+    - carrot-collect
+  prepare:
+    - carrot-prepare
+techniques:
+  - dry-storage

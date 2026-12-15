@@ -1,0 +1,25 @@
+version: 1
+id: cabbage
+name: Cabbage
+scientific: Brassica oleracea
+family: Brassicaceae
+sources:
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cabbage
+  - https://shop.seedsavers.org/site/pdf/grow-save-cabbage.pdf
+  - https://shop.seedsavers.org/site/pdf/crop_chart.pdf
+parameters:
+  depth:
+    value: 0.25
+    unit: in
+  method: indoors
+steps:
+  germinate:
+    - cabbage-germinate
+  grow:
+    - cabbage-grow
+  collect:
+    - cabbage-collect
+  prepare:
+    - cabbage-prepare
+techniques:
+  - dry-storage

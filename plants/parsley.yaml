@@ -1,0 +1,21 @@
+version: 1
+id: parsley
+name: Parsley
+scientific: Petroselinum crispum
+family: Apiaceae
+sources:
+  - https://www.rhs.org.uk/herbs/parsley/grow-your-own
+  - https://www.seedsavers.org.au/2025/10/19/parsley/
+parameters:
+  method: direct
+steps:
+  germinate:
+    - parsley-germinate
+  grow:
+    - parsley-grow
+  collect:
+    - parsley-collect
+  prepare:
+    - parsley-prepare
+techniques:
+  - dry-storage

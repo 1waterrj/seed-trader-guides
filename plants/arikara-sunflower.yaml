@@ -1,0 +1,8 @@
+version: 1
+id: arikara-sunflower
+name: Arikara sunflower
+parent: sunflower
+description: The Arikara people grew this tall sunflower for edible seeds. Plants can bear one large head or several smaller ones.
+sources:
+  - https://shop.seedsavers.org/arikara-organic-sunflower
+  - https://seedsavers.org/learn/seed-saving/

@@ -1,0 +1,8 @@
+version: 1
+id: straight-eight-cucumber
+name: Straight Eight Cucumber
+parent: cucumber
+description: Vigorous vines produce straight, blunt-ended cucumbers with an even width for slicing.
+sources:
+  - https://victoryseeds.com/products/straight-eight-cucumber
+  - https://cld.mgcafe.uky.edu/sites/cld.ca.uky.edu/files/Seed_Reference_Guide.pdf#page=28

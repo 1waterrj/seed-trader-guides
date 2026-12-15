@@ -1,0 +1,8 @@
+version: 1
+id: marketmore-76-cucumber
+name: Marketmore 76 Cucumber
+parent: cucumber
+description: A Cornell slicing cucumber with mild flavor and dark green skin that performs well in cool summers.
+sources:
+  - https://victoryseeds.com/products/marketmore-76-cucumber
+  - https://cld.mgcafe.uky.edu/sites/cld.ca.uky.edu/files/Seed_Reference_Guide.pdf#page=28

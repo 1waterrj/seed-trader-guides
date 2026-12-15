@@ -1,0 +1,7 @@
+version: 1
+id: cherokee-purple
+name: Cherokee Purple tomato
+parent: tomato
+description: Look for dark shoulders above dusky pink-purple skin on these slightly flattened tomatoes.
+sources:
+  - https://ucanr.edu/sites/default/files/2025-03/2025%20MG%20tomato%20handout_1.pdf

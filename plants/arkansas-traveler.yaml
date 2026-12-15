@@ -1,0 +1,7 @@
+version: 1
+id: arkansas-traveler
+name: Arkansas Traveler tomato
+parent: tomato
+description: A mild pink slicer for hot gardens. Its medium-sized fruit ripens from midseason onward.
+sources:
+  - https://ucanr.edu/sites/default/files/2025-03/2025%20MG%20tomato%20handout_1.pdf

@@ -1,0 +1,8 @@
+version: 1
+id: dallas-edwards-bean
+name: Dallas Edwards Bean
+parent: common-bean
+description: A climbing snap bean whose pods stay crisp and juicy over a long picking window.
+sources:
+  - https://shop.seedsavers.org/product/46470
+  - https://seedsavers.org/learn/seed-saving/

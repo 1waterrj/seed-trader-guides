@@ -1,0 +1,23 @@
+version: 1
+id: leek
+name: Leek
+scientific: Allium ampeloprasum var. porrum
+family: Amaryllidaceae
+sources:
+  - https://seedsavers.org/grow-leeks/
+parameters:
+  depth:
+    value: 0.25
+    unit: in
+  method: indoors
+steps:
+  germinate:
+    - leek-germinate
+  grow:
+    - leek-grow
+  collect:
+    - leek-collect
+  prepare:
+    - leek-prepare
+techniques:
+  - dry-storage

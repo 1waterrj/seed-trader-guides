@@ -1,0 +1,8 @@
+version: 1
+id: gift-zinnia
+name: Gift zinnia
+parent: zinnia
+description: Upright plants bear single and double blooms, mostly scarlet with an occasional orange flower.
+sources:
+  - https://shop.seedsavers.org/gift-zinnia-organic-flower
+  - https://seedsavers.org/learn/seed-saving/

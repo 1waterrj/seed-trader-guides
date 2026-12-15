@@ -1,0 +1,8 @@
+version: 1
+id: turkey-craw-bean
+name: Turkey Craw Bean
+parent: common-bean
+description: Pick this pole bean young for stringless snaps or leave the pods to mature for buttery dry beans.
+sources:
+  - https://shop.seedsavers.org/turkey-craw-bean
+  - https://seedsavers.org/learn/seed-saving/

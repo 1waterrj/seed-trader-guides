@@ -1,0 +1,7 @@
+version: 1
+id: buttercrunch-lettuce
+name: Buttercrunch Lettuce
+parent: lettuce
+description: This compact Cornell butterhead wraps a mild, creamy center in thick pale green leaves. It suits both spring and fall gardens.
+sources:
+  - https://smallfarms.cornell.edu/wp-content/uploads/2023/04/Vegetable-Varieties-for-NY-Gardeners-Catalog-2.pdf#page=32

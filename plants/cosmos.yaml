@@ -1,0 +1,22 @@
+version: 1
+id: cosmos
+name: Garden cosmos
+scientific: Cosmos bipinnatus
+family: Asteraceae
+sources:
+  - https://plants.ces.ncsu.edu/plants/cosmos-bipinnatus/
+  - https://ucanr.edu/sites/default/files/2023-08/387125.pdf
+  - https://www.rhs.org.uk/propagation/seed-collecting-storing
+parameters:
+  method: direct
+steps:
+  germinate:
+    - cosmos-germinate
+  grow:
+    - cosmos-grow
+  collect:
+    - cosmos-collect
+  prepare:
+    - cosmos-prepare
+techniques:
+  - dry-storage
