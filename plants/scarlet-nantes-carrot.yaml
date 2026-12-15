@@ -1,0 +1,8 @@
+version: 1
+id: scarlet-nantes-carrot
+name: Scarlet Nantes carrot
+parent: carrot
+description: A sweet orange carrot with a small, darker center. Set some of the harvest aside for storage.
+sources:
+  - https://extension.oregonstate.edu/sites/default/files/catalog/auto/EC871.pdf#page=14
+  - https://fedcoseeds.com/seeds/scarlet-nantes-organic-main-season-carrot-2043

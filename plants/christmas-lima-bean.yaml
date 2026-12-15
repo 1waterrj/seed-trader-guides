@@ -1,0 +1,8 @@
+version: 1
+id: christmas-lima-bean
+name: Christmas Lima Bean
+parent: lima-bean
+description: Flat white beans with maroon swirls develop a rich, nutty flavor. Also known as Large Speckled Calico.
+sources:
+  - https://shop.seedsavers.org/product/28916
+  - https://seedsavers.org/learn/seed-saving/

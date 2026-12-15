@@ -1,0 +1,8 @@
+version: 1
+id: french-breakfast-radish
+name: French Breakfast radish
+parent: radish
+description: A slender red radish with a distinctive white tip. Small tops give way to long, crisp roots.
+sources:
+  - https://www.uaf.edu/ces/publications/database/gardening/growing-great-brassicas.php
+  - https://fedcoseeds.com/seeds/french-breakfast-radish-2248

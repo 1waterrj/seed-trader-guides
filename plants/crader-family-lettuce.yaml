@@ -1,0 +1,7 @@
+version: 1
+id: crader-family-lettuce
+name: Crader Family Lettuce
+parent: lettuce
+description: Look for a faint red blush across the green leaves of this heirloom. The leaves gather into a loose head.
+sources:
+  - https://shop.seedsavers.org/product/48811

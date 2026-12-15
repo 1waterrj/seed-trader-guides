@@ -1,0 +1,25 @@
+version: 1
+id: chives
+name: Chives
+scientific: Allium schoenoprasum
+family: Amaryllidaceae
+sources:
+  - https://www.rhs.org.uk/herbs/chives/grow-your-own
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-chives
+  - https://www.rhs.org.uk/propagation/seed-collecting-storing
+parameters:
+  depth:
+    value: 0.25
+    unit: in
+  method: direct
+steps:
+  germinate:
+    - chives-germinate
+  grow:
+    - chives-grow
+  collect:
+    - chives-collect
+  prepare:
+    - chives-prepare
+techniques:
+  - dry-storage

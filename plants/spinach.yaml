@@ -1,0 +1,23 @@
+version: 1
+id: spinach
+name: Spinach
+scientific: Spinacia oleracea
+family: Amaranthaceae
+sources:
+  - https://seedsavers.org/grow-spinach/
+parameters:
+  depth:
+    value: 0.5
+    unit: in
+  method: direct
+steps:
+  germinate:
+    - spinach-germinate
+  grow:
+    - spinach-grow
+  collect:
+    - spinach-collect
+  prepare:
+    - spinach-prepare
+techniques:
+  - dry-storage

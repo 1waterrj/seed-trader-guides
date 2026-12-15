@@ -1,0 +1,7 @@
+version: 1
+id: sugar-baby-watermelon
+name: Sugar Baby Watermelon
+parent: watermelon
+description: An early icebox watermelon with small seeds and a thin, sturdy rind.
+sources:
+  - https://victoryseeds.com/products/sugar-baby-watermelon

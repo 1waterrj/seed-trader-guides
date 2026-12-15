@@ -1,0 +1,27 @@
+version: 1
+id: fava-bean
+name: Fava bean
+scientific: Vicia faba
+family: Fabaceae
+sources:
+  - https://mccc.msu.edu/wp-content/uploads/2020/07/NRCS_2020_Fava-Bean-Vicia-faba-Plant-Guide.pdf
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans
+  - https://seedsavers.org/preservation/renew/
+  - https://shop.seedsavers.org/site/pdf/crop_chart.pdf
+  - https://shop.seedsavers.org/site/pdf/grow-save-beans.pdf
+parameters:
+  depth:
+    value: 2
+    unit: in
+  method: direct
+steps:
+  germinate:
+    - fava-bean-germinate
+  grow:
+    - fava-bean-grow
+  collect:
+    - fava-bean-collect
+  prepare:
+    - fava-bean-prepare
+techniques:
+  - dry-storage

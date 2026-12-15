@@ -1,0 +1,25 @@
+version: 1
+id: turnip
+name: Turnip
+scientific: Brassica rapa
+family: Brassicaceae
+sources:
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-turnips-and-rutabagas
+  - https://shop.seedsavers.org/purple-top-white-organic-turnip
+  - https://www.ars.usda.gov/northeast-area/geneva-ny/plant-genetic-resources-unit-pgru/docs/brassica-production/
+parameters:
+  depth:
+    value: 0.25
+    unit: in
+  method: direct
+steps:
+  germinate:
+    - turnip-germinate
+  grow:
+    - turnip-grow
+  collect:
+    - turnip-collect
+  prepare:
+    - turnip-prepare
+techniques:
+  - dry-storage

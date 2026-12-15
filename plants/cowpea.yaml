@@ -1,0 +1,24 @@
+version: 1
+id: cowpea
+name: Cowpea
+scientific: Vigna unguiculata
+family: Fabaceae
+sources:
+  - https://shop.seedsavers.org/site/pdf/grow-save-cowpeas.pdf
+  - https://fieldreport.caes.uga.edu/wp-content/uploads/2025/08/B-1480_2.pdf
+parameters:
+  depth:
+    value: 0.5
+    unit: in
+  method: direct
+steps:
+  germinate:
+    - cowpea-germinate
+  grow:
+    - cowpea-grow
+  collect:
+    - cowpea-collect
+  prepare:
+    - cowpea-prepare
+techniques:
+  - dry-storage

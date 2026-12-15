@@ -1,0 +1,8 @@
+version: 1
+id: mammoth-russian-sunflower
+name: Mammoth Russian sunflower
+parent: sunflower
+description: Thick stalks carry huge flower heads filled with gray striped seeds.
+sources:
+  - https://shop.seedsavers.org/product/34878
+  - https://seedsavers.org/learn/seed-saving/

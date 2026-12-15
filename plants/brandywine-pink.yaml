@@ -1,0 +1,8 @@
+version: 1
+id: brandywine-pink
+name: Brandywine Pink tomato
+parent: tomato
+description: This indeterminate tomato bears large, deep pink fruit with smooth red flesh.
+sources:
+  - https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/heirloom-tomatoes/
+  - https://extension.rutgers.edu/tomato-varieties?Brandywine=&page=8

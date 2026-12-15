@@ -1,0 +1,8 @@
+version: 1
+id: purple-podded-pole-bean
+name: Purple Podded Pole Bean
+parent: common-bean
+description: Lilac blooms give way to stringless purple pods that turn green in the pot.
+sources:
+  - https://shop.seedsavers.org/product/28711
+  - https://seedsavers.org/learn/seed-saving/

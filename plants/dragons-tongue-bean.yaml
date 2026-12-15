@@ -1,0 +1,8 @@
+version: 1
+id: dragons-tongue-bean
+name: Dragon's Tongue Bean
+parent: common-bean
+description: Compact plants produce broad yellow wax pods streaked with purple. The markings fade during cooking.
+sources:
+  - https://shop.seedsavers.org/product/28812
+  - https://seedsavers.org/learn/seed-saving/

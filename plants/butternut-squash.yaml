@@ -1,0 +1,24 @@
+version: 1
+id: butternut-squash
+name: Butternut squash
+scientific: Cucurbita moschata
+family: Cucurbitaceae
+sources:
+  - https://extension.umn.edu/agriculture/specialty-crops/commercial-fruit-production/harvesting-and-storing-melons-squash-and-pumpkins
+  - https://seedsavers.org/grow-squash/
+parameters:
+  depth:
+    value: 1
+    unit: in
+  method: direct
+steps:
+  germinate:
+    - butternut-squash-germinate
+  grow:
+    - butternut-squash-grow
+  collect:
+    - butternut-squash-collect
+  prepare:
+    - butternut-squash-prepare
+techniques:
+  - dry-storage

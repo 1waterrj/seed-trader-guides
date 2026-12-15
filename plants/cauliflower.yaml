@@ -1,0 +1,25 @@
+version: 1
+id: cauliflower
+name: Cauliflower
+scientific: Brassica oleracea
+family: Brassicaceae
+sources:
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cauliflower
+  - https://shop.seedsavers.org/site/pdf/grow-save-cauliflower.pdf
+  - https://shop.seedsavers.org/site/pdf/crop_chart.pdf
+parameters:
+  depth:
+    value: 0.25
+    unit: in
+  method: indoors
+steps:
+  germinate:
+    - cauliflower-germinate
+  grow:
+    - cauliflower-grow
+  collect:
+    - cauliflower-collect
+  prepare:
+    - cauliflower-prepare
+techniques:
+  - dry-storage

@@ -1,0 +1,8 @@
+version: 1
+id: danvers-carrot
+name: Danvers carrot
+parent: carrot
+description: A broad orange carrot that narrows to a point. Its sturdy roots handle heavier garden soils and keep well into winter.
+sources:
+  - https://extension.oregonstate.edu/sites/default/files/catalog/auto/EC871.pdf#page=14
+  - https://fedcoseeds.com/seeds/danvers-organic-main-season-carrot-2076

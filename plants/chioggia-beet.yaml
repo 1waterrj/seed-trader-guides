@@ -1,0 +1,8 @@
+version: 1
+id: chioggia-beet
+name: Chioggia beet
+parent: beet
+description: Cut a root across the middle to see alternating pink and white rings beneath light red skin. The tops stay green.
+sources:
+  - https://vegcrops.ca.uky.edu/sites/vegcrops.ca.uky.edu/files/2025_SEVEG_final_online%281%29.pdf#page=68
+  - https://fedcoseeds.com/seeds/chioggia-beet-2136

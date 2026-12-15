@@ -1,0 +1,7 @@
+version: 1
+id: planters-jumbo-melon
+name: Planter's Jumbo Muskmelon
+parent: muskmelon
+description: Light ribs mark the firm rind of this large muskmelon with a thick layer of orange flesh.
+sources:
+  - https://victoryseeds.com/products/planters-jumbo-melon

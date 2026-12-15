@@ -1,0 +1,7 @@
+version: 1
+id: merveille-de-mai-lettuce
+name: Merveille de Mai Lettuce
+parent: lettuce
+description: Also called May Wonder, this looseleaf lettuce holds its rounded lime-green leaves upright and favors cool weather.
+sources:
+  - https://vegvariety.cce.cornell.edu/main/detail.php?variety_id=4379

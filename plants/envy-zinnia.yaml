@@ -1,0 +1,8 @@
+version: 1
+id: envy-zinnia
+name: Envy zinnia
+parent: zinnia
+description: The lime green petals of these semi-double flowers stand out among pink and purple blooms.
+sources:
+  - https://shop.seedsavers.org/envy-zinnia-flower
+  - https://seedsavers.org/learn/seed-saving/

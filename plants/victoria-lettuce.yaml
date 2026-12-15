@@ -1,0 +1,7 @@
+version: 1
+id: victoria-lettuce
+name: Victoria Lettuce
+parent: lettuce
+description: This heat-tolerant butterhead forms a weighty head that stays open at the top and resists early flowering.
+sources:
+  - https://www.vegvariety.cce.cornell.edu/main/detail.php?variety_id=4377

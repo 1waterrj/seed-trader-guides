@@ -1,0 +1,25 @@
+version: 1
+id: kale
+name: Kale
+scientific: Brassica oleracea
+family: Brassicaceae
+sources:
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-collards-and-kale
+  - https://seedalliance.org/publications/kale-seed-production-quick-reference/
+  - https://shop.seedsavers.org/site/pdf/crop_chart.pdf
+parameters:
+  depth:
+    value: 0.25
+    unit: in
+  method: indoors
+steps:
+  germinate:
+    - kale-germinate
+  grow:
+    - kale-grow
+  collect:
+    - kale-collect
+  prepare:
+    - kale-prepare
+techniques:
+  - dry-storage

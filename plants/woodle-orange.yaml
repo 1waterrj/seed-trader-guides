@@ -1,0 +1,7 @@
+version: 1
+id: woodle-orange
+name: Woodle Orange tomato
+parent: tomato
+description: This midseason Iowa heirloom produces round, tangerine-colored tomatoes with a rich flavor.
+sources:
+  - https://ucanr.edu/sites/default/files/2025-03/2025%20MG%20tomato%20handout_1.pdf

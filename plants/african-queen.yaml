@@ -1,0 +1,7 @@
+version: 1
+id: african-queen
+name: African Queen tomato
+parent: tomato
+description: A late beefsteak with lightly ribbed pink fruit and broad, potato-like leaves.
+sources:
+  - https://ucanr.edu/sites/default/files/2025-03/2025%20MG%20tomato%20handout_1.pdf

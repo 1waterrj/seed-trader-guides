@@ -1,0 +1,22 @@
+version: 1
+id: marigold
+name: French marigold
+scientific: Tagetes patula
+family: Asteraceae
+sources:
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/marigolds
+  - https://www.uaex.uada.edu/yard-garden/in-the-garden/reference-desk/annuals/marigold.aspx
+  - https://www.rhs.org.uk/propagation/seed-collecting-storing
+parameters:
+  method: direct
+steps:
+  germinate:
+    - marigold-germinate
+  grow:
+    - marigold-grow
+  collect:
+    - marigold-collect
+  prepare:
+    - marigold-prepare
+techniques:
+  - dry-storage

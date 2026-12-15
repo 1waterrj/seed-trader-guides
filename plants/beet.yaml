@@ -1,0 +1,25 @@
+version: 1
+id: beet
+name: Garden beet
+scientific: Beta vulgaris
+family: Amaranthaceae
+sources:
+  - https://extension.usu.edu/yardandgarden/research/beets-in-the-garden
+  - https://shop.seedsavers.org/site/img/PDFGrowSaveBeets.pdf
+  - https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-spinach-and-swiss-chard
+parameters:
+  depth:
+    value: 0.5
+    unit: in
+  method: direct
+steps:
+  germinate:
+    - beet-germinate
+  grow:
+    - beet-grow
+  collect:
+    - beet-collect
+  prepare:
+    - beet-prepare
+techniques:
+  - dry-storage

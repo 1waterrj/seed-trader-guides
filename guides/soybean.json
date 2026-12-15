@@ -1,0 +1,15 @@
+{
+  "id": "soybean",
+  "name": "Soybean",
+  "scientific": "Glycine max",
+  "germinate": "Choose a vegetable soybean variety for edamame. After frost danger passes, sow about an inch deep in warm, well-drained soil. Protect the emerging row if rabbits visit the garden.",
+  "grow": "Let the upright plants grow without a trellis. As the fuzzy green pods fill out, mark the plants you intend to save for seed so they escape the edamame harvest.",
+  "collect": "Leave seed pods past the plump green stage. A single tan pod signals the start of ripening. Wait until nearly all pods have turned tan or brown and had time to dry before gathering them.",
+  "prepare": "Open a few dry pods over a tray and check that the seeds are hard. Shell the rest gently to keep the coats intact. Remove chaff and any split seeds before storing the dry batch.",
+  "sources": [
+    "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans",
+    "https://ask.ifas.ufl.edu/publication/HS1498",
+    "https://www.ndsu.edu/agriculture/sites/default/files/2021-05/Soybean%20Growth%20and%20Management%20Quick%20Guide%20%28A1174%29.pdf",
+    "https://shop.seedsavers.org/site/pdf/grow-save-beans.pdf"
+  ]
+}

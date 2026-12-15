@@ -1,0 +1,8 @@
+version: 1
+id: mississippi-purple-cowpea
+name: Mississippi Purple Cowpea
+parent: cowpea
+description: A brown crowder whose pale green pods turn purple before drying to brown.
+sources:
+  - https://extension.msstate.edu/lawn-and-garden/vegetable-gardens/peas-southern
+  - https://www.reimerseeds.com/files/digitalcatalog/reimerseeds-catalog.pdf#page=17

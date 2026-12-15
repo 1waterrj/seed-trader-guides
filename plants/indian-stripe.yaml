@@ -1,0 +1,7 @@
+version: 1
+id: indian-stripe
+name: Indian Stripe tomato
+parent: tomato
+description: Faint green stripes fade as these flattened tomatoes ripen to maroon with green shoulders.
+sources:
+  - https://ucanr.edu/sites/default/files/2025-03/2025%20MG%20tomato%20handout_1.pdf

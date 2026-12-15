@@ -1,0 +1,8 @@
+version: 1
+id: wicks-lima-bean
+name: Wick's Lima Bean
+parent: lima-bean
+description: This vigorous climber bears gently curved pods. The flat seeds can be solid purple or purple-flecked white.
+sources:
+  - https://shop.seedsavers.org/site/pdf/2016-catalog-for-web.pdf#page=8
+  - https://seedsavers.org/learn/seed-saving/

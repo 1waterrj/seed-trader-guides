@@ -1,0 +1,7 @@
+version: 1
+id: capitan-lettuce
+name: Capitan Lettuce
+parent: lettuce
+description: This Dutch heirloom produces pale green Boston lettuce heads with unusually consistent growth across a planting.
+sources:
+  - https://shop.seedsavers.org/capitan-organic-lettuce
