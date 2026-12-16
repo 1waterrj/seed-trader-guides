@@ -4,6 +4,7 @@
 
 | I want to… | Start here |
 | --- | --- |
+| Find evidence of U.S. cultivation | [National crop tables and five years of Colorado trials](records/README.md) · [Coverage limits](records/METHOD.md) |
 | Pick a variety | [Tomatoes](read/tomato.md) · [Lettuce](read/lettuce.md) · [Beans and peas](read/README.md#beans-and-peas) |
 | Start seeds | [Basil germination](read/basil.md#germinate) · [Carrot germination](read/carrot.md#germinate) |
 | Save seed | [Collect tomato seed](read/tomato.md#collect-seed) · [Clean and dry sunflower seed](read/sunflower.md#clean-and-dry) |

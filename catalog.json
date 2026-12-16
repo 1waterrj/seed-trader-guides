@@ -677,6 +677,40 @@
     },
     {
       "version": 1,
+      "id": "brussels-sprouts",
+      "name": "Brussels sprouts",
+      "scientific": "Brassica oleracea",
+      "family": "Brassicaceae",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-brussels-sprouts.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "indoors"
+      },
+      "steps": {
+        "germinate": [
+          "brussels-sprouts-germinate"
+        ],
+        "grow": [
+          "brussels-sprouts-grow"
+        ],
+        "collect": [
+          "brussels-sprouts-collect"
+        ],
+        "prepare": [
+          "brussels-sprouts-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
       "id": "bulls-blood-beet",
       "name": "Bull's Blood beet",
       "scientific": "Beta vulgaris",
@@ -2114,6 +2148,40 @@
     },
     {
       "version": 1,
+      "id": "ground-cherry",
+      "name": "Ground cherry",
+      "scientific": "Physalis spp.",
+      "family": "Solanaceae",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-ground-cherries.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 0.25,
+          "unit": "in"
+        },
+        "method": "indoors"
+      },
+      "steps": {
+        "germinate": [
+          "ground-cherry-germinate"
+        ],
+        "grow": [
+          "ground-cherry-grow"
+        ],
+        "collect": [
+          "ground-cherry-collect"
+        ],
+        "prepare": [
+          "ground-cherry-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
+    },
+    {
+      "version": 1,
       "id": "habanero",
       "name": "Habanero pepper",
       "scientific": "Capsicum chinense",
@@ -3119,6 +3187,40 @@
       ],
       "parent": "muskmelon",
       "description": "Light ribs mark the firm rind of this large muskmelon with a thick layer of orange flesh."
+    },
+    {
+      "version": 1,
+      "id": "pumpkin",
+      "name": "Pumpkin",
+      "scientific": "Cucurbita spp.",
+      "family": "Cucurbitaceae",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-squash.pdf"
+      ],
+      "parameters": {
+        "depth": {
+          "value": 1,
+          "unit": "in"
+        },
+        "method": "either"
+      },
+      "steps": {
+        "germinate": [
+          "pumpkin-germinate"
+        ],
+        "grow": [
+          "pumpkin-grow"
+        ],
+        "collect": [
+          "pumpkin-collect"
+        ],
+        "prepare": [
+          "pumpkin-prepare"
+        ]
+      },
+      "techniques": [
+        "dry-storage"
+      ]
     },
     {
       "version": 1,
@@ -4206,6 +4308,34 @@
       "body": "Try rubbing a few pods over a tray. If they resist opening, let them dry longer. Once the seeds fall free, separate the coarse stalks with a screen. Pour the seed through a gentle breeze over a second tray to remove lighter husks."
     },
     {
+      "id": "brussels-sprouts-collect",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-brussels-sprouts.pdf"
+      ],
+      "body": "Reserve at least five plants for seed. They need a cool period before flowering in year two. Plan overwintering for your climate and prevent crosses with flowering cabbage, kale and other Brassica oleracea crops. Cut branches over a sheet when the pods turn brown and brittle."
+    },
+    {
+      "id": "brussels-sprouts-germinate",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-brussels-sprouts.pdf"
+      ],
+      "body": "For a spring transplant, sow a quarter inch deep in trays four to six weeks before the last frost. Look for the first seedlings in three to ten days."
+    },
+    {
+      "id": "brussels-sprouts-grow",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-brussels-sprouts.pdf"
+      ],
+      "body": "Plan for a long season. The sprouts near the base firm up first. For seed plants, leave 18 to 24 inches between stalks and support tall stems with stakes."
+    },
+    {
+      "id": "brussels-sprouts-prepare",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-brussels-sprouts.pdf"
+      ],
+      "body": "Rub dry pods between your hands over a tray. Remove the pod shells and let the seeds dry fully before sealing them in a labeled container."
+    },
+    {
       "id": "butternut-squash-collect",
       "sources": [
         "https://extension.umn.edu/agriculture/specialty-crops/commercial-fruit-production/harvesting-and-storing-melons-squash-and-pumpkins",
@@ -4663,6 +4793,34 @@
       "body": "Break the dry pods open by hand and separate the large seeds from pieces of shell. Sort out split or damaged beans. Check that the seeds themselves have dried before putting them away."
     },
     {
+      "id": "ground-cherry-collect",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-ground-cherries.pdf"
+      ],
+      "body": "Look under the branches for fallen ripe fruit in dry, papery husks. Gather a few fruits from each selected plant and keep varieties separate."
+    },
+    {
+      "id": "ground-cherry-germinate",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-ground-cherries.pdf"
+      ],
+      "body": "Start indoors six to eight weeks before your last frost. Cover the seed with a quarter inch of mix. Allow about seven to ten days for emergence."
+    },
+    {
+      "id": "ground-cherry-grow",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-ground-cherries.pdf"
+      ],
+      "body": "Gradually expose seedlings to outdoor conditions. Move them into warm soil in full sun two to four weeks after the last frost. Leave at least two feet between plants for spreading branches."
+    },
+    {
+      "id": "ground-cherry-prepare",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-ground-cherries.pdf"
+      ],
+      "body": "Peel away the husks and squeeze the soft fruit into a bowl. Mash with water and pour off floating pulp, keeping the seeds at the bottom. Rinse and spread on a coffee filter in a cool spot with good airflow."
+    },
+    {
       "id": "habanero-collect",
       "sources": [
         "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers",
@@ -5013,6 +5171,34 @@
         "https://www.diyseeds.org/wp-content/plugins/diyseeds/export/uk/voicecode/parsnip.pdf"
       ],
       "body": "Let the heads dry somewhere airy. Wear gloves and work out of direct sunlight to avoid skin reactions to the seed oils. Gently free the flat seeds by hand. Use a coarse sieve to catch stalk pieces, then a finer screen to let dust fall through while retaining the seeds."
+    },
+    {
+      "id": "pumpkin-collect",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-squash.pdf"
+      ],
+      "body": "Choose fruit that has developed its mature color and a dry stem. Keep intact pumpkins in a shaded place for at least 20 more days so the seeds can finish maturing."
+    },
+    {
+      "id": "pumpkin-germinate",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-squash.pdf"
+      ],
+      "body": "After frost danger passes, sow an inch deep outdoors. Alternatively start indoors and transplant after frost. Expect emergence in roughly five to ten days."
+    },
+    {
+      "id": "pumpkin-grow",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-squash.pdf"
+      ],
+      "body": "Check your variety for vine length before choosing a bed. For seed saving, identify the species on the packet and plan controlled pollination to avoid crosses with compatible squash."
+    },
+    {
+      "id": "pumpkin-prepare",
+      "sources": [
+        "https://shop.seedsavers.org/site/pdf/grow-save-squash.pdf"
+      ],
+      "body": "Make shallow cuts through the rind and pry the halves apart to protect the seeds inside. Pull off the strings, rinse the seeds in a strainer and immediately spread them in one layer on a drying screen."
     },
     {
       "id": "radish-collect",

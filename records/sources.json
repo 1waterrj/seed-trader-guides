@@ -1,0 +1,92 @@
+{
+  "csu-2021": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu53010internet/ucsu530102021internet.pdf",
+    "sha256": "b569572bb9b10a9e7a8862c102cdd4429b344aebf2564924b37df911b7ec4b55",
+    "pages": 210
+  },
+  "csu-2022": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu53010internet/ucsu530102022internet.pdf",
+    "sha256": "3fc26131298a9e07d552f0c7540faec912f84852bf5141166717f596f3d87ea1",
+    "pages": 279
+  },
+  "csu-2023": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu53010internet/ucsu530102023internet.pdf",
+    "sha256": "66e499821fe096010cb1823c7b8b3530b29971eb8db06f143825a5ab12d7a7d3",
+    "pages": 243
+  },
+  "csu-2024": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu53010internet/ucsu530102024internet.pdf",
+    "sha256": "8c3ad7a7c5faf77ef0ed9df8aea120ebf74eafdce1ef7f21684c78acd054530c",
+    "pages": 187
+  },
+  "csu-2025": {
+    "url": "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu53010internet/ucsu530102025internet.pdf",
+    "sha256": "c2f5b641d451650491a58d4cc2a3301a1fb44e744a5ae987ab2ce900598158e0",
+    "pages": 212
+  },
+  "nass-35": {
+    "url": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_1_US/st99_1_035_035.pdf",
+    "sha256": "fcbc6b4d8fe6f2a49c0835cd4dbe5bc3612922947a683ae34da123c243f8a5d0",
+    "pages": 7
+  },
+  "nass-36": {
+    "url": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_1_US/st99_1_036_036.pdf",
+    "sha256": "dbe61682ea7bc3110b336b3255310f6e0475f67d73e9302131789b297ddf1f54",
+    "pages": 5
+  },
+  "nass-37": {
+    "url": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_1_US/st99_1_037_037.pdf",
+    "sha256": "250fbabc150861750da55906d4d6a70631413c7b2191a652dc9a1096647e1ab5",
+    "pages": 8
+  },
+  "nass-38": {
+    "url": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_1_US/st99_1_038_038.pdf",
+    "sha256": "9b6ba1252034fccc20ed5d72b4aa0b6bcf5fc74d874d0a37b8c90ee846415fec",
+    "pages": 2
+  },
+  "nass-4": {
+    "url": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/Census_of_Horticulture_Specialties/hortic_1_004_004.pdf",
+    "sha256": "937015a10e5002c27fb7a1bf04fee36b4f462ff65bbfbd7d9ff51ce22027210d",
+    "pages": 2
+  },
+  "nass-8": {
+    "url": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/Census_of_Horticulture_Specialties/hortic_1_008_008.pdf",
+    "sha256": "7df44805112bc743f861118f9c81e85601ee4a5efbf7707ae326b037e338d680",
+    "pages": 2
+  },
+  "nass-9": {
+    "url": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/Census_of_Horticulture_Specialties/hortic_1_009_010.pdf",
+    "sha256": "7807a2a1766d1b3aa21442b87027a6d4cbab9301cb6e2ff34c91d58f8ceb4561",
+    "pages": 2
+  },
+  "nass-13": {
+    "url": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/Census_of_Horticulture_Specialties/hortic_1_013_013.pdf",
+    "sha256": "2ed9b1358cd9b7cb8d2b730e67a64c9ba456bbcf4d2dc41476b0f34225ae0353",
+    "pages": 2
+  },
+  "nass-14": {
+    "url": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/Census_of_Horticulture_Specialties/hortic_1_014_014.pdf",
+    "sha256": "d486c645dbe99e9eaed822f100c6bb9e7806fd12409e2d298781efa965aa84b6",
+    "pages": 1
+  },
+  "nass-18": {
+    "url": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/Census_of_Horticulture_Specialties/hortic_1_018_019.pdf",
+    "sha256": "9b20767cb5834818fbecfd61a050e2f6415e7647b5ce10f0310a42a43cb2ba59",
+    "pages": 1
+  },
+  "nass-20": {
+    "url": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/Census_of_Horticulture_Specialties/hortic_1_020_021.pdf",
+    "sha256": "0b16a14b728f415c4e59da39e5b701e1fafc1a95fdb1b47ab3f1357e03914916",
+    "pages": 1
+  },
+  "nass-22": {
+    "url": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/Census_of_Horticulture_Specialties/hortic_1_022_023.pdf",
+    "sha256": "3f971b3094bcf1a081dce9df6e8ba0e2b327bc3a1faa5df78e83399adab5a46c",
+    "pages": 1
+  },
+  "nass-24": {
+    "url": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/Census_of_Horticulture_Specialties/hortic_1_024_025.pdf",
+    "sha256": "80c0305d39c94becad10ccbefc4ccc262a5233a17a951b3d94e4decc9419cc1f",
+    "pages": 1
+  }
+}

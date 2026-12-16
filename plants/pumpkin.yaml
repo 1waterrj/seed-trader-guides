@@ -1,0 +1,23 @@
+version: 1
+id: pumpkin
+name: Pumpkin
+scientific: Cucurbita spp.
+family: Cucurbitaceae
+sources:
+  - https://shop.seedsavers.org/site/pdf/grow-save-squash.pdf
+parameters:
+  depth:
+    value: 1
+    unit: in
+  method: either
+steps:
+  germinate:
+    - pumpkin-germinate
+  grow:
+    - pumpkin-grow
+  collect:
+    - pumpkin-collect
+  prepare:
+    - pumpkin-prepare
+techniques:
+  - dry-storage

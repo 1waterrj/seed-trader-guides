@@ -1,0 +1,23 @@
+version: 1
+id: ground-cherry
+name: Ground cherry
+scientific: Physalis spp.
+family: Solanaceae
+sources:
+  - https://shop.seedsavers.org/site/pdf/grow-save-ground-cherries.pdf
+parameters:
+  depth:
+    value: 0.25
+    unit: in
+  method: indoors
+steps:
+  germinate:
+    - ground-cherry-germinate
+  grow:
+    - ground-cherry-grow
+  collect:
+    - ground-cherry-collect
+  prepare:
+    - ground-cherry-prepare
+techniques:
+  - dry-storage

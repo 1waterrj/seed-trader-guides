@@ -1,0 +1,463 @@
+source	page	table	label	operations
+nass-13	1	13	Alstroemeria (stems)	52
+nass-13	1	13	Anemone (stems) (see text)	253
+nass-13	1	13	Anthurium (stems)	59
+nass-13	1	13	Aster (stems)	285
+nass-13	1	13	Bird of Paradise (Strelitzia) (stems)	13
+nass-13	1	13	Calla lilies (stems)	103
+nass-13	1	13	Campanula (blooms)	267
+nass-13	1	13	Carnation, miniature (stems)	14
+nass-13	1	13	Carnation, standard (stems)	50
+nass-13	1	13	Celosia (bunches)	841
+nass-13	1	13	Chrysanthemum, other (bunches)	171
+nass-13	1	13	Chrysanthemum, pompon (bunches)	82
+nass-13	1	13	Cosmos (bunches)	604
+nass-13	1	13	Daffodil (Narcissus) (stems)	362
+nass-13	1	13	Dahlia (bunches)	1223
+nass-13	1	13	Freesia (stems)	53
+nass-13	1	13	Gerbera daisies (stems)	58
+nass-13	1	13	Ginger and heliconia (stems)	38
+nass-13	1	13	Gladioli (spikes)	344
+nass-13	1	13	Godetia (stems)	101
+nass-13	1	13	Gypsophila (bunches)	98
+nass-13	1	13	Heather (bunches)	3
+nass-13	1	13	Hydrangea (stems)	313
+nass-13	1	13	Ilex (bunches)	49
+nass-13	1	13	Iris (stems)	228
+nass-13	1	13	Larkspur (Delphinium) (stems)	519
+nass-13	1	13	Leptospermum (stems)	9
+nass-13	1	13	Liatris (bunches)	94
+nass-13	2	13	Lily, Asiatic (stems)	261
+nass-13	2	13	Lily, Oriental (stems)	248
+nass-13	2	13	Lily, other (stems)	112
+nass-13	2	13	Limonium (bunches)	61
+nass-13	2	13	Lisianthus (stems)	705
+nass-13	2	13	Marguerite daisies (stems)	19
+nass-13	2	13	Matricaria (bunches)	247
+nass-13	2	13	Orchid, cattleya (blooms)	9
+nass-13	2	13	Orchid, cymbidium (blooms)	16
+nass-13	2	13	Orchid, dendrobium (blooms)	10
+nass-13	2	13	Orchid, other (blooms)	21
+nass-13	2	13	Orchid, phalaenopsis (blooms)	17
+nass-13	2	13	Peony (stems)	931
+nass-13	2	13	Protea (stems)	61
+nass-13	2	13	Rose, garden (bunches)	101
+nass-13	2	13	Rose, hybrid tea (stems)	50
+nass-13	2	13	Rose, spray-type (stems)	30
+nass-13	2	13	Rose, sweetheart (stems)	7
+nass-13	2	13	Snapdragon (spikes)	1226
+nass-13	2	13	Solidago (bunches)	133
+nass-13	2	13	Statice (bunches)	544
+nass-13	2	13	Stephanotis (blooms)	3
+nass-13	2	13	Stock (stems)	326
+nass-13	2	13	Sunflower (stems)	1544
+nass-13	2	13	Trachelium (bunches)	40
+nass-13	2	13	Tulip (stems)	650
+nass-13	2	13	Waxflower (bunches)	56
+nass-13	2	13	Zinnia (stems)	1491
+nass-14	1	14	Aralia (bunches)	9
+nass-14	1	14	Asparagus, other (bunches)	29
+nass-14	1	14	Asparagus, plumosus (bunches)	29
+nass-14	1	14	Asparagus, tree fern (bunches)	33
+nass-14	1	14	Aspidistra (bunches)	47
+nass-14	1	14	Berzelia (bunches)	1
+nass-14	1	14	Boxwood (pounds)	17
+nass-14	1	14	Calathea (stems)	3
+nass-14	1	14	Curly willow (bunches)	71
+nass-14	1	14	Eucalyptus (bunches)	223
+nass-14	1	14	Holly (pounds)	30
+nass-14	1	14	Ivy (Hedera) (vines)	5
+nass-14	1	14	Leatherleaf ferns (bunches)	88
+nass-14	1	14	Leucadendron (bunches)	9
+nass-14	1	14	Lily grass (bunches)	27
+nass-14	1	14	Lilyturf (Liriope) (bunches)	6
+nass-14	1	14	Magnolia (bunches)	33
+nass-14	1	14	Melaleuca (bunches)	7
+nass-14	1	14	Monstera (bunches)	34
+nass-14	1	14	Myrtle (bunches)	19
+nass-14	1	14	Olive (bunches)	4
+nass-14	1	14	Pittosporum (bunches)	67
+nass-14	1	14	Podocarpus (bunches)	24
+nass-14	1	14	Ruscus (Italian and Israeli) (bunches)	10
+nass-14	1	14	Ruscus, other (bunches)	14
+nass-14	1	14	Ti (Cordyline) (stems)	32
+nass-18	1	18	Balsam fir	1000
+nass-18	1	18	Canaan fir (see text)	989
+nass-18	1	18	Colorado Blue spruce	760
+nass-18	1	18	Concolor fir (see text)	782
+nass-18	1	18	Douglas fir	878
+nass-18	1	18	Fraser fir	1503
+nass-18	1	18	Grand fir	286
+nass-18	1	18	Leyland cypress	241
+nass-18	1	18	Noble fir	382
+nass-18	1	18	Nordmann fir	421
+nass-18	1	18	Norway spruce (see text)	546
+nass-18	1	18	Scotch pine	424
+nass-18	1	18	Virginia pine (see text)	140
+nass-18	1	18	White pine	803
+nass-18	1	18	White spruce	362
+nass-20	1	21	Azalea	898
+nass-20	1	21	Boxwood	1396
+nass-20	1	21	Cotoneaster	271
+nass-20	1	21	Euonymus	445
+nass-20	1	21	Holly	1095
+nass-20	1	21	Magnolia	684
+nass-20	1	21	Pieris	230
+nass-20	1	21	Pittosporum	280
+nass-20	1	21	Privet	457
+nass-20	1	21	Rhododendron	462
+nass-20	1	21	Viburnum	673
+nass-22	1	22	Arborvitae	1556
+nass-22	1	22	Cedar	554
+nass-22	1	22	Cypress	752
+nass-22	1	22	Fir	464
+nass-22	1	22	Hemlock	302
+nass-22	1	22	Juniper	1062
+nass-22	1	22	Pine	1202
+nass-22	1	22	Spruce	1169
+nass-22	1	22	Yew	563
+nass-22	1	23	Amelanchier	611
+nass-22	1	23	Callery pear	263
+nass-22	1	23	Crabapple	795
+nass-22	1	23	Crapemyrtle	663
+nass-22	1	23	Dogwood	905
+nass-22	1	23	Flowering cherry	653
+nass-22	1	23	Flowering plum	379
+nass-22	1	23	Golden rain	102
+nass-22	1	23	Hawthorn	460
+nass-22	1	23	Magnolia	670
+nass-22	1	23	Redbud	891
+nass-24	1	24	Ash	209
+nass-24	1	24	Birch	899
+nass-24	1	24	Honey locust	523
+nass-24	1	24	Linden	478
+nass-24	1	24	Maple, Japanese	710
+nass-24	1	24	Maple, Norway	284
+nass-24	1	24	Maple, red	1323
+nass-24	1	24	Maple, sugar	671
+nass-24	1	24	Oak	1448
+nass-24	1	24	Poplar	454
+nass-24	1	24	Sweet gum	398
+nass-24	1	24	Willow	578
+nass-24	1	25	Barberry, all	530
+nass-24	1	25	Buddleias	601
+nass-24	1	25	Hibiscus	581
+nass-24	1	25	Hydrangeas	1301
+nass-24	1	25	Lilacs	815
+nass-24	1	25	Roses (shrubs)	1181
+nass-24	1	25	Spireas	859
+nass-24	1	25	Viburnum	812
+nass-24	1	25	Weigelas	601
+nass-35	1	35	Barley for grain (bushels)	9112
+nass-35	1	35	Camelina (pounds)	62
+nass-35	1	35	Canola (pounds)	4058
+nass-35	1	35	Chickpeas, all (cwt) (see text)	782
+nass-35	1	35	Corn for grain (bushels)	289382
+nass-35	1	35	Corn for silage or greenchop (tons)	38095
+nass-35	1	35	Cotton, all (bales)	14283
+nass-35	1	35	Pima cotton (bales)	522
+nass-35	1	35	Upland cotton (bales)	13889
+nass-35	2	35	Dry edible beans, excluding chickpeas and limas (cwt)	3782
+nass-35	2	35	Dry edible peas (cwt)	2338
+nass-35	2	35	Flaxseed (bushels)	776
+nass-35	2	35	Hemp for fiber (pounds) (see text)	215
+nass-35	2	35	Hemp for floral (CBD and other cannabinoid usage) (pounds) (see text)	1893
+nass-35	2	35	Hemp for grain (pounds) (see text)	70
+nass-35	2	35	Hops (pounds)	627
+nass-35	2	35	Lentils (cwt)	1097
+nass-35	2	35	Mint for oil, all (pounds of oil)	284
+nass-35	2	35	Mint, peppermint for oil, (pounds of oil) (see text)	213
+nass-35	2	35	Mint, spearmint for oil, (pounds of oil) (see text)	126
+nass-35	2	35	Oats for grain (bushels)	15538
+nass-35	2	35	Peanuts for nuts (pounds)	4919
+nass-35	3	35	Popcorn (pounds, shelled)	860
+nass-35	3	35	Proso millet (bushels)	1180
+nass-35	3	35	Rice (cwt)	3824
+nass-35	3	35	Rye for grain (bushels)	5180
+nass-35	3	35	Safflower (pounds)	377
+nass-35	3	35	Sorghum for grain (bushels)	13591
+nass-35	3	35	Sorghum for silage or greenchop (tons)	2702
+nass-35	3	35	Soybeans for beans (bushels)	270851
+nass-35	4	35	Sugarbeets for sugar (tons)	3257
+nass-35	4	35	Sugarcane for sugar or seed (tons) (see text)	745
+nass-35	4	35	Sunflower seed - non-oil varieties (pounds)	518
+nass-35	4	35	Sunflower seed - oil varieties (pounds)	3187
+nass-35	4	35	Sunflower seed, all (pounds)	3623
+nass-35	4	35	Tobacco (pounds)	2987
+nass-35	4	35	Triticale for grain (bushels) (see text)	937
+nass-35	4	35	Wheat for grain, all (bushels)	97014
+nass-35	5	35	Alfalfa seed (pounds)	443
+nass-35	5	35	Durum wheat for grain (bushels)	2179
+nass-35	5	35	Fescue seed (pounds)	961
+nass-35	5	35	Ryegrass seed (pounds)	694
+nass-35	5	35	Winter wheat for grain (bushels)	81601
+nass-35	6	35	Alfalfa hay (tons, dry)	218050
+nass-36	1	36	Artichokes (excluding Jerusalem)	419
+nass-36	1	36	Asparagus, bearing age	4770
+nass-36	1	36	Beans, lima	1600
+nass-36	1	36	Beans, snap (bush and pole)	15152
+nass-36	1	36	Beets	7543
+nass-36	1	36	Broccoli	7487
+nass-36	1	36	Brussels sprouts	2464
+nass-36	1	36	Cabbage, Chinese (nappa, bok choy, etc.)	3304
+nass-36	1	36	Cabbage, head	7910
+nass-36	2	36	Cabbage, mustard	724
+nass-36	2	36	Cantaloupes and muskmelons	7757
+nass-36	2	36	Carrots	8454
+nass-36	2	36	Cauliflower	4018
+nass-36	2	36	Celery	2279
+nass-36	2	36	Chicory	548
+nass-36	2	36	Collards	4025
+nass-36	2	36	Cucumbers and pickles	16391
+nass-36	2	36	Daikon	1496
+nass-36	2	36	Eggplant	7261
+nass-36	2	36	Escarole and endive	774
+nass-36	2	36	Garlic	9231
+nass-36	3	36	Ginger root	819
+nass-36	3	36	Ginseng, (cultivated only)	189
+nass-36	3	36	Gourds (see text)	2821
+nass-36	3	36	Honeydew melons	1935
+nass-36	3	36	Horseradish	771
+nass-36	3	36	Kale	7743
+nass-36	3	36	Lettuce, all	11187
+nass-36	3	36	Lettuce, head	5126
+nass-36	3	36	Lettuce, leaf	8065
+nass-36	3	36	Lettuce, romaine	4356
+nass-36	3	36	Mustard greens	3292
+nass-36	3	36	Okra	6354
+nass-36	3	36	Onions, dry	8839
+nass-36	4	36	Onions, green	7012
+nass-36	4	36	Parsley	3571
+nass-36	4	36	Parsnips (see text)	735
+nass-36	4	36	Peas, Chinese (sugar, snow)	3131
+nass-36	4	36	Peas, green	5753
+nass-36	4	36	Peppers, Bell (excluding pimientos)	15899
+nass-36	4	36	Peppers, other than Bell (including chile)	12022
+nass-36	4	36	Potatoes	15099
+nass-36	4	36	Pumpkins	16251
+nass-36	5	36	Radishes	6227
+nass-36	5	36	Rhubarb	3131
+nass-36	5	36	Spinach	5889
+nass-36	5	36	Squash, all (including zucchini) (see text)	18834
+nass-36	5	36	Sweet corn (see text)	17768
+nass-36	5	36	Sweet potatoes	4021
+nass-36	5	36	Taro	296
+nass-36	5	36	Tomatoes in the open	25997
+nass-36	5	36	Turnip greens	2348
+nass-36	5	36	Turnips	4097
+nass-36	5	36	Watercress	323
+nass-36	5	36	Watermelons	12460
+nass-37	1	37	Apples	27463
+nass-37	1	37	Apricots	2727
+nass-37	1	37	Avocados	5802
+nass-37	1	37	Bananas	1317
+nass-37	1	37	Cherimoyas	308
+nass-37	1	37	Cherries, sweet	7421
+nass-37	1	37	Cherries, tart	4043
+nass-37	2	37	Coffee	1170
+nass-37	2	37	Dates	268
+nass-37	2	37	Figs	3286
+nass-37	2	37	Grapes (including muscadine) (see text)	27951
+nass-37	2	37	Guavas	803
+nass-37	2	37	Kiwifruit	397
+nass-37	2	37	Longan (see text)	663
+nass-37	2	37	Lychees (see text)	1029
+nass-37	3	37	Mangoes	1694
+nass-37	3	37	Nectarines	1961
+nass-37	3	37	Olives	2243
+nass-37	3	37	Papayas	696
+nass-37	3	37	Passion fruit	550
+nass-37	3	37	Pawpaws (see text)	1456
+nass-37	3	37	Peaches, all	14208
+nass-37	3	37	Peaches, clingstone	6035
+nass-37	3	37	Peaches, freestone	10017
+nass-37	4	37	Pears, Bartlett	7296
+nass-37	4	37	Pears, all	14007
+nass-37	4	37	Pears, other than Bartlett	9881
+nass-37	4	37	Persimmons	3104
+nass-37	4	37	Pineapples	428
+nass-37	4	37	Plumcots, pluots, and other plum-apricot hybrids	729
+nass-37	4	37	Plums	7936
+nass-37	4	37	Plums and prunes	8464
+nass-37	5	37	Grapefruit	2095
+nass-37	5	37	Kumquats	458
+nass-37	5	37	Lemons	3943
+nass-37	5	37	Pomegranates	1415
+nass-37	5	37	Prunes	759
+nass-37	5	37	Rambutan (see text)	119
+nass-37	6	37	Limes	1573
+nass-37	6	37	Oranges, Valencia	3521
+nass-37	6	37	Oranges, all	7010
+nass-37	6	37	Oranges, other than Valencia - include Navel	5439
+nass-37	6	37	Tangelos	801
+nass-37	6	37	Tangerines	3114
+nass-37	7	37	Almonds	8586
+nass-37	7	37	Chestnuts	2843
+nass-37	7	37	Hazelnuts (Filberts)	3089
+nass-37	7	37	Macadamia nuts	835
+nass-37	7	37	Pecans, all	19056
+nass-37	7	37	Pecans, improved	13809
+nass-37	8	37	Pecans, native and seedling	6780
+nass-37	8	37	Pistachios	1959
+nass-37	8	37	Walnuts, English	6880
+nass-38	1	38	Aronia berries	1047
+nass-38	1	38	Blackberries and dewberries (including marionberries)	9537
+nass-38	1	38	Blueberries, all	17718
+nass-38	1	38	Blueberries, tame	16646
+nass-38	1	38	Boysenberries	323
+nass-38	1	38	Cranberries	951
+nass-38	1	38	Currants (black or red)	980
+nass-38	1	38	Elderberries	2629
+nass-38	1	38	Gooseberries (see text)	377
+nass-38	2	38	Loganberries	131
+nass-38	2	38	Mulberries (see text)	785
+nass-38	2	38	Raspberries, all	7197
+nass-38	2	38	Strawberries	8491
+nass-4	1	4	Ageratum	793
+nass-4	1	4	Alyssum, sweet (Lobularia)	1183
+nass-4	1	4	Angelonia	780
+nass-4	1	4	Bacopa	974
+nass-4	1	4	Begonia	4326
+nass-4	1	4	Black-eyed Susan vine (Thunbergia)	691
+nass-4	1	4	Caladium	297
+nass-4	1	4	Calendula	333
+nass-4	1	4	Calibrachoa	2093
+nass-4	1	4	Canna	614
+nass-4	1	4	Celosia	1044
+nass-4	1	4	Cleome	424
+nass-4	1	4	Coleus	1799
+nass-4	1	4	Cosmos	679
+nass-4	1	4	Dahlia	1288
+nass-4	1	4	Dianthus	945
+nass-4	1	4	Dusty miller	1152
+nass-4	1	4	Euphorbia	447
+nass-4	1	4	Fuchsia	1033
+nass-4	1	4	Gazania	765
+nass-4	1	4	Geraniums (from seeds and plug seedlings)	1517
+nass-4	1	4	Geraniums (from vegetative cuttings)	3757
+nass-4	1	4	Gerbera daisy	674
+nass-4	1	4	Gomphrena	450
+nass-4	1	4	Impatiens, New Guinea	3097
+nass-4	1	4	Impatiens, interspecific hybrids	978
+nass-4	1	4	Impatiens, other (I. walleriana)	3069
+nass-4	1	4	Lantana	1403
+nass-4	1	4	Lisianthus	177
+nass-4	1	4	Lobelia	1115
+nass-4	1	4	Marigold	4310
+nass-4	1	4	Millet, ornamental	241
+nass-4	1	4	Nasturtium	477
+nass-4	1	4	Nicotiana	254
+nass-4	1	4	Osteospermum	735
+nass-4	1	4	Pansies (Violas)	3488
+nass-4	1	4	Pentas	473
+nass-4	1	4	Peppers, ornamental	231
+nass-4	1	4	Petunias	4780
+nass-4	2	4	Peppers, all (excluding ornamentals)	2736
+nass-4	2	4	Poppy, annual	72
+nass-4	2	4	Portulaca	1364
+nass-4	2	4	Ranunculus	124
+nass-4	2	4	Rudbeckia	313
+nass-4	2	4	Salvia, annual	1447
+nass-4	2	4	Scaevola	753
+nass-4	2	4	Snapdragon	1382
+nass-4	2	4	Sweet potato vine (Ipomea)	1289
+nass-4	2	4	Tomatoes, all	3103
+nass-4	2	4	Verbena	1347
+nass-4	2	4	Vinca (Catharanthus roseus)	1516
+nass-4	2	4	Zinnia	1582
+nass-8	1	8	Achillea	879
+nass-8	1	8	Ajuga	518
+nass-8	1	8	Asclepias	719
+nass-8	1	8	Astilbe	850
+nass-8	1	8	Bleeding Heart (Dicentra)	766
+nass-8	1	8	Campanula	473
+nass-8	1	8	Chrysanthemums (hardy/garden)	1999
+nass-8	1	8	Clematis (non-climbing)	192
+nass-8	1	8	Columbine	799
+nass-8	1	8	Coral Bells (Heuchera)	1122
+nass-8	1	8	Coreopsis	1219
+nass-8	1	8	Daylilies	1503
+nass-8	1	8	Delosperma	335
+nass-8	1	8	Dianthus	1218
+nass-8	1	8	Echinacea (other)	1190
+nass-8	1	8	Ferns (hardy/garden)	1052
+nass-8	1	8	Foxglove (Digitalis)	628
+nass-8	1	8	Gaillardia	815
+nass-8	1	8	Gaura	451
+nass-8	1	8	Hibiscus	782
+nass-8	1	8	Hostas	2155
+nass-8	1	8	Iberis	293
+nass-8	1	8	Iris	721
+nass-8	1	8	Larkspur (Delphinium)	487
+nass-8	1	8	Lavender	1547
+nass-8	1	8	Lithodora	83
+nass-8	1	8	Lobelia	498
+nass-8	2	8	Lupine	652
+nass-8	2	8	Penstemon	677
+nass-8	2	8	Peonies	971
+nass-8	2	8	Phlox	1095
+nass-8	2	8	Physostegia	167
+nass-8	2	8	Platycodon	336
+nass-8	2	8	Poppy (Papaver)	388
+nass-8	2	8	Purple coneflower (Echinacea)	802
+nass-8	2	8	Rudbeckia	1358
+nass-8	2	8	Russian Sage (Perovskia)	665
+nass-8	2	8	Salvia, perennial	1419
+nass-8	2	8	Scabiosa	314
+nass-8	2	8	Sedum	1302
+nass-8	2	8	Shasta Daisy (Leucanthemum)	940
+nass-8	2	8	Verbascum	80
+nass-8	2	8	Veronica	620
+nass-9	1	9	African violet	94
+nass-9	1	9	Alstroemeria	106
+nass-9	1	9	Anthurium	74
+nass-9	1	9	Azalea, finished florist	68
+nass-9	1	9	Begonia	1519
+nass-9	1	9	Cape primrose (Streptocarpus)	46
+nass-9	1	9	Chrysanthemums	282
+nass-9	1	9	Cineraria	34
+nass-9	1	9	Cyclamen	121
+nass-9	1	9	Exacum	2
+nass-9	1	9	Gardenia	131
+nass-9	1	9	Gerbera daisy	998
+nass-9	1	9	Gloxinia	30
+nass-9	1	9	Hibiscus, potted	425
+nass-9	1	9	Hoyas (see text)	91
+nass-9	1	9	Hydrangea	447
+nass-9	1	9	Kalanchoe	125
+nass-9	1	9	Lily, Easter	315
+nass-9	1	9	Lily, other	202
+nass-9	1	9	Orchid, dendrobium	109
+nass-9	1	9	Orchid, other	259
+nass-9	1	9	Orchid, phalaenopsis	152
+nass-9	1	9	Poinsettia	910
+nass-9	1	9	Primula	101
+nass-9	1	9	Regal pelargonium	236
+nass-9	1	9	Roses, florist potted	236
+nass-9	1	9	Sunflower	348
+nass-9	1	9	Zygocactus (Schlumbergera)	61
+nass-9	2	9	Crocus	28
+nass-9	2	9	Daffodil (Narcissus)	200
+nass-9	2	9	Hyacinth	208
+nass-9	2	9	Tulip	200
+nass-9	2	10	Agave	127
+nass-9	2	10	Aglaonema	128
+nass-9	2	10	Alocasia (Colocasia)	199
+nass-9	2	10	Anthurium	63
+nass-9	2	10	Bromeliad	165
+nass-9	2	10	Cacti and succulents	877
+nass-9	2	10	Cordyline	215
+nass-9	2	10	Croton	151
+nass-9	2	10	Dieffenbachia	113
+nass-9	2	10	Dracaena	559
+nass-9	2	10	Ferns (tropical ferns potted)	953
+nass-9	2	10	Ficus	207
+nass-9	2	10	Ivy (Hedera)	276
+nass-9	2	10	Maranta (Calathea)	79
+nass-9	2	10	Nephthytis (Syngonium)	65
+nass-9	2	10	Palms	269
+nass-9	2	10	Philodendron	290
+nass-9	2	10	Pothos (Epipremnum)	263
+nass-9	2	10	Sanseveria	167
+nass-9	2	10	Schefflera	91
+nass-9	2	10	Spathiphyllum	124

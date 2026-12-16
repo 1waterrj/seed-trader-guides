@@ -1,0 +1,11 @@
+# Perovskia
+
+[All records](README.md) · Colorado State University annual trials
+
+Each row describes one trial setting. Light and propagation describe trial conditions. Follow the year link to the original PDF page.
+
+## Seed
+
+| Entry | Plant label | Setting | Light | Year |
+| --- | --- | --- | --- | --- |
+| Bluesette | Perovskia | Ground | Sun | [2022](https://spl.cde.state.co.us/artemis/ucsuserials/ucsu53010internet/ucsu530102022internet.pdf#page=99) |

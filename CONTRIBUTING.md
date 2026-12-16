@@ -25,3 +25,7 @@ media:
 ```
 
 Use your own work or verified CC BY 4.0 or CC0 material. Include the real source URL and disclose modifications in the caption. Submit only media you have permission to publish. You agree to release original writing under CC BY 4.0. Media retain their declared licenses. For a correction without code, open an issue with the affected ID, suggested change and evidence.
+
+## Cultivation evidence
+
+Use [the records workflow](records/METHOD.md) for historical crop or trial observations. These are maintained independently of the guide schema. A historical citation alone is insufficient to create a guide.
