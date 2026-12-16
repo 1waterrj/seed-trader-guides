@@ -36,7 +36,7 @@ export function reading(catalog){
  const index=['# Field guides','',crops.length+' crops · '+(plants.length-crops.length)+' named varieties','',
   'Choose a crop for the growing steps or a variety for its particular traits. Varieties share the crop instructions unless a step has been adapted.','',
   ...parts.map(({title,rows})=>'- ['+title+'](#'+title.toLowerCase().replaceAll(' ','-')+') · '+rows.length+' crops'),'',
-  '[U.S. cultivation records](../records/README.md) · [How to contribute](../CONTRIBUTING.md) · [Machine-readable catalog](../catalog.json)','']
+  '[Compare sowing methods and depths](SOWING.md) · [U.S. cultivation records](../records/README.md) · [How to contribute](../CONTRIBUTING.md) · [Machine-readable catalog](../catalog.json)','']
  for(const {title,rows} of parts){
   index.push('## '+title,'','| Crop | Scientific name and family | Named varieties |','| --- | --- | --- |')
   for(const crop of rows)index.push('| '+guide(crop)+' | *'+plain(crop.scientific)+'* · '+plain(crop.family||'')+' | '+(children(crop.id).map(guide).join(' · ')||'—')+' |')
@@ -68,6 +68,20 @@ export function reading(catalog){
    'Seed Trader Guides contributors · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Suggest a correction](../CONTRIBUTING.md)','')
   pages['read/'+p.id+'.md']=lines.join('\n')
  }
+ const methods=[['direct','Direct sow'],['indoors','Start indoors'],['either','Either method'],[undefined,'Check the guide']]
+ const sow=['# Sowing quick reference','','[All field guides](README.md)','',
+  'Choose a starting method to compare crops. The method shown is the one recorded in the guide. Other approaches may work in your climate. Follow your packet for variety-specific instructions.','',
+  methods.map(([,name])=>'['+name+'](#'+name.toLowerCase().replaceAll(' ','-')+')').join(' · '),'']
+ for(const [method,name] of methods){
+  sow.push('## '+name,'','| Crop | Seed depth | Named varieties |','| --- | --- | --- |')
+  for(const crop of crops.filter(c=>c.parameters?.method===method)){
+   const depth=crop.parameters?.depth
+   const value=depth?({0.125:'⅛',0.25:'¼',0.5:'½'}[depth.value]||depth.value)+' '+plain(depth.unit):'See instructions'
+   sow.push('| ['+plain(crop.name)+']('+crop.id+'.md#germinate) | '+value+' | '+(children(crop.id).map(guide).join(' · ')||'—')+' |')
+  }
+  sow.push('','[Back to top](#sowing-quick-reference)','')
+ }
+ pages['read/SOWING.md']=sow.join('\n')
  pages['read/README.md']=index.join('\n')
  return pages
 }

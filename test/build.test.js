@@ -71,3 +71,16 @@ test('every plant is listed once, cultivars link both ways and new crops remain 
  const updated=reading({...catalog,plants:[...catalog.plants,extra]})
  assert.match(updated['read/README.md'],/## Other crops[\s\S]*New crop/)
 })
+
+test('sowing index covers every crop once and keeps unspecified methods visible',async()=>{
+ const {reading}=await import('../scripts/reading.js')
+ const {catalog}=compile()
+ const body=reading(catalog)['read/SOWING.md']
+ for(const p of catalog.plants){
+  const link=']('+p.id+'.md'+(p.parent?'':'#germinate')+')'
+  assert.equal(body.split(link).length,2,p.id)
+ }
+ assert.match(body,/## Either method[^]*?pumpkin.md#germinate/)
+ assert.match(body,/## Check the guide[^]*?basil.md#germinate/)
+ assert.match(body,/lettuce.md#germinate\) \| ⅛ in/)
+})
