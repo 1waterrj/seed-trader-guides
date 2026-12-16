@@ -1,19 +1,19 @@
 # Field guides
 
-45 crops · 55 named varieties
+48 crops · 55 named varieties
 
 Choose a crop for the growing steps or a variety for its particular traits. Varieties share the crop instructions unless a step has been adapted.
 
-- [Fruiting vegetables](#fruiting-vegetables) · 6 crops
-- [Squash and other cucurbits](#squash-and-other-cucurbits) · 5 crops
+- [Fruiting vegetables](#fruiting-vegetables) · 7 crops
+- [Squash and other cucurbits](#squash-and-other-cucurbits) · 6 crops
 - [Leafy greens](#leafy-greens) · 8 crops
-- [Cabbage and relatives](#cabbage-and-relatives) · 3 crops
+- [Cabbage and relatives](#cabbage-and-relatives) · 4 crops
 - [Roots and bulbs](#roots-and-bulbs) · 7 crops
 - [Beans and peas](#beans-and-peas) · 6 crops
 - [Herbs](#herbs) · 5 crops
 - [Flowers](#flowers) · 5 crops
 
-[How to contribute](../CONTRIBUTING.md) · [Machine-readable catalog](../catalog.json)
+[U.S. cultivation records](../records/README.md) · [How to contribute](../CONTRIBUTING.md) · [Machine-readable catalog](../catalog.json)
 
 ## Fruiting vegetables
 
@@ -21,6 +21,7 @@ Choose a crop for the growing steps or a variety for its particular traits. Vari
 | --- | --- | --- |
 | [Bell pepper](bell-pepper.md) | *Capsicum annuum* · Solanaceae | — |
 | [Eggplant](eggplant.md) | *Solanum melongena* · Solanaceae | — |
+| [Ground cherry](ground-cherry.md) | *Physalis spp.* · Solanaceae | — |
 | [Habanero pepper](habanero.md) | *Capsicum chinense* · Solanaceae | — |
 | [Okra](okra.md) | *Abelmoschus esculentus* · Malvaceae | — |
 | [Sweet corn](sweet-corn.md) | *Zea mays* · Poaceae | — |
@@ -35,6 +36,7 @@ Choose a crop for the growing steps or a variety for its particular traits. Vari
 | [Butternut squash](butternut-squash.md) | *Cucurbita moschata* · Cucurbitaceae | — |
 | [Cucumber](cucumber.md) | *Cucumis sativus* · Cucurbitaceae | [Boston Pickling Improved Cucumber](boston-pickling-improved-cucumber.md) · [Marketmore 76 Cucumber](marketmore-76-cucumber.md) · [Straight Eight Cucumber](straight-eight-cucumber.md) |
 | [Muskmelon (cantaloupe)](muskmelon.md) | *Cucumis melo* · Cucurbitaceae | [Eden Gem Muskmelon](eden-gem-melon.md) · [Minnesota Midget Muskmelon](minnesota-midget-melon.md) · [Planter's Jumbo Muskmelon](planters-jumbo-melon.md) |
+| [Pumpkin](pumpkin.md) | *Cucurbita spp.* · Cucurbitaceae | — |
 | [Watermelon](watermelon.md) | *Citrullus lanatus* · Cucurbitaceae | [Blacktail Mountain Watermelon](blacktail-mountain-watermelon.md) · [Orangeglo Watermelon](orangeglo-watermelon.md) · [Sugar Baby Watermelon](sugar-baby-watermelon.md) |
 | [Zucchini](zucchini.md) | *Cucurbita pepo* · Cucurbitaceae | — |
 
@@ -60,6 +62,7 @@ Choose a crop for the growing steps or a variety for its particular traits. Vari
 | Crop | Scientific name and family | Named varieties |
 | --- | --- | --- |
 | [Broccoli](broccoli.md) | *Brassica oleracea* · Brassicaceae | — |
+| [Brussels sprouts](brussels-sprouts.md) | *Brassica oleracea* · Brassicaceae | — |
 | [Cabbage](cabbage.md) | *Brassica oleracea* · Brassicaceae | — |
 | [Cauliflower](cauliflower.md) | *Brassica oleracea* · Brassicaceae | — |
 

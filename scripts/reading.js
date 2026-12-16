@@ -15,10 +15,10 @@ export function reading(catalog){
  const children=id=>plants.filter(p=>p.parent===id)
  const guide=p=>'['+plain(p.name)+']('+p.id+'.md)'
  const sections=[
-  ['Fruiting vegetables','tomato bell-pepper habanero eggplant okra sweet-corn'],
-  ['Squash and other cucurbits','cucumber zucchini butternut-squash muskmelon watermelon'],
+  ['Fruiting vegetables','tomato ground-cherry bell-pepper habanero eggplant okra sweet-corn'],
+  ['Squash and other cucurbits','cucumber pumpkin zucchini butternut-squash muskmelon watermelon'],
   ['Leafy greens','arugula lettuce spinach swiss-chard mustard-greens kale collards bok-choy'],
-  ['Cabbage and relatives','broccoli cabbage cauliflower'],
+  ['Cabbage and relatives','broccoli cabbage cauliflower brussels-sprouts'],
   ['Roots and bulbs','beet carrot parsnip radish turnip onion leek'],
   ['Beans and peas','common-bean cowpea fava-bean lima-bean snap-pea soybean'],
   ['Herbs','basil chives cilantro dill parsley'],
@@ -35,7 +35,7 @@ export function reading(catalog){
  const index=['# Field guides','',crops.length+' crops · '+(plants.length-crops.length)+' named varieties','',
   'Choose a crop for the growing steps or a variety for its particular traits. Varieties share the crop instructions unless a step has been adapted.','',
   ...parts.map(({title,rows})=>'- ['+title+'](#'+title.toLowerCase().replaceAll(' ','-')+') · '+rows.length+' crops'),'',
-  '[How to contribute](../CONTRIBUTING.md) · [Machine-readable catalog](../catalog.json)','']
+  '[U.S. cultivation records](../records/README.md) · [How to contribute](../CONTRIBUTING.md) · [Machine-readable catalog](../catalog.json)','']
  for(const {title,rows} of parts){
   index.push('## '+title,'','| Crop | Scientific name and family | Named varieties |','| --- | --- | --- |')
   for(const crop of rows)index.push('| '+guide(crop)+' | *'+plain(crop.scientific)+'* · '+plain(crop.family||'')+' | '+(children(crop.id).map(guide).join(' · ')||'—')+' |')
