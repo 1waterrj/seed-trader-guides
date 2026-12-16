@@ -36,6 +36,12 @@ Label the variety and harvest date. Once seeds are fully dry, seal them and stor
 
 [Edit step](../steps/dry-storage.md) · [Source 1](<https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds>)
 
+## Related Colorado trials
+
+Browse entries grouped by the plant label in the original report. Individual varieties may differ from this guide.
+
+[Marigold](../records/trial-marigold.md) · [Tagetes](../records/trial-tagetes.md)
+
 ## Further reading
 
 - <https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/marigolds>

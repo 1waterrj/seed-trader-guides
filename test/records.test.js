@@ -18,3 +18,21 @@ test('each census and trial row is reachable exactly once with its source page',
  assert.match(pages['records/table-36.md'],/Artichokes .*?419 .*?#page=1/)
  assert.match(pages['records/trial-tomato.md'],/Bellatrix.*2021.*#page=141/)
 })
+
+test('curated links connect trial groups to crop guides in both directions',async()=>{
+ const {trialTopics,trialFile}=await import('../scripts/related.js')
+ const {reading}=await import('../scripts/reading.js')
+ const {compile}=await import('../scripts/build.js')
+ const {catalog}=compile()
+ const guides=reading(catalog),archive=records()
+ assert.equal(new Set(trialTopics.map(([label])=>label)).size,trialTopics.length)
+ for(const [label,ids] of trialTopics){
+  const file=trialFile(label)
+  for(const id of ids){
+   assert(catalog.plants.some(p=>p.id===id&&!p.parent))
+   assert(guides['read/'+id+'.md'].includes('](../records/'+file+')'))
+   assert(archive['records/'+file].includes('](../read/'+id+'.md)'))
+  }
+ }
+ assert(!guides['read/black-krim.md'].includes('trial-tomato.md'))
+})

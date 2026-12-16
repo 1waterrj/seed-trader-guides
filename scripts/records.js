@@ -1,3 +1,4 @@
+import {trialTopics,trialFile} from './related.js'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 
@@ -65,9 +66,12 @@ export function records(){
   trials.length+' observations from 2021–2025, grouped by the first word of the reported plant label. Names follow the reports and may include spelling variants, trade names or experimental codes.','',
   '| Plant label | From seed | From cuttings |','| --- | ---: | ---: |')
  for(const group of [...groups.keys()].sort()){
-  const file='trial-'+group.toLowerCase()+'.md'
+  const file=trialFile(group)
   const lines=['# '+group,'','[All records](README.md) · Colorado State University annual trials','',
    'Each row describes one trial setting. Light and propagation describe trial conditions. Follow the year link to the original PDF page.','']
+  const ids=trialTopics.find(([label])=>label===group)?.[1]
+  if(ids)lines.push('Related growing guides · '+ids.map(id=>'['+id.replaceAll('-',' ')+'](../read/'+id+'.md)').join(' · '),'',
+   'These guides cover related crops. Check the precise species and variety before using the instructions.','')
   const links=[]
   for(const method of ['Seed','Cutting']){
    const rows=groups.get(group).filter(r=>r.propagation===method).sort((a,b)=>sort(a.entry.toLowerCase(),b.entry.toLowerCase())||sort(a.source,b.source))

@@ -36,6 +36,12 @@ Label the variety and harvest date. Once seeds are fully dry, seal them and stor
 
 [Edit step](../steps/dry-storage.md) · [Source 1](<https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds>)
 
+## Related Colorado trials
+
+Browse entries grouped by the plant label in the original report. Individual varieties may differ from this guide.
+
+[Calendula](../records/trial-calendula.md)
+
 ## Further reading
 
 - <https://hort.extension.wisc.edu/articles/calendula-calendula-officinalis/>
