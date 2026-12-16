@@ -4,6 +4,10 @@
 
 Each row describes one trial setting. Light and propagation describe trial conditions. Follow the year link to the original PDF page.
 
+Related growing guides · [marigold](../read/marigold.md)
+
+These guides cover related crops. Check the precise species and variety before using the instructions.
+
 ## Seed
 
 | Entry | Plant label | Setting | Light | Year |

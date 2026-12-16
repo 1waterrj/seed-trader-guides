@@ -1,3 +1,4 @@
+import {trialTopics,trialFile} from './related.js'
 // The readable edition is generated from the same steps as the JSON catalog.
 const plain=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
  .replace(/[\\`*_[\]|~]/g,'\\$&').replace(/^(\s*)([#>+-])/gm,'$1\\$2')
@@ -59,6 +60,10 @@ export function reading(catalog){
     lines.push('[Edit step](../steps/'+step.id+'.md) · '+step.sources.map((s,i)=>'[Source '+(i+1)+']('+link(s)+')').join(' · '),'')
    }
   }
+  const related=trialTopics.filter(([,ids])=>ids.includes(p.id))
+  if(related.length)lines.push('## Related Colorado trials','',
+   'Browse entries grouped by the plant label in the original report. Individual varieties may differ from this guide.','',
+   related.map(([label])=>'['+label+'](../records/'+trialFile(label)+')').join(' · '),'')
   lines.push('## Further reading','',...p.sources.map(s=>'- '+link(s)),'',
    'Seed Trader Guides contributors · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Suggest a correction](../CONTRIBUTING.md)','')
   pages['read/'+p.id+'.md']=lines.join('\n')
