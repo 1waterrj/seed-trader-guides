@@ -13,7 +13,7 @@ Choose a crop for the growing steps or a variety for its particular traits. Vari
 - [Herbs](#herbs) · 5 crops
 - [Flowers](#flowers) · 5 crops
 
-[U.S. cultivation records](../records/README.md) · [How to contribute](../CONTRIBUTING.md) · [Machine-readable catalog](../catalog.json)
+[Compare sowing methods and depths](SOWING.md) · [U.S. cultivation records](../records/README.md) · [How to contribute](../CONTRIBUTING.md) · [Machine-readable catalog](../catalog.json)
 
 ## Fruiting vegetables
 
